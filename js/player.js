@@ -5,6 +5,7 @@ import { C } from "./content.js";
 import * as store from "./store.js";
 import * as srs from "./srs.js";
 import * as speech from "./speech.js";
+import { cleanFr, completaFrase, subjForm } from "./testi.js";
 
 let hooks = { openTheory: () => {}, onEnd: () => {} };
 let active = null;
@@ -217,7 +218,6 @@ function presentCard(S, item) {
   S.onKey = (e) => { if (e.key === "Enter") { e.preventDefault(); go(); } };
   return el;
 }
-const cleanFr = (s) => s.replace(/\s*\((m|f)\.\)/g, "").replace(" / ", ", ");
 const moduleTitle = (id) => C.modules.find((m) => m.id === id)?.titolo || id;
 const audioBtn = (label = "Ascolta") => speech.supported() ? `<button class="icon-btn audio" aria-label="${label}">${icon("audio")}</button>` : "";
 
@@ -351,7 +351,7 @@ const RENDER = {
   completa(ctx) {
     const { e } = ctx.item;
     ctx.body.innerHTML = `<p class="ex-text" lang="fr">${blankHTML(e.testo)}</p>`;
-    const frase = (a) => e.testo.replace("___", a).replace(/\s*\([^)]*\)\s*$/, "").replace(/\s*\([^)]*\)/, "");
+    const frase = (a) => completaFrase(e.testo, a);
     if (e.opzioni) return choiceFlow(ctx, e.opzioni, e.risposte[0], { spieg: e.spiegazione, it: e.it, frase: frase(e.risposte[0]) });
     textInput(ctx, { placeholder: "Parola mancante" });
     typedFlow(ctx, e.risposte, { hint: e.aiuto, frase, spieg: e.spiegazione, it: e.it });
@@ -380,9 +380,10 @@ const RENDER = {
     ctx.body.innerHTML = `<p class="ex-instr">Ascolta e scrivi la frase.</p>
       <div class="listen"><button class="listen-btn big">${icon("audio")}<span>Ascolta</span></button><button class="listen-btn slow">${icon("audio")}<span>Lento</span></button></div>`;
     if (!speech.available()) ctx.body.insertAdjacentHTML("beforeend", `<p class="fb-note">Il dispositivo non ha una voce francese: ecco il testo da copiare.<br><span lang="fr">${esc(e.testo)}</span></p>`);
-    ctx.body.querySelector(".big").onclick = () => speech.speak(e.testo);
-    ctx.body.querySelector(".slow").onclick = () => speech.speak(e.testo, { slow: true });
-    setTimeout(() => speech.speak(e.testo), 300);
+    const vz = speech.randomVoice(e.testo); // stessa voce per «Ascolta» e «Lento»; cambia da un dettato all'altro
+    ctx.body.querySelector(".big").onclick = () => speech.speak(e.testo, { voice: vz });
+    ctx.body.querySelector(".slow").onclick = () => speech.speak(e.testo, { slow: true, voice: vz });
+    setTimeout(() => speech.speak(e.testo, { voice: vz }), 300);
     textInput(ctx, { multiline: true, placeholder: "Scrivi quello che senti" });
     const submit = () => {
       const val = ctx.field.value; if (!val.trim()) return;
@@ -514,7 +515,7 @@ const RENDER = {
       <p class="conj-meta"><span class="pill">${esc(tname)}</span><span class="pill">${esc(PERS[i])}</span></p>`;
     textInput(ctx, { prefix: form.s, placeholder: "forma del verbo" });
     const answers = [form.f, ...(form.alt || [])];
-    const subj = (a) => (form.s.endsWith("'") ? form.s : form.s + " ") + a;
+    const subj = (a) => subjForm(form.s, a);
     typedFlow(ctx, answers, { frase: subj, showFull: true, spieg: tense === "pc" ? `Ausiliare: **${vv.aux}** · participio: *${vv.pp}*` : "", aiutoAuto: true });
   },
 };

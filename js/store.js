@@ -13,7 +13,7 @@ const DEF = () => ({
   history: {},      // data -> numero risposte
   streak: { count: 0, last: "", jolly: 1, jollyWeek: "" },
   seenModules: [],
-  settings: { nuove: 10, sessione: 25, voce: "", velocita: 0.9, tema: "auto", obiettivo: 20 },
+  settings: { nuove: 10, sessione: 25, voce: "", velocita: 0.9, tema: "auto", obiettivo: 20, audio: "registrato" },
 });
 
 let data = DEF();

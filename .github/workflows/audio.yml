@@ -1,0 +1,46 @@
+# Genera l'audio dell'app con Piper ogni volta che cambiano i contenuti.
+# Crea solo i file nuovi, elimina quelli non più usati e aggiorna audio/indice.json.
+# Si può anche avviare a mano da GitHub: Actions → Audio → Run workflow.
+name: Audio
+on:
+  push:
+    branches: [main]
+    paths: ["content/**", "js/testi.js", "tools/audio/**", ".github/workflows/audio.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: audio
+jobs:
+  genera:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Memoria delle voci Piper
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/piper-voci
+          key: piper-voci-siwis-upmc-medium
+      - name: Installa Piper e ffmpeg
+        run: |
+          pip install piper-tts
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Elenca i testi
+        run: node tools/audio/elenca.mjs > "$RUNNER_TEMP/testi.json"
+      - name: Genera l'audio mancante
+        run: python tools/audio/genera.py "$RUNNER_TEMP/testi.json"
+      - name: Salva nel repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A audio
+          git diff --cached --quiet && echo "Audio già aggiornato" && exit 0
+          git commit -m "Audio: aggiornato con Piper"
+          git pull --rebase origin main
+          git push origin HEAD:main

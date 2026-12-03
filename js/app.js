@@ -4,6 +4,7 @@ import { loadAll, C } from "./content.js";
 import { setHooks, closeActive } from "./player.js";
 import { icon, closeTopSheet, toast } from "./ui.js";
 import * as V from "./views.js";
+import * as speech from "./speech.js";
 
 const TABS = [
   ["oggi", "Oggi", "oggi"],
@@ -54,7 +55,10 @@ async function boot() {
   shell();
   const status = document.getElementById("boot-status");
   try {
-    await loadAll((n, tot) => { if (status) status.textContent = `Caricamento dei contenuti… ${n}/${tot}`; });
+    await Promise.all([
+      loadAll((n, tot) => { if (status) status.textContent = `Caricamento dei contenuti… ${n}/${tot}`; }),
+      speech.initAudio(),
+    ]);
   } catch (e) {
     document.getElementById("view").innerHTML = `<div class="page"><div class="page-head"><h1 class="large-title">Contenuti non disponibili</h1></div><p class="empty">Non è stato possibile caricare i file dei contenuti (${String(e.message || e).replace(/[<>&]/g, "")}). Controlla la connessione e riprova.</p></div>`;
     return;

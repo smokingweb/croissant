@@ -10,7 +10,7 @@ import { stato } from "./srs.js";
 const view = () => document.getElementById("view");
 const S = () => store.get();
 const audioBtn = (text, label = "Ascolta") => speech.supported() ? `<button class="icon-btn audio" data-say="${esc(text)}" aria-label="${label}">${icon("audio")}</button>` : "";
-const cleanFr = (s) => s.replace(/\s*\((m|f)\.\)/g, "").replace(" / ", ", ");
+import { cleanFr, subjForm } from "./testi.js";
 const modTitle = (id) => C.modules.find((m) => m.id === id)?.titolo || id;
 const modLabel = (id) => (id.startsWith("INT") ? "Integrazione" : id === "SP" ? "Parole sparse" : "Lezione " + id.slice(1));
 document.addEventListener("click", (e) => {
@@ -381,7 +381,7 @@ export function openVerb(inf) {
     const row = v.t[tense];
     tbl.innerHTML = `<div class="group inset">${row.map((r) => { const full = (r.s.endsWith("'") ? r.s : r.s + " ") + r.f; return `<div class="cell"><span class="cell-main" lang="fr"><span class="muted">${esc(r.s.endsWith("'") ? r.s : r.s + " ")}</span>${esc(r.f)}</span>${audioBtn(full)}</div>`; }).join("")}</div>
       <button class="btn plain small say-all">${icon("audio")}<span>Ascolta tutto</span></button>`;
-    tbl.querySelector(".say-all").onclick = () => speech.speak(row.map((r) => (r.s.endsWith("'") ? r.s : r.s + " ") + r.f).join(", "));
+    tbl.querySelector(".say-all").onclick = () => speech.speakSeq(row.map((r) => subjForm(r.s, r.f)), { gap: 250 });
   };
   el.querySelector(".seg-wrap").append(segmented(Object.entries(C.tenses).map(([k, t]) => [k, { pres: "Presente", imp: "Imparf.", pc: "P. comp.", fut: "Futuro", cond: "Condiz." }[k] || t.nome]), tense, (t) => { tense = t; draw(); }));
   draw();
@@ -466,6 +466,8 @@ export function renderImpostazioni() {
   const st = S(), set = st.settings;
   const stepper = (key, label, min, max, step, sub = "") => `<div class="cell"><span class="cell-main"><span>${label}</span>${sub ? `<span class="cell-sub">${sub}</span>` : ""}</span><span class="stepper" data-k="${key}" data-min="${min}" data-max="${max}" data-step="${step}"><button aria-label="Diminuisci">−</button><output>${set[key]}</output><button aria-label="Aumenta">+</button></span></div>`;
   const voices = speech.list();
+  const info = speech.audioInfo();
+  if (!set.audio) set.audio = "registrato";
   body.append(h(`<div>
     <h2 class="sec">Studio</h2>
     <div class="group">
@@ -475,12 +477,18 @@ export function renderImpostazioni() {
     </div>
     <h2 class="sec">Audio</h2>
     <div class="group">
+      ${info ? `<div class="cell"><span class="cell-main"><span>Fonte</span><span class="cell-sub">${set.audio === "dispositivo" ? "Sintesi vocale del dispositivo" : "Audio registrato, con la voce del dispositivo per i testi non registrati"}</span></span><span class="src"></span></div>` : ""}
+      <div class="cell"><span class="cell-main">Velocità</span><span class="speed"></span></div>
+      <button class="cell try"><span class="cell-main link">Prova l'audio</span></button>
+    </div>
+    ${info ? `<p class="footnote pad-x">Audio registrato con ${esc(info.motore || "Piper")}: ${info.file} file (${(info.byte / 1048576).toFixed(1).replace(".", ",")} MB). Voce principale: ${esc(info.voci[info.principale] || info.principale)}; nei dettati e nei suoni si alternano ${Object.values(info.voci).map(esc).join(", ")}.</p>
+    <div class="group mt"><button class="cell dl"><span class="cell-main"><span class="link">Scarica tutto l'audio per l'uso offline</span><span class="cell-sub dl-status">Controllo…</span></span></button></div>` : ""}
+    <h2 class="sec">Voce del dispositivo</h2>
+    <div class="group">
       ${voices.length ? `<label class="cell"><span class="cell-main">Voce</span><span class="select-wrap"><select class="voice"><option value="" ${!set.voce ? "selected" : ""}>Automatica · ${esc(voices[0].name)}</option>${voices.map((v) => `<option ${v.name === set.voce ? "selected" : ""} value="${esc(v.name)}">${esc(v.name)} · ${esc(v.q)}</option>`).join("")}</select></span></label>`
         : `<div class="cell tall"><span class="cell-main"><span>Nessuna voce francese trovata</span><span class="cell-sub">Aggiungine una dalle impostazioni del sistema (istruzioni qui sotto).</span></span></div>`}
-      <div class="cell"><span class="cell-main">Velocità</span><span class="speed"></span></div>
-      <button class="cell try"><span class="cell-main link">Prova la voce</span></button>
     </div>
-    ${!voices.length || speech.bestIsLow() ? `<aside class="callout warn inset-x"><p class="callout-h">Sulla qualità della voce</p><p>Le app web possono usare solo le voci <b>preinstallate</b> nel sistema: le voci Premium scaricate a parte e quelle di Siri non sono accessibili, per una scelta di Apple. Su iPhone e iPad le voci preinstallate sono di solito migliori che sul Mac.</p><p>Se la voce non ti basta, la soluzione è l'audio registrato con voci di qualità, che stiamo provando.</p></aside>` : ""}
+    ${(!info || set.audio === "dispositivo") && (!voices.length || speech.bestIsLow()) ? `<aside class="callout warn inset-x"><p class="callout-h">Sulla qualità della voce</p><p>Le app web possono usare solo le voci <b>preinstallate</b> nel sistema: le voci Premium scaricate a parte e quelle di Siri non sono accessibili, per una scelta di Apple. Su iPhone e iPad le voci preinstallate sono di solito migliori che sul Mac.</p><p>Se la voce non ti basta, la soluzione è l'audio registrato con voci di qualità, che stiamo provando.</p></aside>` : ""}
     <h2 class="sec">Aspetto</h2>
     <div class="group"><div class="cell"><span class="cell-main">Tema</span><span class="theme"></span></div></div>
     <h2 class="sec">Dati e backup</h2>
@@ -501,6 +509,20 @@ export function renderImpostazioni() {
   body.querySelector(".speed").append(segmented([["0.75", "Lenta"], ["0.9", "Normale"], ["1", "Veloce"]], String(set.velocita), (v) => { set.velocita = +v; store.save(); }));
   body.querySelector(".theme").append(segmented([["auto", "Auto"], ["light", "Chiaro"], ["dark", "Scuro"]], set.tema, (v) => { set.tema = v; store.save(); applyTheme(); }));
   body.querySelector(".try").onclick = () => speech.speak("Bonjour ! Aujourd'hui, il fait beau.");
+  if (info) {
+    body.querySelector(".src").append(segmented([["registrato", "Registrato"], ["dispositivo", "Dispositivo"]], set.audio, (v) => { set.audio = v; store.save(); renderImpostazioni(); }));
+    const st = body.querySelector(".dl-status"), btn = body.querySelector(".dl");
+    const mb = (info.byte / 1048576).toFixed(1).replace(".", ",");
+    speech.offlineCount().then((n) => { st.textContent = n >= info.file ? `Tutto scaricato (${mb} MB)` : n ? `${n} di ${info.file} file già sul dispositivo · ${mb} MB in tutto` : `${mb} MB, consigliato in Wi-Fi`; });
+    btn.onclick = async () => {
+      btn.disabled = true;
+      try {
+        await speech.downloadAll((d, t) => { st.textContent = `Scaricamento… ${d} di ${t}`; });
+        st.textContent = `Tutto scaricato (${mb} MB)`; toast("Audio disponibile anche offline");
+      } catch (e) { st.textContent = String(e.message || e); }
+      btn.disabled = false;
+    };
+  }
   body.querySelector(".exp").onclick = () => {
     const data = store.exportJSON();
     try {

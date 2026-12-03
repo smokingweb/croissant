@@ -143,6 +143,18 @@ Se il generatore non è disponibile, una voce di `verbi.json` ha questa forma (s
 
 Per ogni verbo l'app crea carte di coniugazione per i tempi la cui scheda di teoria è disponibile. Ogni tempo in `verbi.json` è collegato a una scheda (`presente-er`, `imparfait`, `passe-compose`, `futur-simple`, `condizionale`): per un tempo nuovo (es. il subjonctif) servono la scheda di teoria e la voce in `TEORIA`/`NOMI` del generatore.
 
+### 2.5 Audio (automatico)
+L'audio non si scrive a mano. A ogni modifica di `content/` su `main`, la procedura GitHub **Audio** (`.github/workflows/audio.yml`):
+1. elenca tutti i testi che l'app pronuncia con `node tools/audio/elenca.mjs` (le regole stanno in `js/testi.js`, usato anche dall'app);
+2. genera con Piper solo gli MP3 mancanti in `audio/<voce>/<impronta>.mp3`, elimina quelli non più usati e aggiorna `audio/indice.json`;
+3. salva il risultato su `main` con un commit «Audio: aggiornato con Piper».
+
+Voci: **siwis** (principale, per tutto); **siwis, upmc-0 (donna), upmc-1 (uomo)** alternate per dettati (`ascolta`) e coppie di suoni (`suoni`). L'app usa l'MP3 quando esiste e la voce del dispositivo altrimenti.
+Conseguenze pratiche per chi scrive i contenuti:
+- dopo aver pubblicato un modulo, l'audio arriva da solo in pochi minuti; prima di modificare di nuovo il repository conviene aggiornare la copia locale (`git pull`), perché la procedura aggiunge un commit;
+- le frasi vengono lette così come sono scritte: punteggiatura e accenti corretti contano anche per la pronuncia;
+- per aggiungere un nuovo tipo di testo da pronunciare si modifica `testiDaLeggere` in `js/testi.js`.
+
 ---
 
 ## 3. Procedura «nuova lezione»
@@ -161,7 +173,8 @@ Quando lo studente scrive «nuova lezione» o aggiunge un file `A2Lxx Paolo.pptx
 5. **Verbi**: aggiungi a `tools/genera_verbi.py` i verbi nuovi e rigenera `verbi.json`.
 6. **Aggiorna `indice.json`**: nuovo modulo nella posizione cronologica giusta, nuova `versione`.
 7. **Valida**: `node tools/valida.mjs` deve terminare con `OK`. Poi `python3 tools/inventario.py` per aggiornare l'inventario.
-8. **Consegna** i file nuovi o modificati, ricorda allo studente come pubblicarli (vedi README) e aggiorna nel progetto `claude/app-inventario.md`.
+8. **Audio**: non serve fare nulla, la procedura GitHub lo genera dopo la pubblicazione (vedi 2.5).
+9. **Consegna** i file nuovi o modificati, ricorda allo studente come pubblicarli (vedi README) e aggiorna nel progetto `claude/app-inventario.md`.
 
 **Dove trovare i file.** Il codice e i contenuti stanno nel repository GitHub dello studente. Se il repository è pubblico (o se GitHub è collegato), clonalo per lavorare sui file reali e lanciare validatore e generatori. Se non è raggiungibile, lavora dall'inventario e da queste linee guida, chiedi allo studente di allegare i file che servono (es. `indice.json`) e consegna i JSON completi.
 

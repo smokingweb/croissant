@@ -1,11 +1,11 @@
 // Service worker: l'app funziona offline. Il guscio si serve dalla cache; i contenuti dalla rete quando possibile
 // (così i moduli nuovi arrivano subito) e dalla cache quando si è offline.
-const VERSION = "v6-2026-12-03";
+const VERSION = "v7-2026-12-03";
 const SHELL = `shell-${VERSION}`;
 const CONTENT = "content";
 const SHELL_FILES = [
   "./", "index.html", "manifest.webmanifest", "css/app.css",
-  "js/app.js", "js/util.js", "js/store.js", "js/srs.js", "js/content.js", "js/speech.js", "js/ui.js", "js/player.js", "js/views.js",
+  "js/app.js", "js/util.js", "js/store.js", "js/srs.js", "js/content.js", "js/speech.js", "js/ui.js", "js/player.js", "js/views.js", "js/testi.js",
   "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png",
 ];
 
@@ -35,15 +35,26 @@ self.addEventListener("activate", (e) => {
 self.addEventListener("fetch", (e) => {
   const url = new URL(e.request.url);
   if (e.request.method !== "GET" || url.origin !== location.origin) return;
-  if (url.pathname.includes("/content/")) {
+  // audio registrato: i file non cambiano mai (il nome è l'impronta del testo) → prima la cache, poi la rete
+  if (url.pathname.includes("/audio/") && url.pathname.endsWith(".mp3")) {
+    e.respondWith((async () => {
+      const c = await caches.open("audio-v1");
+      const key = url.pathname.slice(url.pathname.indexOf("audio/"));
+      const hit = await c.match(key);
+      if (hit) return hit;
+      try { const r = await fetch(e.request); if (r.ok) c.put(key, r.clone()); return r; } catch { return Response.error(); }
+    })());
+    return;
+  }
+  if (url.pathname.includes("/content/") || url.pathname.endsWith("/audio/indice.json")) {
     e.respondWith((async () => {
       const c = await caches.open(CONTENT);
       try {
         const r = await fetch(e.request, { cache: "no-cache" });
-        if (r.ok) c.put(url.pathname.slice(url.pathname.indexOf("content/")), r.clone());
+        if (r.ok) c.put(e.request, r.clone());
         return r;
       } catch {
-        return (await c.match(url.pathname.slice(url.pathname.indexOf("content/")))) || (await c.match(e.request)) || Response.error();
+        return (await c.match(e.request, { ignoreSearch: true })) || Response.error();
       }
     })());
     return;

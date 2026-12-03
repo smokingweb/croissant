@@ -1,6 +1,74 @@
 // Sintesi vocale francese con le voci del dispositivo (Web Speech API). Funziona offline se il sistema ha voci locali.
 // Sceglie automaticamente la voce migliore disponibile e aggira alcuni difetti noti di Chrome.
 import * as store from "./store.js";
+import { audioHash } from "./testi.js";
+
+// ---- audio registrato (MP3 generati con Piper, vedi tools/audio) ----
+const AUDIO_CACHE = "audio-v1";
+let manifest = null;                 // { principale, voci, byte, file: {voce: [impronte]} }
+const clips = new Map();             // impronta -> [voci]
+let player = null;
+export async function initAudio() {
+  try {
+    const r = await fetch("audio/indice.json", { cache: "no-cache" });
+    if (!r.ok) return;
+    manifest = await r.json();
+    clips.clear();
+    for (const [v, list] of Object.entries(manifest.file || {})) for (const h of list) { if (!clips.has(h)) clips.set(h, []); clips.get(h).push(v); }
+  } catch {}
+}
+export const recorded = () => !!manifest && clips.size > 0;
+export const audioInfo = () => manifest ? { voci: manifest.voci, principale: manifest.principale, file: [...clips.values()].reduce((s, v) => s + v.length, 0), byte: manifest.byte || 0, motore: manifest.motore } : null;
+const useRecorded = () => recorded() && (store.get().settings.audio || "registrato") === "registrato";
+function clipFor(text, { random = false, voice = null } = {}) {
+  if (!useRecorded()) return null;
+  const h = audioHash(text), vs = clips.get(h);
+  if (!vs) return null;
+  const v = voice && vs.includes(voice) ? voice : random ? vs[Math.floor(Math.random() * vs.length)] : vs.includes(manifest.principale) ? manifest.principale : vs[0];
+  return { url: `audio/${v}/${h}.mp3`, voice: v };
+}
+// Voce scelta a caso tra quelle registrate per un testo (per tenere la stessa voce tra «Ascolta» e «Lento»).
+export function randomVoice(text) {
+  const vs = useRecorded() ? clips.get(audioHash(text)) : null;
+  return vs ? vs[Math.floor(Math.random() * vs.length)] : null;
+}
+function playClip(c, slow) {
+  if (!player) player = new Audio();
+  const base = store.get().settings.velocita || 0.9;
+  player.pause();
+  player.src = c.url;
+  player.preservesPitch = true; player.mozPreservesPitch = true; player.webkitPreservesPitch = true;
+  // 0.9 è la velocità «normale» della sintesi: per i file registrati corrisponde a 1.
+  player.playbackRate = slow ? 0.6 : Math.min(1.25, Math.max(0.7, base / 0.9));
+  return new Promise((res) => {
+    const done = (ok) => { player.onended = player.onerror = null; res(ok); };
+    player.onended = () => done(true);
+    player.onerror = () => done(false);
+    player.play().catch(() => done(false));
+  });
+}
+// Scarica tutti i file audio per l'uso offline. onProgress(fatti, totale).
+export async function downloadAll(onProgress = () => {}) {
+  if (!recorded() || !("caches" in self)) throw new Error("Funzione non disponibile su questo browser");
+  const cache = await caches.open(AUDIO_CACHE);
+  const urls = [];
+  for (const [v, list] of Object.entries(manifest.file)) for (const h of list) urls.push(`audio/${v}/${h}.mp3`);
+  let done = 0;
+  const queue = [...urls];
+  const worker = async () => {
+    while (queue.length) {
+      const u = queue.shift();
+      try { if (!(await cache.match(u))) { const r = await fetch(u); if (r.ok) await cache.put(u, r); } } catch {}
+      onProgress(++done, urls.length);
+    }
+  };
+  await Promise.all(Array.from({ length: 6 }, worker));
+  return urls.length;
+}
+export async function offlineCount() {
+  if (!recorded() || !("caches" in self)) return 0;
+  try { return (await (await caches.open(AUDIO_CACHE)).keys()).length; } catch { return 0; }
+}
 
 const synth = typeof window !== "undefined" ? window.speechSynthesis : null;
 const isChrome = typeof navigator !== "undefined" && /Chrome\//.test(navigator.userAgent) && !/Edg\//.test(navigator.userAgent);
@@ -40,10 +108,11 @@ function ready() {
   });
 }
 
-export const available = () => !!synth && voices.length > 0;
-export const supported = () => !!synth;
+export const available = () => useRecorded() || (!!synth && voices.length > 0);
+export const supported = () => !!synth || recorded();
 export const list = () => voices.map((v) => ({ name: v.name, lang: v.lang, q: qualityLabel(v) }));
 export const bestIsLow = () => voices.length > 0 && quality(voices[0]) < 2;
+export const deviceVoices = () => !!synth && voices.length > 0;
 
 function chosen() {
   const name = store.get().settings.voce;
@@ -66,8 +135,14 @@ function pick(random) {
 let keepAlive = null;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-export async function speak(text, { slow = false, random = false } = {}) {
+export async function speak(text, { slow = false, random = false, voice = null } = {}) {
+  const c = clipFor(text, { random, voice });
+  if (c) {
+    synth?.cancel();
+    if (await playClip(c, slow)) return true;
+  }
   if (!synth) return false;
+  player?.pause();
   await ready();
   // Interrompere e ripartire subito fa tacere Chrome: interrompi solo se serve e lascia una breve pausa.
   if (synth.speaking || synth.pending) { synth.cancel(); await sleep(80); }
@@ -97,7 +172,7 @@ export async function speak(text, { slow = false, random = false } = {}) {
 export async function speakSeq(texts, { gap = 450, random = false } = {}) {
   for (const t of texts) { const ok = await speak(t, { random }); if (!ok) return; await sleep(gap); }
 }
-export const stop = () => { clearInterval(keepAlive); synth?.cancel(); };
+export const stop = () => { clearInterval(keepAlive); synth?.cancel(); player?.pause(); };
 
 let lastNotice = 0;
 function notify() {
