@@ -480,7 +480,7 @@ export function renderImpostazioni() {
       <div class="cell"><span class="cell-main">Velocità</span><span class="speed"></span></div>
       <button class="cell try"><span class="cell-main link">Prova la voce</span></button>
     </div>
-    ${!voices.length || speech.bestIsLow() ? `<aside class="callout warn inset-x"><p class="callout-h">Per una voce più naturale</p><p>Scarica una voce francese di qualità <b>Premium</b> o <b>Avanzata</b> (per esempio Amélie o Thomas):</p><ul><li><b>Mac</b>: Impostazioni di Sistema → Accessibilità → Contenuto letto ad alta voce → Voce di sistema → Gestisci voci… → Francese</li><li><b>iPhone e iPad</b>: Impostazioni → Accessibilità → Contenuto letto ad alta voce → Voci → Francese</li></ul><p>Poi riapri l'app: la voce migliore viene scelta in automatico.</p></aside>` : ""}
+    ${!voices.length || speech.bestIsLow() ? `<aside class="callout warn inset-x"><p class="callout-h">Sulla qualità della voce</p><p>Le app web possono usare solo le voci <b>preinstallate</b> nel sistema: le voci Premium scaricate a parte e quelle di Siri non sono accessibili, per una scelta di Apple. Su iPhone e iPad le voci preinstallate sono di solito migliori che sul Mac.</p><p>Se la voce non ti basta, la soluzione è l'audio registrato con voci di qualità, che stiamo provando.</p></aside>` : ""}
     <h2 class="sec">Aspetto</h2>
     <div class="group"><div class="cell"><span class="cell-main">Tema</span><span class="theme"></span></div></div>
     <h2 class="sec">Dati e backup</h2>

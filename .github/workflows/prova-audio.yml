@@ -1,0 +1,35 @@
+# Genera la pagina prove-audio/ con alcune frasi lette da voci francesi di Piper.
+# Parte quando cambia tools/audio-prova/ oppure a mano da GitHub (Actions → Prova audio → Run workflow).
+name: Prova audio
+on:
+  push:
+    branches: [main]
+    paths: ["tools/audio-prova/**", ".github/workflows/prova-audio.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: prova-audio
+jobs:
+  genera:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Installa Piper e ffmpeg
+        run: |
+          pip install piper-tts
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Genera le frasi di prova
+        run: python tools/audio-prova/genera.py
+      - name: Salva il risultato nel repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add prove-audio
+          git diff --cached --quiet && echo "Niente da salvare" && exit 0
+          git commit -m "Prova audio: frasi generate con Piper"
+          git pull --rebase origin main
+          git push origin HEAD:main
