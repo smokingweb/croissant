@@ -1,6 +1,6 @@
 // Service worker: l'app funziona offline. Il guscio si serve dalla cache; i contenuti dalla rete quando possibile
 // (così i moduli nuovi arrivano subito) e dalla cache quando si è offline.
-const VERSION = "v2-2026-12-03";
+const VERSION = "v3-2026-12-03";
 const SHELL = `shell-${VERSION}`;
 const CONTENT = "content";
 const SHELL_FILES = [
