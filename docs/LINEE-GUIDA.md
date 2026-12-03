@@ -111,8 +111,8 @@ Campi comuni:
 | `traduci` | `testo` (italiano), `risposte` | Elenca **tutte** le traduzioni corrette ragionevoli. |
 | `ordina` | `risposte` (1 frase), `it` | Le parole si mescolano dividendo la frase sugli spazi. |
 | `abbina` | `coppie` (≥ 3), `consegna` | `[["francese", "italiano"], …]`. |
-| `ascolta` | `testo`, `risposte`, `it` | Dettato: la voce del dispositivo legge `testo`. |
-| `suoni` | `opzioni` (2–3 parole), `it` | L'app ne pronuncia una a caso con voci diverse. |
+| `ascolta` | `testo`, `risposte`, `it` | Dettato: l'app legge `testo` con una delle tre voci registrate (o con la voce del dispositivo). Correzione graduata: punteggiatura ignorata, «quasi giusto» con pochi errori. |
+| `suoni` | `opzioni` (2–3 parole), `significati` (uno per opzione), `spiegazione`, `it` | L'app ne pronuncia una a caso con voci diverse. `spiegazione`: come si distinguono i suoni, con il confronto con l'italiano. |
 | `scrivi` | `consegna`, `spunti` (elenco) | Scrittura libera: non è corretta dall'app ma copiata per Claude. Non entra nel ripasso. |
 
 Regole per `risposte`:
