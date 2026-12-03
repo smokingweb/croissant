@@ -65,6 +65,10 @@
      ]
     },
     {
+     "t": "testo",
+     "md": "Negli esercizi «Ascolta e scegli» l'app pronuncia una delle parole, a volte con voci diverse. Dopo la risposta puoi riascoltarle **tutte una dopo l'altra** per sentire la differenza."
+    },
+    {
      "t": "italiano",
      "md": "- In italiano la *n* di *vento* si pronuncia; nelle vocali nasali francesi **non si sente**.\n- L'accento cade sempre sull'**ultima sillaba pronunciata**: *téléphone* → te-le-**fon**.\n- Le consonanti finali di solito sono mute (*petit, grand, vous*), ma possono legarsi alla parola dopo (**liaison**): *les amis* [lezami].\n- *gn* si pronuncia come in italiano: *montagne*."
     }
@@ -82,8 +86,13 @@
     "tu",
     "tout"
    ],
-   "it": "tu / tutto",
-   "id": "INT-suoni-01"
+   "it": "tu = tu · tout = tutto",
+   "id": "INT-suoni-01",
+   "significati": [
+    "tu",
+    "tutto"
+   ],
+   "spiegazione": "*tu* ha il suono [y], che in italiano non esiste: labbra arrotondate come per una **u**, lingua in avanti come per una **i**. *tout* ha il suono **ou** = la **u** italiana."
   },
   {
    "tipo": "suoni",
@@ -94,8 +103,13 @@
     "vu",
     "vous"
    ],
-   "it": "visto / voi",
-   "id": "INT-suoni-02"
+   "it": "vu = visto · vous = voi",
+   "id": "INT-suoni-02",
+   "significati": [
+    "visto",
+    "voi"
+   ],
+   "spiegazione": "*vu* [vy]: **u** francese (labbra da «u», lingua da «i»). *vous* [vu]: come la **u** italiana."
   },
   {
    "tipo": "suoni",
@@ -106,8 +120,13 @@
     "rue",
     "roue"
    ],
-   "it": "via / ruota",
-   "id": "INT-suoni-03"
+   "it": "rue = via, strada · roue = ruota",
+   "id": "INT-suoni-03",
+   "significati": [
+    "via, strada",
+    "ruota"
+   ],
+   "spiegazione": "*rue* [ʁy] con la **u** francese; *roue* [ʁu] con **ou** = **u** italiana."
   },
   {
    "tipo": "suoni",
@@ -118,8 +137,13 @@
     "dessus",
     "dessous"
    ],
-   "it": "sopra / sotto",
-   "id": "INT-suoni-04"
+   "it": "dessus = sopra · dessous = sotto",
+   "id": "INT-suoni-04",
+   "significati": [
+    "sopra",
+    "sotto"
+   ],
+   "spiegazione": "*dessus* finisce con la **u** francese [y]; *dessous* con **ou** [u]. Trucco: la «u» stretta e acuta di *dessus* sta **sopra**."
   },
   {
    "tipo": "suoni",
@@ -131,8 +155,14 @@
     "vont",
     "vin"
    ],
-   "it": "vento / vanno / vino",
-   "id": "INT-suoni-05"
+   "it": "vent = vento · vont = vanno (ils vont) · vin = vino",
+   "id": "INT-suoni-05",
+   "significati": [
+    "vento",
+    "vanno (ils vont)",
+    "vino"
+   ],
+   "spiegazione": "Tre vocali nasali, e la **n** non si pronuncia: **an/en** = «a» nasale scura; **on** = «o» nasale con le labbra arrotondate; **in/ain** = «e» aperta nasale."
   },
   {
    "tipo": "suoni",
@@ -144,8 +174,14 @@
     "long",
     "lin"
    ],
-   "it": "lento / lungo / lino",
-   "id": "INT-suoni-06"
+   "it": "lent = lento · long = lungo · lin = lino",
+   "id": "INT-suoni-06",
+   "significati": [
+    "lento",
+    "lungo",
+    "lino"
+   ],
+   "spiegazione": "Stesse tre nasali: **en** (a nasale), **on** (o nasale, labbra arrotondate), **in** (e aperta nasale). In italiano la n di *lento* si sente, in francese no."
   },
   {
    "tipo": "suoni",
@@ -156,8 +192,13 @@
     "blanc",
     "blond"
    ],
-   "it": "bianco / biondo",
-   "id": "INT-suoni-07"
+   "it": "blanc = bianco · blond = biondo",
+   "id": "INT-suoni-07",
+   "significati": [
+    "bianco",
+    "biondo"
+   ],
+   "spiegazione": "**an** = «a» nasale, bocca aperta; **on** = «o» nasale, labbra arrotondate e più chiuse."
   },
   {
    "tipo": "suoni",
@@ -168,8 +209,13 @@
     "poisson",
     "poison"
    ],
-   "it": "pesce / veleno",
-   "id": "INT-suoni-08"
+   "it": "poisson = pesce · poison = veleno",
+   "id": "INT-suoni-08",
+   "significati": [
+    "pesce",
+    "veleno"
+   ],
+   "spiegazione": "**ss** = s sorda, come in «sasso»; **s** tra due vocali = s sonora, come in «rosa» pronunciato al nord. Sbagliarla cambia *pesce* in *veleno*!"
   },
   {
    "tipo": "suoni",
@@ -180,8 +226,13 @@
     "dessert",
     "désert"
    ],
-   "it": "dessert / deserto",
-   "id": "INT-suoni-09"
+   "it": "dessert = dessert, dolce · désert = deserto",
+   "id": "INT-suoni-09",
+   "significati": [
+    "dessert, dolce",
+    "deserto"
+   ],
+   "spiegazione": "*dessert*: **ss** sorda [s]; *désert*: **s** tra vocali, sonora [z]. Anche l'accento cambia: *de-* con e muta, *dé-* con é chiusa."
   },
   {
    "tipo": "suoni",
@@ -192,9 +243,13 @@
     "ils sont",
     "ils ont"
    ],
-   "it": "sono / hanno",
-   "spiegazione": "In *ils ont* la s si lega alla vocale e si sente [z].",
-   "id": "INT-suoni-10"
+   "it": "ils sont = sono · ils ont = hanno",
+   "spiegazione": "In *ils ont* la **s** di *ils* si lega alla vocale che segue (*liaison*) e suona [z]: «il-**z**on». In *ils sont* c'è una s sorda: «il-**s**on».",
+   "id": "INT-suoni-10",
+   "significati": [
+    "sono",
+    "hanno"
+   ]
   },
   {
    "tipo": "suoni",
@@ -205,8 +260,13 @@
     "chou",
     "joue"
    ],
-   "it": "cavolo / guancia",
-   "id": "INT-suoni-11"
+   "it": "chou = cavolo · joue = guancia (anche: il joue = gioca)",
+   "id": "INT-suoni-11",
+   "significati": [
+    "cavolo",
+    "guancia (anche: il joue = gioca)"
+   ],
+   "spiegazione": "*ch* [ʃ] = il suono di **sc** in «scena». *j* [ʒ] è lo stesso suono ma con la vibrazione delle corde vocali: in italiano non esiste da solo; prova a dire «sc» di *scena* facendo vibrare la gola."
   },
   {
    "tipo": "suoni",
@@ -217,8 +277,13 @@
     "le",
     "les"
    ],
-   "it": "il / i",
-   "id": "INT-suoni-12"
+   "it": "le = il, lo · les = i, gli, le",
+   "id": "INT-suoni-12",
+   "significati": [
+    "il, lo",
+    "i, gli, le"
+   ],
+   "spiegazione": "*le* [lə] ha la **e muta**: una «e» rilassata, con le labbra appena arrotondate. *les* [le] ha la **é chiusa**, come in «perché»."
   },
   {
    "tipo": "ascolta",

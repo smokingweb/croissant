@@ -399,12 +399,20 @@ const RENDER = {
     const { e } = ctx.item;
     const target = e.opzioni[Math.floor(Math.random() * e.opzioni.length)];
     ctx.body.innerHTML = `<p class="ex-instr">Quale parola senti? Ogni volta può cambiare voce.</p>
-      <div class="listen"><button class="listen-btn big">${icon("orecchio")}<span>Riascolta</span></button></div>`;
+      <div class="listen"><button class="listen-btn big">${icon("orecchio")}<span>Riascolta</span></button><button class="listen-btn slow">${icon("audio")}<span>Lento</span></button></div>`;
     const say = () => speech.speak(target, { random: true });
     ctx.body.querySelector(".big").onclick = say;
+    ctx.body.querySelector(".slow").onclick = () => speech.speak(target, { slow: true });
     setTimeout(say, 300);
     if (!speech.available()) ctx.body.insertAdjacentHTML("beforeend", '<p class="fb-note">Questo esercizio richiede una voce francese sul dispositivo (Impostazioni del sistema → Voci).</p>');
-    choiceFlow(ctx, e.opzioni, target, { spieg: (e.spiegazione ? e.spiegazione + "\n\n" : "") + `Significati: ${e.it}.`, frase: target, keepOrder: true });
+    const sig = e.significati || [];
+    const pairs = `<p class="fb-heard">Hai sentito: <b lang="fr">${esc(target)}</b></p>
+      <div class="pairs">${e.opzioni.map((w, i) => `<div class="pair ${w === target ? "is-target" : ""}"><button class="icon-btn audio" data-say="${esc(w)}" aria-label="Ascolta ${esc(w)}">${icon("audio")}</button><span lang="fr"><b>${esc(w)}</b></span><span class="muted">${esc(sig[i] || "")}</span></div>`).join("")}</div>
+      <button class="btn tinted small say-all">${icon("orecchio")}<span>Ascolta tutte, una dopo l'altra</span></button>`;
+    choiceFlow(ctx, e.opzioni, target, {
+      spieg: e.spiegazione || (e.it ? `Significati: ${e.it}.` : ""), keepOrder: true, extra: pairs,
+      after: (fb) => fb.querySelector(".say-all")?.addEventListener("click", () => speech.speakSeq(e.opzioni)),
+    });
   },
   ordina(ctx) {
     const { e } = ctx.item;
@@ -511,7 +519,7 @@ const RENDER = {
   },
 };
 
-function choiceFlow(ctx, options, correct, { spieg, it, frase, keepOrder = false } = {}) {
+function choiceFlow(ctx, options, correct, { spieg, it, frase, keepOrder = false, extra = "", after } = {}) {
   const opts = keepOrder ? options : shuffle(options);
   const list = h(`<div class="choices" role="list">${opts.map((o, k) => `<button class="choice" role="listitem" data-v="${esc(o)}"><span class="key">${k + 1}</span><span class="txt">${mdInline(o)}</span></button>`).join("")}</div>`);
   ctx.inp.append(list);
@@ -520,7 +528,8 @@ function choiceFlow(ctx, options, correct, { spieg, it, frase, keepOrder = false
     const ok = b.dataset.v === correct;
     list.querySelectorAll(".choice").forEach((x) => { x.disabled = true; if (x.dataset.v === correct) x.classList.add("right"); });
     if (!ok) b.classList.add("wrong");
-    showFeedback(ctx, ok ? "ok" : "no", { atteso: ok ? null : correct, frase, spieg, it });
+    showFeedback(ctx, ok ? "ok" : "no", { atteso: extra ? null : ok ? null : correct, frase, spieg, it, extra });
+    after?.(ctx.fb);
     finishActions(ctx, { g: ok ? 3 : 1, detail: { dato: b.dataset.v, atteso: correct } });
   };
   list.addEventListener("click", (ev) => { const b = ev.target.closest(".choice"); if (b) pickIt(b); });

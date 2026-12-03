@@ -68,6 +68,8 @@ for (const [file, d] of mods) {
     if (e.opzioni && e.tipo === "completa" && !e.opzioni.includes(e.risposte[0])) err(`${w}: la risposta non è tra le opzioni`);
     if (e.tipo === "abbina" && e.coppie.length < 3) err(`${w}: servono almeno 3 coppie`);
     if (e.tipo === "suoni" && e.opzioni.length < 2) err(`${w}: servono almeno 2 opzioni`);
+    if (e.tipo === "suoni" && e.significati && e.significati.length !== e.opzioni.length) err(`${w}: «significati» deve avere un elemento per ogni opzione`);
+    if (e.tipo === "suoni" && !e.significati) warn(`${w}: aggiungi «significati» (uno per opzione) per mostrare cosa vuol dire ogni parola`);
     if (e.tipo === "ordina" && e.risposte[0].split(" ").length < 3) warn(`${w}: frase molto corta`);
   }
 }

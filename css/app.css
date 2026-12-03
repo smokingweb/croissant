@@ -420,6 +420,12 @@ body.in-player { overflow: hidden; }
 .analysis .d-miss::before { content: "+ "; opacity: 0.6; font-weight: 400; }
 .analysis .d-extra s { color: var(--red); text-decoration-thickness: 1.5px; opacity: 0.8; }
 .analysis .d-punct { color: var(--label2); }
+.fb-heard { margin: 8px 0 6px; font-size: 16px; }
+.pairs { display: flex; flex-direction: column; gap: 2px; margin: 0 0 10px; }
+.pair { display: grid; grid-template-columns: 36px auto 1fr; align-items: center; gap: 10px; padding: 4px 8px 4px 4px; border-radius: 12px; font-size: 17px; }
+.pair.is-target { background: color-mix(in srgb, var(--green) 14%, transparent); }
+.pair .muted { font-size: 15px; }
+.say-all { margin: 2px 0 4px; }
 .fb-sum { margin: 2px 0 0; font-size: 13px; color: var(--label2); letter-spacing: -0.08px; }
 .fb-tip { margin: 12px 0 0; padding: 10px 12px; border-radius: 12px; background: color-mix(in srgb, var(--indigo) 9%, var(--mat-strong)); border: 0.5px solid color-mix(in srgb, var(--indigo) 18%, transparent); font-size: 15px; }
 .fb-tip p { margin: 0 0 8px; }

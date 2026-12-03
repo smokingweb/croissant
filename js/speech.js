@@ -77,7 +77,9 @@ export async function speak(text, { slow = false, random = false } = {}) {
     const v = pick(random);
     if (v) u.voice = v;
     u.lang = v?.lang || "fr-FR";
-    u.rate = slow ? 0.65 : store.get().settings.velocita || 0.9;
+    const base = store.get().settings.velocita || 0.9;
+    // «Lento» è circa la metà della velocità scelta (prima era solo il 25% più lento).
+    u.rate = slow ? Math.max(0.35, +(base * 0.5).toFixed(2)) : base;
     let started = false;
     const done = (ok) => { clearInterval(keepAlive); keepAlive = null; clearTimeout(guard); res(ok); };
     u.onstart = () => {
@@ -90,6 +92,10 @@ export async function speak(text, { slow = false, random = false } = {}) {
     const guard = setTimeout(() => { if (!started && !synth.speaking) { notify(); done(false); } }, 2500);
     synth.speak(u);
   });
+}
+// Legge più testi uno dopo l'altro, con una pausa tra l'uno e l'altro.
+export async function speakSeq(texts, { gap = 450, random = false } = {}) {
+  for (const t of texts) { const ok = await speak(t, { random }); if (!ok) return; await sleep(gap); }
 }
 export const stop = () => { clearInterval(keepAlive); synth?.cancel(); };
 
