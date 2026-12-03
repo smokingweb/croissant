@@ -1,4 +1,4 @@
-# Linee guida per i contenuti dell'app «Français»
+# Linee guida per i contenuti dell'app «Croissant»
 
 Documento di riferimento per Claude (e per chiunque scriva contenuti). L'app è un **motore** che legge file JSON: per arricchirla si aggiungono o modificano solo i file in `content/`. Il codice in `js/` non va toccato per aggiungere lezioni.
 

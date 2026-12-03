@@ -5,7 +5,7 @@ import json, os
 R = os.path.join(os.path.dirname(__file__), "..")
 C = lambda p: os.path.join(R, "content", p)
 idx = json.load(open(C("indice.json"), encoding="utf-8"))
-L = ["# Inventario dei contenuti dell'app «Français»", "",
+L = ["# Inventario dei contenuti dell'app «Croissant»", "",
      f"Versione contenuti: **{idx['versione']}** (aggiornato {idx['aggiornato']}). Generato da tools/inventario.py: va rigenerato a ogni aggiornamento.", ""]
 for m in idx["moduli"]:
     d = json.load(open(C(m["file"]), encoding="utf-8"))

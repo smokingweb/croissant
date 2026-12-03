@@ -17,7 +17,7 @@ const TABS = [
 function shell() {
   const nav = TABS.map(([id, label, ic]) => `<a href="#${id}" class="tab" data-tab="${id}">${icon(ic)}<span>${label}</span></a>`).join("");
   document.getElementById("tabbar").innerHTML = nav;
-  document.getElementById("sidebar").innerHTML = `<div class="side-brand"><span class="app-icon" aria-hidden="true">Fr</span><div><b>Français</b><span>Il mio corso A2</span></div></div>
+  document.getElementById("sidebar").innerHTML = `<div class="side-brand"><img class="app-icon" src="icons/icon-192.png" alt="" aria-hidden="true"><div><b>Croissant</b><span>Mon cours de français</span></div></div>
     <button class="side-search">${icon("cerca")}<span>Cerca</span><kbd>/</kbd></button>
     <nav class="side-nav">${nav}</nav>`;
   document.querySelector(".side-search").onclick = V.openSearch;
@@ -41,7 +41,7 @@ function route() {
     case "impostazioni": V.renderImpostazioni(); break;
     default: V.renderOggi();
   }
-  document.title = (document.querySelector(".large-title")?.textContent || "Oggi") + " · Français";
+  document.title = (document.querySelector(".large-title")?.textContent || "Oggi") + " · Croissant";
 }
 
 // barra di navigazione compatta quando si scorre (titoli grandi HIG)

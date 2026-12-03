@@ -1,4 +1,4 @@
-# Français — il mio corso
+# Croissant — Mon cours de français
 
 Web app installabile (PWA) per studiare il francese: teoria con confronto con l'italiano, esercizi di molti tipi, lessico con ricerca, coniugatore e ripasso programmato. Funziona offline e non dipende da servizi esterni.
 

@@ -1,4 +1,4 @@
-# Inventario dei contenuti dell'app «Français»
+# Inventario dei contenuti dell'app «Croissant»
 
 Versione contenuti: **2026-12-03.1** (aggiornato 2026-12-03). Generato da tools/inventario.py: va rigenerato a ogni aggiornamento.
 
