@@ -2,7 +2,7 @@
 import * as store from "./store.js";
 import { loadAll, C } from "./content.js";
 import { setHooks, closeActive } from "./player.js";
-import { icon, closeTopSheet } from "./ui.js";
+import { icon, closeTopSheet, toast } from "./ui.js";
 import * as V from "./views.js";
 
 const TABS = [
@@ -68,6 +68,7 @@ async function boot() {
     if (e.key === "Escape" && closeTopSheet()) return;
     if (e.key === "/" && !e.target.closest("input,textarea,select") && !document.body.classList.contains("in-player")) { e.preventDefault(); V.openSearch(); }
   });
+  window.addEventListener("voce-muta", () => toast("La voce non è partita: controlla il volume o scegli un'altra voce nelle Impostazioni"));
   route();
   if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
     try { navigator.serviceWorker.register("sw.js").catch(() => {}); } catch {}

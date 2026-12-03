@@ -475,11 +475,12 @@ export function renderImpostazioni() {
     </div>
     <h2 class="sec">Audio</h2>
     <div class="group">
-      ${voices.length ? `<label class="cell"><span class="cell-main">Voce</span><select class="voice">${voices.map((v) => `<option ${v.name === set.voce ? "selected" : ""} value="${esc(v.name)}">${esc(v.name)} (${esc(v.lang)})</option>`).join("")}</select></label>`
-        : `<div class="cell tall"><span class="cell-main"><span>Nessuna voce francese trovata</span><span class="cell-sub">Aggiungila dalle impostazioni del sistema (su iPhone: Impostazioni → Accessibilità → Contenuto letto ad alta voce → Voci).</span></span></div>`}
+      ${voices.length ? `<label class="cell"><span class="cell-main">Voce</span><span class="select-wrap"><select class="voice"><option value="" ${!set.voce ? "selected" : ""}>Automatica · ${esc(voices[0].name)}</option>${voices.map((v) => `<option ${v.name === set.voce ? "selected" : ""} value="${esc(v.name)}">${esc(v.name)} · ${esc(v.q)}</option>`).join("")}</select></span></label>`
+        : `<div class="cell tall"><span class="cell-main"><span>Nessuna voce francese trovata</span><span class="cell-sub">Aggiungine una dalle impostazioni del sistema (istruzioni qui sotto).</span></span></div>`}
       <div class="cell"><span class="cell-main">Velocità</span><span class="speed"></span></div>
       <button class="cell try"><span class="cell-main link">Prova la voce</span></button>
     </div>
+    ${!voices.length || speech.bestIsLow() ? `<aside class="callout warn inset-x"><p class="callout-h">Per una voce più naturale</p><p>Scarica una voce francese di qualità <b>Premium</b> o <b>Avanzata</b> (per esempio Amélie o Thomas):</p><ul><li><b>Mac</b>: Impostazioni di Sistema → Accessibilità → Contenuto letto ad alta voce → Voce di sistema → Gestisci voci… → Francese</li><li><b>iPhone e iPad</b>: Impostazioni → Accessibilità → Contenuto letto ad alta voce → Voci → Francese</li></ul><p>Poi riapri l'app: la voce migliore viene scelta in automatico.</p></aside>` : ""}
     <h2 class="sec">Aspetto</h2>
     <div class="group"><div class="cell"><span class="cell-main">Tema</span><span class="theme"></span></div></div>
     <h2 class="sec">Dati e backup</h2>
@@ -496,7 +497,7 @@ export function renderImpostazioni() {
     set[k] = Math.min(+sp.dataset.max, Math.max(+sp.dataset.min, set[k] + dir * step));
     sp.querySelector("output").textContent = set[k]; store.save();
   }));
-  body.querySelector(".voice")?.addEventListener("change", (e) => { set.voce = e.target.value; store.save(); speech.speak("Bonjour, je suis votre voix française."); });
+  body.querySelector(".voice")?.addEventListener("change", (e) => { set.voce = e.target.value; store.save(); speech.speak("Bonjour ! Je suis votre voix française."); });
   body.querySelector(".speed").append(segmented([["0.75", "Lenta"], ["0.9", "Normale"], ["1", "Veloce"]], String(set.velocita), (v) => { set.velocita = +v; store.save(); }));
   body.querySelector(".theme").append(segmented([["auto", "Auto"], ["light", "Chiaro"], ["dark", "Scuro"]], set.tema, (v) => { set.tema = v; store.save(); applyTheme(); }));
   body.querySelector(".try").onclick = () => speech.speak("Bonjour ! Aujourd'hui, il fait beau.");
