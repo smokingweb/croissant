@@ -477,16 +477,16 @@ export function renderImpostazioni() {
     </div>
     <h2 class="sec">Audio</h2>
     <div class="group">
-      ${info ? `<div class="cell"><span class="cell-main"><span>Fonte</span><span class="cell-sub">${set.audio === "dispositivo" ? "Sintesi vocale del dispositivo" : "Audio registrato, con la voce del dispositivo per i testi non registrati"}</span></span><span class="src"></span></div>` : ""}
+      ${info ? `<div class="cell"><span class="cell-main">Fonte</span><span class="src"></span></div>` : ""}
       <div class="cell"><span class="cell-main">Velocità</span><span class="speed"></span></div>
       <button class="cell try"><span class="cell-main link">Prova l'audio</span></button>
     </div>
-    ${info ? `<p class="footnote pad-x">Audio registrato con ${esc(info.motore || "Piper")}: ${info.file} file (${(info.byte / 1048576).toFixed(1).replace(".", ",")} MB). Voce principale: ${esc(info.voci[info.principale] || info.principale)}; nei dettati e nei suoni si alternano ${Object.values(info.voci).map(esc).join(", ")}.</p>
+    ${info ? `<p class="footnote pad-x">${set.audio === "dispositivo" ? "Ora usi la sintesi vocale del dispositivo." : `Audio registrato con ${esc(info.motore || "Piper")}: voce principale ${esc((info.voci[info.principale] || info.principale).split(" · ")[0])}; nei dettati e nei suoni si alternano tre voci diverse. I testi non registrati usano la voce del dispositivo.`}</p>
     <div class="group mt"><button class="cell dl"><span class="cell-main"><span class="link">Scarica tutto l'audio per l'uso offline</span><span class="cell-sub dl-status">Controllo…</span></span></button></div>` : ""}
     <h2 class="sec">Voce del dispositivo</h2>
     <div class="group">
       ${voices.length ? `<label class="cell"><span class="cell-main">Voce</span><span class="select-wrap"><select class="voice"><option value="" ${!set.voce ? "selected" : ""}>Automatica · ${esc(voices[0].name)}</option>${voices.map((v) => `<option ${v.name === set.voce ? "selected" : ""} value="${esc(v.name)}">${esc(v.name)} · ${esc(v.q)}</option>`).join("")}</select></span></label>`
-        : `<div class="cell tall"><span class="cell-main"><span>Nessuna voce francese trovata</span><span class="cell-sub">Aggiungine una dalle impostazioni del sistema (istruzioni qui sotto).</span></span></div>`}
+        : `<div class="cell tall"><span class="cell-main"><span>Nessuna voce francese trovata</span><span class="cell-sub">${info && set.audio !== "dispositivo" ? "Non serve finché usi l’audio registrato." : "Aggiungine una dalle impostazioni del sistema (istruzioni qui sotto)."}</span></span></div>`}
     </div>
     ${(!info || set.audio === "dispositivo") && (!voices.length || speech.bestIsLow()) ? `<aside class="callout warn inset-x"><p class="callout-h">Sulla qualità della voce</p><p>Le app web possono usare solo le voci <b>preinstallate</b> nel sistema: le voci Premium scaricate a parte e quelle di Siri non sono accessibili, per una scelta di Apple. Su iPhone e iPad le voci preinstallate sono di solito migliori che sul Mac.</p><p>Se la voce non ti basta, la soluzione è l'audio registrato con voci di qualità, che stiamo provando.</p></aside>` : ""}
     <h2 class="sec">Aspetto</h2>
