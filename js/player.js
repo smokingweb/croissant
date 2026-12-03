@@ -1,5 +1,5 @@
 // Il «player»: esegue una sessione di esercizi di qualsiasi tipo, con correzione, suggerimento e secondo tentativo.
-import { h, esc, md, mdInline, check, diffWords, shuffle, plural, today } from "./util.js";
+import { h, esc, md, mdInline, check, shuffle, plural, today, analyze, verdict, charMarks, stripAccents } from "./util.js";
 import { icon, accentBar, toast, sheet, alertBox, copyText } from "./ui.js";
 import { C } from "./content.js";
 import * as store from "./store.js";
@@ -13,6 +13,71 @@ export const setHooks = (o) => Object.assign(hooks, o);
 
 const TIPO_LABEL = { completa: "Completa", scelta: "Scegli", errore: "Trova la frase corretta", trasforma: "Trasforma", traduci: "Traduci in francese", ordina: "Riordina", abbina: "Abbina", ascolta: "Dettato", suoni: "Ascolta e scegli", scrivi: "Scrittura", lx: "Lessico", cj: "Coniugazione" };
 const PERS = ["je", "tu", "il / elle", "nous", "vous", "ils / elles"];
+
+// ---- confusioni tipiche: nota breve, confronto con l'italiano e scheda di teoria ----
+const CONFUSIONI = [
+  [["du", "le"], "*du café* = **del** caffè (partitivo, una quantità qualsiasi); *le café* = **il** caffè (quello preciso).", "partitivi"],
+  [["du", "de"], "*du* = de + le (partitivo); dopo una negazione o una quantità resta solo *de*: *pas de café*.", "partitivi"],
+  [["de", "des"], "*des* = dei/delle (plurale); *de* dopo negazione o quantità: *pas de pommes*.", "partitivi"],
+  [["de la", "de"], "Dopo una negazione *de la* diventa *de*: *pas de viande*.", "partitivi"],
+  [["le", "les"], "*le* = il (suono «e» muta), *les* = i/le (suono «é» chiuso): ascolta la vocale.", "pronuncia"],
+  [["le", "la"], "Il genere spesso non coincide con l'italiano: impara ogni nome con il suo articolo.", "partitivi"],
+  [["et", "est"], "*et* = **e**, *est* = **è** (verbo être): si pronunciano uguali, decide il senso.", "presente-irregolari"],
+  [["a", "à"], "*a* = **ha** (avoir); *à* = **a** (preposizione). Prova a sostituire con *avait*: se funziona, è *a*.", "presente-irregolari"],
+  [["ou", "où"], "*ou* = **o/oppure**; *où* = **dove**.", "relativi"],
+  [["ce", "se"], "*ce* = questo/ciò; *se* = **si** riflessivo (*il se lève*).", "pronominali"],
+  [["son", "sont"], "*son* = **suo**; *sont* = **sono** (ils sont).", "possessivi"],
+  [["ces", "ses"], "*ces* = **questi**; *ses* = **suoi/sue**.", "possessivi"],
+  [["sa", "ça"], "*sa* = **sua**; *ça* = **ciò, questo**.", "possessivi"],
+  [["on", "ont"], "*on* = si/noi; *ont* = **hanno** (ils ont).", "presente-irregolari"],
+  [["la", "là"], "*la* = la (articolo o pronome); *là* = **lì**.", "pronuncia"],
+  [["qui", "que"], "*qui* = che soggetto (segue il verbo); *que* = che oggetto (segue un soggetto).", "relativi"],
+];
+const ENDINGS = /(é|ée|és|ées|er|ez|ais|ait|aient|ai)$/;
+function confusionNotes(A) {
+  const notes = [], seen = new Set();
+  for (const t of A.tokens) {
+    if (!["parola", "orto"].includes(t.t)) continue;
+    const a = stripAccents(t.g.w.toLowerCase()), b = stripAccents(t.e.w.toLowerCase()), ga = t.g.w.toLowerCase(), eb = t.e.w.toLowerCase();
+    for (const [pair, txt, tag] of CONFUSIONI) {
+      const ok = (pair.includes(ga) && pair.includes(eb) && ga !== eb) || (pair.includes(a) && pair.includes(b) && a !== b);
+      if (ok && !seen.has(txt)) { seen.add(txt); notes.push([txt, tag]); }
+    }
+    const ma = ga.match(ENDINGS), mb = eb.match(ENDINGS);
+    if (ma && mb && ga.slice(0, -ma[0].length) === eb.slice(0, -mb[0].length) && !seen.has("end")) {
+      seen.add("end");
+      notes.push(["Le desinenze *-é, -er, -ez* (e spesso *-ais, -ait*) si pronunciano quasi uguali: non decide l'orecchio ma la grammatica (participio, infinito, persona, tempo).", "passe-compose"]);
+    }
+  }
+  return notes;
+}
+const marked = (got, exp) => charMarks(got, exp).map((x) => (x.mark ? `<mark>${esc(x.c)}</mark>` : esc(x.c))).join("");
+function accMarks(got, exp) {
+  const g = [...got.normalize("NFC")], e = [...exp.normalize("NFC")];
+  if (g.length !== e.length) return marked(got, exp);
+  return e.map((c, i) => (c.toLowerCase() !== (g[i] || "").toLowerCase() ? `<mark class="m-acc">${esc(c)}</mark>` : esc(c))).join("");
+}
+function analysisHTML(A) {
+  const P = (t) => esc(t.e?.pre || ""), Q = (t) => esc(t.e?.post || "");
+  const parts = A.tokens.map((t) => {
+    if (t.t === "punct") return `<span class="d-punct">${esc(t.e.raw)}</span>`;
+    if (t.t === "ok") return `${P(t)}${esc(t.e.w)}${Q(t)}`;
+    if (t.t === "acc") return `${P(t)}<span class="d-acc" title="accento">${accMarks(t.g.w, t.e.w)}</span>${Q(t)}`;
+    if (t.t === "orto") return `${P(t)}<span class="d-sub" title="ortografia"><s>${esc(t.g.w)}</s><span class="d-arrow">→</span><span class="d-fix">${marked(t.g.w, t.e.w)}</span></span>${Q(t)}`;
+    if (t.t === "parola") return `${P(t)}<span class="d-sub word" title="parola diversa"><s>${esc(t.g.w)}</s><span class="d-arrow">→</span><span class="d-fix">${esc(t.e.w)}</span></span>${Q(t)}`;
+    if (t.t === "miss") return `${P(t)}<span class="d-miss" title="parola mancante">${esc(t.e.w)}</span>${Q(t)}`;
+    return `<span class="d-extra" title="parola in più"><s>${esc(t.g.w)}</s></span>`;
+  });
+  const c = A.counts, bits = [];
+  if (c.orto) bits.push(plural(c.orto, "di ortografia", "di ortografia"));
+  if (c.parola) bits.push(plural(c.parola, "parola diversa", "parole diverse"));
+  if (c.miss) bits.push(plural(c.miss, "parola mancante", "parole mancanti"));
+  if (c.extra) bits.push(plural(c.extra, "parola in più", "parole in più"));
+  const sum = A.errors ? `${plural(A.errors, "errore", "errori")} su ${plural(A.words, "parola", "parole")}: ${bits.join(", ")}` : "";
+  const accTxt = c.acc ? `${plural(c.acc, "accento da sistemare", "accenti da sistemare")}` : "";
+  const notes = confusionNotes(A).map(([txt, tag]) => `<div class="fb-tip">${md(txt)}${C.theory.has(tag) ? `<button class="chip tag" data-tag="${esc(tag)}">${icon("teoria")}<span>${esc(C.theory.get(tag).titolo)}</span></button>` : ""}</div>`).join("");
+  return `<p class="analysis" lang="fr">${parts.join(" ")}</p>${sum || accTxt ? `<p class="fb-sum">${esc([sum, accTxt].filter(Boolean).join(" · "))}</p>` : ""}${notes}`;
+}
 
 // ---- costruzione dell'«item» da una carta ----
 function vocabAnswers(v) {
@@ -206,18 +271,19 @@ function primary(ctx, label, fn) {
 }
 
 // feedback dopo la risposta
-function showFeedback(ctx, kind, { atteso, dato, frase, spieg, it, diff, extra } = {}) {
+function showFeedback(ctx, kind, { atteso, dato, frase, spieg, it, analysis, extra } = {}) {
   const { fb, item, S } = ctx;
-  const titles = { ok: "Esatto!", acc: "Quasi: attenzione agli accenti", no: "Non è corretto", hint: "Non ancora" };
-  const ico = { ok: "ok", acc: "info", no: "chiudi", hint: "lampadina" };
-  fb.className = "ex-feedback show " + kind;
+  const titles = { ok: "Esatto!", acc: "Quasi: attenzione agli accenti", quasi: "Quasi giusto", no: "Non è corretto", hint: "Non ancora" };
+  const ico = { ok: "ok", acc: "info", quasi: "info", no: "chiudi", hint: "lampadina" };
+  fb.className = "ex-feedback show " + (kind === "quasi" ? "acc" : kind);
   fb.innerHTML = `<div class="fb-head">${icon(ico[kind])}<strong>${titles[kind]}</strong></div>
-    ${diff ? `<p class="diff" lang="fr">${diff.map((d) => `<span class="d-${d.s}">${esc(d.w)}</span>`).join(" ")}</p>` : ""}
+    ${analysis ? analysisHTML(analysis) : ""}
     ${atteso && kind !== "hint" ? `<p class="fb-answer"><span class="footnote">Risposta corretta</span><span lang="fr">${esc(atteso)}</span>${frase ? audioBtn("Ascolta la frase") : ""}</p>` : ""}
     ${extra || ""}
     ${spieg ? `<div class="fb-expl">${md(spieg)}</div>` : ""}
     ${it ? `<p class="fb-it">${esc(it)}</p>` : ""}`;
   fb.querySelector(".audio")?.addEventListener("click", () => speech.speak(frase));
+  wireTags(fb);
   if (frase && kind !== "hint" && speech.available()) speech.speak(frase);
 }
 
@@ -240,20 +306,26 @@ function finishActions(ctx, { canOverride = false, g, detail } = {}) {
 }
 
 // valutazione di una risposta scritta con un secondo tentativo dopo il suggerimento
-function typedFlow(ctx, answers, { hint, frase, spieg, it, aiutoAuto = true, onArticle, showFull = false } = {}) {
+function typedFlow(ctx, answers, { hint, frase, spieg, it, aiutoAuto = true, onArticle, showFull = false, graded = null } = {}) {
   const submit = () => {
     const val = ctx.field.value;
     if (!val.trim()) { ctx.field.focus(); return; }
     let r = check(val, answers);
     if (r.esito === "no" && onArticle) { const r2 = onArticle(val); if (r2) r = r2; }
     const fr = typeof frase === "function" ? frase(r.atteso) : frase;
+    const shown = showFull ? frase(val) : val;
     if (showFull) r = { ...r, atteso: fr };
     if (r.esito === "ok") {
       showFeedback(ctx, "ok", { atteso: ctx.attempts ? r.atteso : null, frase: fr, spieg: ctx.attempts ? spieg : "", it });
       return finishActions(ctx, { g: ctx.attempts ? 2 : 3 });
     }
     if (r.esito === "accenti" || r.esito === "articolo") {
-      showFeedback(ctx, "acc", { atteso: r.atteso, frase: fr, spieg, it, extra: r.esito === "articolo" ? '<p class="fb-note">Ricorda di imparare la parola con il suo articolo.</p>' : "" });
+      showFeedback(ctx, "acc", { atteso: r.atteso, frase: fr, spieg, it, analysis: r.esito === "accenti" ? analyze(shown, r.atteso) : null, extra: r.esito === "articolo" ? '<p class="fb-note">Ricorda di imparare la parola con il suo articolo.</p>' : "" });
+      return finishActions(ctx, { g: 2 });
+    }
+    const A = analyze(shown, r.atteso);
+    if (graded && ["quasi", "acc", "ok"].includes(verdict(A, graded))) {
+      showFeedback(ctx, "quasi", { atteso: r.atteso, frase: fr, spieg, it, analysis: A });
       return finishActions(ctx, { g: 2 });
     }
     ctx.attempts++;
@@ -263,7 +335,7 @@ function typedFlow(ctx, answers, { hint, frase, spieg, it, aiutoAuto = true, onA
       ctx.field.select();
       return;
     }
-    showFeedback(ctx, "no", { atteso: r.atteso, frase: fr, spieg, it, diff: diffWords(showFull ? frase(val) : val, r.atteso) });
+    showFeedback(ctx, "no", { atteso: r.atteso, frase: fr, spieg, it, analysis: A });
     finishActions(ctx, { canOverride: true, g: 1, detail: { dato: val, atteso: r.atteso } });
   };
   primary(ctx, "Verifica", submit);
@@ -301,7 +373,7 @@ const RENDER = {
     const { e } = ctx.item;
     ctx.body.innerHTML = `<p class="ex-text it">${esc(e.testo)}</p>`;
     textInput(ctx, { multiline: true, placeholder: "Traduzione in francese" });
-    typedFlow(ctx, e.risposte, { hint: e.aiuto, frase: (a) => a, spieg: e.spiegazione });
+    typedFlow(ctx, e.risposte, { hint: e.aiuto, frase: (a) => a, spieg: e.spiegazione, graded: "traduzione" });
   },
   ascolta(ctx) {
     const { e } = ctx.item;
@@ -315,9 +387,11 @@ const RENDER = {
     const submit = () => {
       const val = ctx.field.value; if (!val.trim()) return;
       const r = check(val, e.risposte);
-      const k = r.esito === "ok" ? "ok" : r.esito === "accenti" ? "acc" : "no";
-      showFeedback(ctx, k, { atteso: e.testo, frase: e.testo, it: e.it, diff: k === "ok" ? null : diffWords(val, e.testo) });
-      finishActions(ctx, { canOverride: k === "no", g: k === "ok" ? 3 : k === "acc" ? 2 : 1, detail: { dato: val, atteso: e.testo } });
+      const A = analyze(val, e.testo);
+      const v = r.esito === "ok" ? "ok" : r.esito === "accenti" ? "acc" : verdict(A, "dettato");
+      const k = v === "ok" && r.esito !== "ok" ? "acc" : v;
+      showFeedback(ctx, k, { atteso: k === "ok" ? null : e.testo, frase: e.testo, it: e.it, analysis: k === "ok" ? null : A });
+      finishActions(ctx, { canOverride: k === "no", g: k === "ok" ? 3 : k === "no" ? 1 : 2, detail: { dato: val, atteso: e.testo } });
     };
     primary(ctx, "Verifica", submit);
   },

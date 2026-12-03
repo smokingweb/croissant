@@ -407,7 +407,23 @@ body.in-player { overflow: hidden; }
 .diff { margin: var(--s2) 0 0; font-size: 17px; line-height: 1.6; }
 .d-extra { color: var(--red); text-decoration: line-through; }
 .d-miss { color: var(--green); background: color-mix(in srgb, var(--green) 14%, transparent); border-radius: 4px; padding: 0 3px; }
-.d-acc { color: var(--orange); text-decoration: underline wavy; text-underline-offset: 3px; }
+.analysis { margin: 10px 0 0; font-size: 18px; line-height: 2; letter-spacing: -0.2px; word-spacing: 1px; }
+.analysis mark { background: color-mix(in srgb, var(--green) 26%, transparent); color: inherit; border-radius: 3px; padding: 0 1px; font-weight: 700; }
+.analysis mark.m-acc { background: color-mix(in srgb, var(--orange) 28%, transparent); }
+.analysis .d-sub { display: inline-flex; align-items: baseline; gap: 4px; padding: 1px 7px; border-radius: 8px; background: color-mix(in srgb, var(--mat-strong) 70%, transparent); border: 0.5px solid var(--sep); line-height: 1.5; }
+.analysis .d-sub s { color: var(--red); text-decoration-thickness: 1.5px; opacity: 0.85; }
+.analysis .d-arrow { color: var(--label3); font-size: 14px; }
+.analysis .d-fix { color: var(--label); font-weight: 600; }
+.analysis .d-sub.word .d-fix { color: color-mix(in srgb, var(--green) 85%, var(--label)); }
+.analysis .d-acc { border-bottom: 2px dotted var(--orange); }
+.analysis .d-miss { color: color-mix(in srgb, var(--green) 85%, var(--label)); font-weight: 600; background: color-mix(in srgb, var(--green) 14%, transparent); border-radius: 6px; padding: 1px 6px; }
+.analysis .d-miss::before { content: "+ "; opacity: 0.6; font-weight: 400; }
+.analysis .d-extra s { color: var(--red); text-decoration-thickness: 1.5px; opacity: 0.8; }
+.analysis .d-punct { color: var(--label2); }
+.fb-sum { margin: 2px 0 0; font-size: 13px; color: var(--label2); letter-spacing: -0.08px; }
+.fb-tip { margin: 12px 0 0; padding: 10px 12px; border-radius: 12px; background: color-mix(in srgb, var(--indigo) 9%, var(--mat-strong)); border: 0.5px solid color-mix(in srgb, var(--indigo) 18%, transparent); font-size: 15px; }
+.fb-tip p { margin: 0 0 8px; }
+.fb-tip .chip { height: 28px; font-size: 13px; }
 .listen { display: flex; justify-content: center; align-items: center; gap: var(--s4); margin: var(--s3) 0 var(--s5); }
 .listen-btn { display: flex; flex-direction: column; align-items: center; gap: 6px; border: 0; background: none; color: var(--tint); font-size: 13px; }
 .listen-btn .ic { width: 64px; height: 64px; padding: 18px; border-radius: 50%; color: #fff; background: linear-gradient(160deg, color-mix(in srgb, var(--tint) 80%, #fff), var(--tint)); box-shadow: 0 8px 20px color-mix(in srgb, var(--tint) 30%, transparent); }

@@ -95,7 +95,7 @@ export const stop = () => { clearInterval(keepAlive); synth?.cancel(); };
 
 let lastNotice = 0;
 function notify() {
-  if (Date.now() - lastNotice < 15000) return;
+  if (!voices.length || Date.now() - lastNotice < 15000) return;
   lastNotice = Date.now();
   window.dispatchEvent(new CustomEvent("voce-muta"));
 }
