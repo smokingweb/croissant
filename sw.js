@@ -1,12 +1,12 @@
 // Service worker: l'app funziona offline. Il guscio si serve dalla cache; i contenuti dalla rete quando possibile
 // (così i moduli nuovi arrivano subito) e dalla cache quando si è offline.
-const VERSION = "v9-2026-12-03";
+const VERSION = "v10-2026-12-04";
 const SHELL = `shell-${VERSION}`;
 const CONTENT = "content";
 const SHELL_FILES = [
   "./", "index.html", "manifest.webmanifest", "css/app.css",
   "js/app.js", "js/util.js", "js/store.js", "js/srs.js", "js/content.js", "js/speech.js", "js/ui.js", "js/player.js", "js/views.js", "js/testi.js",
-  "icons/icon-192.png", "icons/favicon.svg", "icons/icon-512.png", "icons/apple-touch-icon.png",
+  "icons/icon-192.png", "icons/favicon-64.png", "icons/icon-512.png", "icons/apple-touch-icon.png",
 ];
 
 self.addEventListener("install", (e) => {
