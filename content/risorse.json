@@ -1,0 +1,9 @@
+{
+ "risorse": [
+  {"titolo": "TV5MONDE — Apprendre le français", "url": "https://apprendre.tv5monde.com/fr", "livelli": ["A1","A2","B1","B2"], "tipo": "ascolto", "descrizione": "Video e reportage con esercizi interattivi gratuiti, organizzati per livello."},
+  {"titolo": "RFI — Journal en français facile", "url": "https://francaisfacile.rfi.fr/fr/podcasts/journal-en-fran%C3%A7ais-facile/", "livelli": ["A2","B1"], "tipo": "ascolto", "descrizione": "Notiziario quotidiano di 10 minuti con trascrizione."},
+  {"titolo": "RFI — Le français facile", "url": "https://francaisfacile.rfi.fr/", "livelli": ["A1","A2","B1","B2"], "tipo": "esercizi", "descrizione": "Esercizi sull'attualità per livello e test di livello."},
+  {"titolo": "FLELex — lessico per livello", "url": "https://cental.uclouvain.be/flelex/", "livelli": ["A1","A2","B1","B2","C1","C2"], "tipo": "lessico", "descrizione": "Frequenza delle parole nei manuali di francese, livello per livello (Université catholique de Louvain)."},
+  {"titolo": "Kwiziq French", "url": "https://french.kwiziq.com/", "livelli": ["A1","A2","B1","B2","C1"], "tipo": "grammatica", "descrizione": "Lezioni di grammatica per livello con quiz adattivi."}
+ ]
+}

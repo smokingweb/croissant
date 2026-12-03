@@ -1,0 +1,238 @@
+{
+ "id": "INT-suoni",
+ "titolo": "Integrazione: pronuncia per italiani",
+ "tipo": "integrazione",
+ "livello": "A1-A2",
+ "fonte": "Fonetica del francese",
+ "data": "2026-12-03",
+ "temi": [
+  "u/ou",
+  "nasali",
+  "s/z",
+  "e muta"
+ ],
+ "descrizione": "",
+ "teoria": [
+  {
+   "id": "pronuncia",
+   "titolo": "Pronuncia: i suoni difficili per un italiano",
+   "sommario": "u ≠ ou; vocali nasali; s/z; e muta; finali mute; accento sull'ultima sillaba.",
+   "livello": "A1",
+   "blocchi": [
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "Suono",
+      "Esempi",
+      "Consiglio"
+     ],
+     "righe": [
+      [
+       "u [y]",
+       "tu, vu, rue",
+       "labbra arrotondate come per «u», lingua come per «i»"
+      ],
+      [
+       "ou [u]",
+       "tout, vous, roue",
+       "come la «u» italiana"
+      ],
+      [
+       "an / en [ɑ̃]",
+       "vent, lent, blanc",
+       "vocale nasale: la n non si pronuncia"
+      ],
+      [
+       "on [ɔ̃]",
+       "vont, long, blond",
+       "«o» nasale, labbra arrotondate"
+      ],
+      [
+       "in / ain [ɛ̃]",
+       "vin, pain, lin",
+       "«e» aperta nasale"
+      ],
+      [
+       "s tra vocali = [z]",
+       "poison, désert",
+       "ss = [s]: poisson, dessert"
+      ],
+      [
+       "e muta [ə]",
+       "je, le, petit",
+       "spesso cade nel parlato: p'tit"
+      ]
+     ]
+    },
+    {
+     "t": "italiano",
+     "md": "- In italiano la *n* di *vento* si pronuncia; nelle vocali nasali francesi **non si sente**.\n- L'accento cade sempre sull'**ultima sillaba pronunciata**: *téléphone* → te-le-**fon**.\n- Le consonanti finali di solito sono mute (*petit, grand, vous*), ma possono legarsi alla parola dopo (**liaison**): *les amis* [lezami].\n- *gn* si pronuncia come in italiano: *montagne*."
+    }
+   ],
+   "vedi": []
+  }
+ ],
+ "esercizi": [
+  {
+   "tipo": "suoni",
+   "tag": [
+    "pronuncia"
+   ],
+   "opzioni": [
+    "tu",
+    "tout"
+   ],
+   "it": "tu / tutto",
+   "id": "INT-suoni-01"
+  },
+  {
+   "tipo": "suoni",
+   "tag": [
+    "pronuncia"
+   ],
+   "opzioni": [
+    "vu",
+    "vous"
+   ],
+   "it": "visto / voi",
+   "id": "INT-suoni-02"
+  },
+  {
+   "tipo": "suoni",
+   "tag": [
+    "pronuncia"
+   ],
+   "opzioni": [
+    "rue",
+    "roue"
+   ],
+   "it": "via / ruota",
+   "id": "INT-suoni-03"
+  },
+  {
+   "tipo": "suoni",
+   "tag": [
+    "pronuncia"
+   ],
+   "opzioni": [
+    "dessus",
+    "dessous"
+   ],
+   "it": "sopra / sotto",
+   "id": "INT-suoni-04"
+  },
+  {
+   "tipo": "suoni",
+   "tag": [
+    "pronuncia"
+   ],
+   "opzioni": [
+    "vent",
+    "vont",
+    "vin"
+   ],
+   "it": "vento / vanno / vino",
+   "id": "INT-suoni-05"
+  },
+  {
+   "tipo": "suoni",
+   "tag": [
+    "pronuncia"
+   ],
+   "opzioni": [
+    "lent",
+    "long",
+    "lin"
+   ],
+   "it": "lento / lungo / lino",
+   "id": "INT-suoni-06"
+  },
+  {
+   "tipo": "suoni",
+   "tag": [
+    "pronuncia"
+   ],
+   "opzioni": [
+    "blanc",
+    "blond"
+   ],
+   "it": "bianco / biondo",
+   "id": "INT-suoni-07"
+  },
+  {
+   "tipo": "suoni",
+   "tag": [
+    "pronuncia"
+   ],
+   "opzioni": [
+    "poisson",
+    "poison"
+   ],
+   "it": "pesce / veleno",
+   "id": "INT-suoni-08"
+  },
+  {
+   "tipo": "suoni",
+   "tag": [
+    "pronuncia"
+   ],
+   "opzioni": [
+    "dessert",
+    "désert"
+   ],
+   "it": "dessert / deserto",
+   "id": "INT-suoni-09"
+  },
+  {
+   "tipo": "suoni",
+   "tag": [
+    "pronuncia"
+   ],
+   "opzioni": [
+    "ils sont",
+    "ils ont"
+   ],
+   "it": "sono / hanno",
+   "spiegazione": "In *ils ont* la s si lega alla vocale e si sente [z].",
+   "id": "INT-suoni-10"
+  },
+  {
+   "tipo": "suoni",
+   "tag": [
+    "pronuncia"
+   ],
+   "opzioni": [
+    "chou",
+    "joue"
+   ],
+   "it": "cavolo / guancia",
+   "id": "INT-suoni-11"
+  },
+  {
+   "tipo": "suoni",
+   "tag": [
+    "pronuncia"
+   ],
+   "opzioni": [
+    "le",
+    "les"
+   ],
+   "it": "il / i",
+   "id": "INT-suoni-12"
+  },
+  {
+   "tipo": "ascolta",
+   "tag": [
+    "pronuncia"
+   ],
+   "testo": "Tu as vu tout le monde dans la rue ?",
+   "risposte": [
+    "Tu as vu tout le monde dans la rue ?"
+   ],
+   "it": "Hai visto tutti per strada?",
+   "id": "INT-suoni-13"
+  }
+ ],
+ "lessico": [],
+ "ordine": 13
+}

@@ -1,0 +1,850 @@
+{
+ "id": "L1",
+ "titolo": "Imparfait e passé composé",
+ "tipo": "lezione",
+ "livello": "A2",
+ "fonte": "A2L1 Paolo.pptx",
+ "data": "2026-10-12",
+ "temi": [
+  "passato",
+  "cartolina",
+  "participi"
+ ],
+ "descrizione": "",
+ "teoria": [
+  {
+   "id": "imparfait",
+   "titolo": "L'imparfait (imperfetto)",
+   "sommario": "Radice di nous al presente + -ais, -ais, -ait, -ions, -iez, -aient.",
+   "livello": "A2",
+   "blocchi": [
+    {
+     "t": "testo",
+     "md": "**Formazione**: si prende *nous* al presente, si toglie *-ons* e si aggiungono le desinenze. Unica eccezione: **être → ét-** (*j'étais*)."
+    },
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "Persona",
+      "chanter",
+      "finir",
+      "vendre"
+     ],
+     "righe": [
+      [
+       "je",
+       "chantais",
+       "finissais",
+       "vendais"
+      ],
+      [
+       "tu",
+       "chantais",
+       "finissais",
+       "vendais"
+      ],
+      [
+       "il / elle / on",
+       "chantait",
+       "finissait",
+       "vendait"
+      ],
+      [
+       "nous",
+       "chantions",
+       "finissions",
+       "vendions"
+      ],
+      [
+       "vous",
+       "chantiez",
+       "finissiez",
+       "vendiez"
+      ],
+      [
+       "ils / elles",
+       "chantaient",
+       "finissaient",
+       "vendaient"
+      ]
+     ]
+    },
+    {
+     "t": "testo",
+     "md": "Verbi che sembrano irregolari ma seguono la regola di *nous*: faire → *je faisais*, voir → *je voyais*, prendre → *je prenais*, dire → *je disais*, lire → *je lisais*, écrire → *j'écrivais*, conduire → *je conduisais*."
+    },
+    {
+     "t": "testo",
+     "md": "**Usi**: descrizione nel passato, abitudine, azione in corso interrotta da un'altra."
+    },
+    {
+     "t": "italiano",
+     "md": "Corrisponde quasi perfettamente all'**imperfetto** italiano: *je mangeais* = mangiavo; *quand j'étais petit* = quando ero piccolo."
+    },
+    {
+     "t": "attenzione",
+     "md": "Ortografia: *nous mang**i**ons* (senza e davanti a i); *nous étudi**i**ons* (radice *étudi-* + *-ions*)."
+    },
+    {
+     "t": "esempi",
+     "voci": [
+      {
+       "fr": "Quand il faisait froid, il mettait ses gants.",
+       "it": "Quando faceva freddo, metteva i guanti."
+      },
+      {
+       "fr": "Je n'étais pas très drôle, mais j'étais gentil.",
+       "it": "Non ero molto divertente, ma ero gentile."
+      }
+     ]
+    }
+   ],
+   "vedi": [
+    "imparfait-vs-pc",
+    "passe-compose"
+   ]
+  },
+  {
+   "id": "passe-compose",
+   "titolo": "Il passé composé: avoir o être?",
+   "sommario": "Ausiliare al presente + participio. Être con pronominali e verbi di movimento; être stesso vuole avoir.",
+   "livello": "A2",
+   "blocchi": [
+    {
+     "t": "testo",
+     "md": "**Formazione**: ausiliare *avoir* o *être* al presente + participio passato: *j'ai mangé* = ho mangiato."
+    },
+    {
+     "t": "testo",
+     "md": "Vogliono **être**:\n- tutti i **verbi pronominali**: *je me suis habillé*\n- i verbi di **movimento o cambiamento di stato**: aller, venir, arriver, partir, entrer, sortir, monter, descendre, rester, tomber, rentrer, retourner, naître, mourir, devenir, apparaître"
+    },
+    {
+     "t": "testo",
+     "md": "Tutti gli altri vogliono **avoir**, compresi *être* e *avoir*: *j'ai été*, *j'ai eu*."
+    },
+    {
+     "t": "testo",
+     "md": "Con **être** il participio si accorda con il soggetto: *elle est partie*, *ils sont arrivés*."
+    },
+    {
+     "t": "attenzione",
+     "md": "Se un verbo di movimento ha un **complemento oggetto diretto** usa *avoir*: *il est sorti* (è uscito) ma *il a sorti les poubelles* (ha portato fuori la spazzatura)."
+    },
+    {
+     "t": "italiano",
+     "md": "Differenze importanti con l'italiano:\n- *j'**ai** été* = **sono** stato (essere vuole avoir!)\n- *j'ai vécu* = sono vissuto · *il a plu* = è piovuto · *ça m'a plu* = mi è piaciuto · *j'ai couru* = sono corso · *j'ai réussi* = sono riuscito · *ça a coûté* = è costato · *ça a duré* = è durato · *il a changé* = è cambiato\n\nUguale all'italiano: pronominali con être (*mi sono vestito* = *je me suis habillé*) e accordo del participio con être."
+    },
+    {
+     "t": "esempi",
+     "voci": [
+      {
+       "fr": "Nous sommes arrivés à Marrakech samedi dernier.",
+       "it": "Siamo arrivati a Marrakech sabato scorso."
+      },
+      {
+       "fr": "La tante est venue la chercher.",
+       "it": "La zia è venuta a prenderla."
+      }
+     ]
+    }
+   ],
+   "vedi": [
+    "participi",
+    "imparfait-vs-pc",
+    "accordo-participio"
+   ]
+  },
+  {
+   "id": "participi",
+   "titolo": "I participi passati",
+   "sommario": "-er → -é; -ir → -i; -rir → -ert; -uire, -faire, -écrire → -t; -prendre, -mettre → -is; molti in -u.",
+   "livello": "A2",
+   "blocchi": [
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "Infinito",
+      "Participio",
+      "Esempi"
+     ],
+     "righe": [
+      [
+       "-er",
+       "-é",
+       "aller → allé, manger → mangé"
+      ],
+      [
+       "-ir",
+       "-i",
+       "finir → fini, partir → parti"
+      ],
+      [
+       "-rir",
+       "-ert",
+       "ouvrir → ouvert, offrir → offert"
+      ],
+      [
+       "-uire, -faire, -écrire",
+       "-t",
+       "traduire → traduit, faire → fait, écrire → écrit"
+      ],
+      [
+       "-prendre, -mettre, asseoir",
+       "-is",
+       "comprendre → compris, mettre → mis, s'asseoir → assis"
+      ],
+      [
+       "vari",
+       "-u",
+       "pouvoir → pu, vouloir → voulu, voir → vu, devoir → dû, savoir → su, tenir → tenu, recevoir → reçu, venir → venu, boire → bu, lire → lu, connaître → connu, vivre → vécu, descendre → descendu"
+      ]
+     ]
+    },
+    {
+     "t": "italiano",
+     "md": "Molti participi somigliano all'italiano: *fait* = fatto, *écrit* = scritto, *pris* = preso, *mis* = messo, *ouvert* = aperto. Attenzione ai «falsi parenti»: *vécu* = vissuto, *bu* = bevuto, *lu* = letto, *su* = saputo."
+    },
+    {
+     "t": "attenzione",
+     "md": "*dû* ha l'accento solo al maschile singolare: *due, dus, dues*."
+    }
+   ],
+   "vedi": [
+    "passe-compose"
+   ]
+  },
+  {
+   "id": "imparfait-vs-pc",
+   "titolo": "Imparfait o passé composé?",
+   "sommario": "Sfondo, abitudine, descrizione → imparfait; evento concluso → passé composé. Come imperfetto vs passato prossimo.",
+   "livello": "A2",
+   "blocchi": [
+    {
+     "t": "testo",
+     "md": "- **Imparfait**: descrizione, sfondo, abitudine, azione in corso\n- **Passé composé**: azione precisa, conclusa, che fa avanzare il racconto"
+    },
+    {
+     "t": "italiano",
+     "md": "La regola è la stessa dell'italiano: se diresti *mangiavo* → *je mangeais*; se diresti *ho mangiato* → *j'ai mangé*.\n\nIl **passé simple** (≈ passato remoto) esiste solo nello scritto letterario: nel parlato il passé composé copre anche il passato remoto italiano (*nacque* → *il est né*)."
+    },
+    {
+     "t": "esempi",
+     "voci": [
+      {
+       "fr": "Le soleil se couchait quand j'ai entendu le téléphone.",
+       "it": "Il sole tramontava quando ho sentito il telefono."
+      },
+      {
+       "fr": "Il faisait beau, alors nous sommes sortis.",
+       "it": "Faceva bello, quindi siamo usciti."
+      }
+     ]
+    }
+   ],
+   "vedi": [
+    "imparfait",
+    "passe-compose"
+   ]
+  }
+ ],
+ "esercizi": [
+  {
+   "tipo": "completa",
+   "tag": [
+    "imparfait"
+   ],
+   "testo": "Quand j'___ (être) petit, j'habitais à Naples.",
+   "risposte": [
+    "étais"
+   ],
+   "aiuto": "Être è l'unica vera eccezione: radice ét-.",
+   "it": "Quando ero piccolo abitavo a Napoli.",
+   "id": "L1-01"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "imparfait"
+   ],
+   "testo": "Nous ___ (finir) toujours tard.",
+   "risposte": [
+    "finissions"
+   ],
+   "aiuto": "Radice di nous finissons.",
+   "it": "Finivamo sempre tardi.",
+   "id": "L1-02"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "imparfait"
+   ],
+   "testo": "Tu ___ (faire) du sport quand tu étais jeune ?",
+   "risposte": [
+    "faisais"
+   ],
+   "aiuto": "Nous faisons → fais-.",
+   "it": "Facevi sport da giovane?",
+   "id": "L1-03"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "imparfait"
+   ],
+   "testo": "Mes grands-parents ___ (avoir) une maison à la campagne.",
+   "risposte": [
+    "avaient"
+   ],
+   "it": "I miei nonni avevano una casa in campagna.",
+   "id": "L1-04"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "imparfait"
+   ],
+   "testo": "Nous ___ (manger) souvent des pâtes.",
+   "risposte": [
+    "mangions"
+   ],
+   "aiuto": "Davanti a i non serve la e.",
+   "spiegazione": "*nous mangions*: la e serve solo davanti a *a* e *o*.",
+   "it": "Mangiavamo spesso la pasta.",
+   "id": "L1-05"
+  },
+  {
+   "tipo": "trasforma",
+   "tag": [
+    "imparfait"
+   ],
+   "consegna": "Metti la frase all'imparfait.",
+   "testo": "Il pleut et il fait froid.",
+   "risposte": [
+    "Il pleuvait et il faisait froid."
+   ],
+   "id": "L1-06"
+  },
+  {
+   "tipo": "traduci",
+   "tag": [
+    "imparfait"
+   ],
+   "testo": "Da bambino leggevo molto.",
+   "risposte": [
+    "Quand j'étais enfant, je lisais beaucoup.",
+    "Quand j'étais petit, je lisais beaucoup.",
+    "Enfant, je lisais beaucoup.",
+    "Petit, je lisais beaucoup.",
+    "Quand j'étais petite, je lisais beaucoup."
+   ],
+   "id": "L1-07"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "passe-compose"
+   ],
+   "testo": "Hier, nous ___ (aller) au cinéma.",
+   "risposte": [
+    "sommes allés",
+    "sommes allées"
+   ],
+   "aiuto": "Verbo di movimento.",
+   "spiegazione": "*aller* vuole **être**; con *nous* il participio va al plurale.",
+   "it": "Ieri siamo andati al cinema.",
+   "id": "L1-08"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "passe-compose"
+   ],
+   "testo": "Elle ___ (naître) en 1990.",
+   "risposte": [
+    "est née"
+   ],
+   "it": "È nata nel 1990.",
+   "id": "L1-09"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "passe-compose"
+   ],
+   "testo": "J'___ (être) très malade la semaine dernière.",
+   "risposte": [
+    "ai été"
+   ],
+   "aiuto": "Attenzione: non è come in italiano.",
+   "spiegazione": "*être* al passé composé vuole **avoir**: *j'ai été* = sono stato.",
+   "it": "Sono stato molto malato la settimana scorsa.",
+   "id": "L1-10"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "passe-compose"
+   ],
+   "testo": "Ils ___ (vivre) dix ans à Lyon.",
+   "risposte": [
+    "ont vécu"
+   ],
+   "spiegazione": "In italiano *sono vissuti*, in francese *ont vécu* (avoir).",
+   "it": "Hanno vissuto dieci anni a Lione.",
+   "id": "L1-11"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "passe-compose",
+    "pronominali"
+   ],
+   "testo": "Ce matin, je ___ (se réveiller) tard.",
+   "risposte": [
+    "me suis réveillé",
+    "me suis réveillée"
+   ],
+   "aiuto": "Pronominale → être.",
+   "it": "Stamattina mi sono svegliato tardi.",
+   "id": "L1-12"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "passe-compose"
+   ],
+   "testo": "Il ___ les poubelles.",
+   "opzioni": [
+    "est sorti",
+    "a sorti"
+   ],
+   "risposte": [
+    "a sorti"
+   ],
+   "spiegazione": "C'è un complemento oggetto (*les poubelles*): *sortir* vuole avoir.",
+   "id": "L1-13"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "passe-compose"
+   ],
+   "testo": "Elle ___ à huit heures.",
+   "opzioni": [
+    "est sortie",
+    "a sorti"
+   ],
+   "risposte": [
+    "est sortie"
+   ],
+   "spiegazione": "Senza complemento oggetto *sortir* vuole être, e il participio si accorda.",
+   "id": "L1-14"
+  },
+  {
+   "tipo": "trasforma",
+   "tag": [
+    "passe-compose",
+    "negazione"
+   ],
+   "consegna": "Rendi negativa la frase.",
+   "testo": "J'ai compris la question.",
+   "risposte": [
+    "Je n'ai pas compris la question."
+   ],
+   "spiegazione": "Nei tempi composti: *ne* + ausiliare + *pas* + participio.",
+   "id": "L1-15"
+  },
+  {
+   "tipo": "traduci",
+   "tag": [
+    "passe-compose"
+   ],
+   "testo": "È piovuto tutta la notte.",
+   "risposte": [
+    "Il a plu toute la nuit."
+   ],
+   "spiegazione": "*pleuvoir* vuole **avoir**: *il a plu*.",
+   "id": "L1-16"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "passe-compose"
+   ],
+   "testo": "Le film m'___ (plaire) beaucoup.",
+   "risposte": [
+    "a plu"
+   ],
+   "aiuto": "plaire → plu.",
+   "spiegazione": "*Mi è piaciuto* = *ça m'a plu* (avoir).",
+   "it": "Il film mi è piaciuto molto.",
+   "id": "L1-17"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "participi"
+   ],
+   "testo": "Participio passato di *prendre*:",
+   "opzioni": [
+    "pris",
+    "prendu",
+    "prit"
+   ],
+   "risposte": [
+    "pris"
+   ],
+   "id": "L1-18"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "participi"
+   ],
+   "testo": "J'ai ___ (ouvrir) la fenêtre.",
+   "risposte": [
+    "ouvert"
+   ],
+   "aiuto": "-rir → -ert.",
+   "it": "Ho aperto la finestra.",
+   "id": "L1-19"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "participi"
+   ],
+   "testo": "Tu as ___ (lire) ce livre ?",
+   "risposte": [
+    "lu"
+   ],
+   "it": "Hai letto questo libro?",
+   "id": "L1-20"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "participi"
+   ],
+   "testo": "Nous avons ___ (écrire) une carte postale.",
+   "risposte": [
+    "écrit"
+   ],
+   "it": "Abbiamo scritto una cartolina.",
+   "id": "L1-21"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "participi"
+   ],
+   "testo": "Ils ont ___ (devoir) partir.",
+   "risposte": [
+    "dû"
+   ],
+   "aiuto": "Con l'accento.",
+   "it": "Sono dovuti partire.",
+   "id": "L1-22"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "participi"
+   ],
+   "testo": "Vous avez ___ (recevoir) mon message ?",
+   "risposte": [
+    "reçu"
+   ],
+   "aiuto": "La cediglia mantiene il suono s.",
+   "it": "Avete ricevuto il mio messaggio?",
+   "id": "L1-23"
+  },
+  {
+   "tipo": "abbina",
+   "tag": [
+    "participi"
+   ],
+   "consegna": "Abbina l'infinito al participio.",
+   "coppie": [
+    [
+     "voir",
+     "vu"
+    ],
+    [
+     "mettre",
+     "mis"
+    ],
+    [
+     "faire",
+     "fait"
+    ],
+    [
+     "boire",
+     "bu"
+    ],
+    [
+     "vivre",
+     "vécu"
+    ]
+   ],
+   "id": "L1-24"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "imparfait-vs-pc"
+   ],
+   "testo": "Le soleil ___ quand le téléphone a sonné.",
+   "opzioni": [
+    "se couchait",
+    "s'est couché"
+   ],
+   "risposte": [
+    "se couchait"
+   ],
+   "spiegazione": "Azione in corso, interrotta da un'altra → imparfait.",
+   "id": "L1-25"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "imparfait-vs-pc"
+   ],
+   "testo": "Quand j'étais petit, je ___ au foot tous les samedis.",
+   "opzioni": [
+    "jouais",
+    "ai joué"
+   ],
+   "risposte": [
+    "jouais"
+   ],
+   "spiegazione": "Abitudine nel passato → imparfait.",
+   "id": "L1-26"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "imparfait-vs-pc"
+   ],
+   "testo": "Hier soir, nous ___ une pizza.",
+   "opzioni": [
+    "mangions",
+    "avons mangé"
+   ],
+   "risposte": [
+    "avons mangé"
+   ],
+   "spiegazione": "Azione puntuale e conclusa → passé composé.",
+   "id": "L1-27"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "imparfait-vs-pc"
+   ],
+   "testo": "Il ___ beau, alors nous sommes sortis.",
+   "opzioni": [
+    "faisait",
+    "a fait"
+   ],
+   "risposte": [
+    "faisait"
+   ],
+   "spiegazione": "Descrizione dello sfondo → imparfait.",
+   "id": "L1-28"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "imparfait-vs-pc"
+   ],
+   "testo": "Soudain, quelqu'un ___ à la porte.",
+   "opzioni": [
+    "frappait",
+    "a frappé"
+   ],
+   "risposte": [
+    "a frappé"
+   ],
+   "spiegazione": "*Soudain* introduce un evento → passé composé.",
+   "id": "L1-29"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "imparfait-vs-pc"
+   ],
+   "testo": "Je ___ (dormir) quand tu m'as appelé.",
+   "risposte": [
+    "dormais"
+   ],
+   "aiuto": "Azione in corso nel passato.",
+   "it": "Dormivo quando mi hai chiamato.",
+   "id": "L1-30"
+  },
+  {
+   "tipo": "traduci",
+   "tag": [
+    "imparfait-vs-pc"
+   ],
+   "testo": "Mentre cucinavo, è arrivato Marco.",
+   "risposte": [
+    "Pendant que je cuisinais, Marco est arrivé.",
+    "Quand je cuisinais, Marco est arrivé.",
+    "Pendant que je faisais la cuisine, Marco est arrivé."
+   ],
+   "id": "L1-31"
+  },
+  {
+   "tipo": "ascolta",
+   "tag": [
+    "imparfait-vs-pc"
+   ],
+   "testo": "Il faisait froid, alors j'ai mis mes gants.",
+   "risposte": [
+    "Il faisait froid, alors j'ai mis mes gants."
+   ],
+   "it": "Faceva freddo, quindi ho messo i guanti.",
+   "id": "L1-32"
+  },
+  {
+   "tipo": "ascolta",
+   "tag": [
+    "passe-compose"
+   ],
+   "testo": "Nous sommes arrivés samedi et nous sommes restés trois jours.",
+   "risposte": [
+    "Nous sommes arrivés samedi et nous sommes restés trois jours."
+   ],
+   "it": "Siamo arrivati sabato e siamo rimasti tre giorni.",
+   "id": "L1-33"
+  },
+  {
+   "tipo": "scrivi",
+   "tag": [
+    "passe-compose",
+    "imparfait-vs-pc"
+   ],
+   "consegna": "Scrivi una cartolina a un amico da un viaggio.",
+   "spunti": [
+    "Dove sei andato e cosa hai fatto (passé composé).",
+    "Com'era il posto, che tempo faceva (imparfait).",
+    "Usa almeno tre verbi con être."
+   ],
+   "id": "L1-34"
+  }
+ ],
+ "lessico": [
+  {
+   "id": "v-une-carte-postale",
+   "fr": "une carte postale",
+   "it": "una cartolina",
+   "cat": "nome",
+   "genere": "f",
+   "livello": "A1"
+  },
+  {
+   "id": "v-rejoindre",
+   "fr": "rejoindre",
+   "it": "raggiungere",
+   "cat": "verbo",
+   "livello": "A2"
+  },
+  {
+   "id": "v-s-installer",
+   "fr": "s'installer",
+   "it": "sistemarsi, stabilirsi",
+   "cat": "verbo",
+   "livello": "A2"
+  },
+  {
+   "id": "v-la-tante",
+   "fr": "la tante",
+   "it": "la zia",
+   "cat": "nome",
+   "genere": "f",
+   "livello": "A1"
+  },
+  {
+   "id": "v-grave",
+   "fr": "grave",
+   "it": "grave",
+   "cat": "parola",
+   "livello": "A2",
+   "nota": "rien de grave = niente di grave"
+  },
+  {
+   "id": "v-heureusement",
+   "fr": "heureusement",
+   "it": "fortunatamente, per fortuna",
+   "cat": "parola",
+   "livello": "A2"
+  },
+  {
+   "id": "v-faire-l-idiot",
+   "fr": "faire l'idiot",
+   "it": "fare lo stupido",
+   "cat": "espressione",
+   "livello": "B1"
+  },
+  {
+   "id": "v-le-brouillard",
+   "fr": "le brouillard",
+   "it": "la nebbia",
+   "cat": "nome",
+   "genere": "m",
+   "livello": "A2"
+  },
+  {
+   "id": "v-le-chemin",
+   "fr": "le chemin",
+   "it": "il cammino, la strada",
+   "cat": "nome",
+   "genere": "m",
+   "livello": "A2"
+  },
+  {
+   "id": "v-la-chance",
+   "fr": "la chance",
+   "it": "la fortuna",
+   "cat": "nome",
+   "genere": "f",
+   "livello": "A2",
+   "nota": "attenzione: «chance» = fortuna; l'italiano «chance» (occasione) si dice «une occasion»"
+  },
+  {
+   "id": "v-le-champ-de-ble",
+   "fr": "le champ de blé",
+   "it": "il campo di grano",
+   "cat": "nome",
+   "genere": "m",
+   "livello": "B1"
+  },
+  {
+   "id": "v-le-lendemain",
+   "fr": "le lendemain",
+   "it": "il giorno dopo",
+   "cat": "nome",
+   "genere": "m",
+   "livello": "A2"
+  },
+  {
+   "id": "v-les-gants-m",
+   "fr": "les gants (m.)",
+   "it": "i guanti",
+   "cat": "nome",
+   "genere": "m",
+   "livello": "A2"
+  },
+  {
+   "id": "v-la-cheminee",
+   "fr": "la cheminée",
+   "it": "il camino",
+   "cat": "nome",
+   "genere": "f",
+   "livello": "A2"
+  }
+ ],
+ "ordine": 1
+}

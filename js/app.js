@@ -1,0 +1,77 @@
+// Avvio dell'app: carica i contenuti, gestisce la navigazione e registra il service worker per l'uso offline.
+import * as store from "./store.js";
+import { loadAll, C } from "./content.js";
+import { setHooks, closeActive } from "./player.js";
+import { icon, closeTopSheet } from "./ui.js";
+import * as V from "./views.js";
+
+const TABS = [
+  ["oggi", "Oggi", "oggi"],
+  ["teoria", "Teoria", "teoria"],
+  ["esercizi", "Esercizi", "esercizi"],
+  ["lessico", "Lessico", "lessico"],
+  ["progressi", "Progressi", "progressi"],
+];
+
+function shell() {
+  const nav = TABS.map(([id, label, ic]) => `<a href="#${id}" class="tab" data-tab="${id}">${icon(ic)}<span>${label}</span></a>`).join("");
+  document.getElementById("tabbar").innerHTML = nav;
+  document.getElementById("sidebar").innerHTML = `<div class="side-brand"><span class="app-icon" aria-hidden="true">Fr</span><div><b>Français</b><span>Il mio corso A2</span></div></div>
+    <button class="side-search">${icon("cerca")}<span>Cerca</span><kbd>/</kbd></button>
+    <nav class="side-nav">${nav}</nav>`;
+  document.querySelector(".side-search").onclick = V.openSearch;
+}
+
+let current = "";
+function route() {
+  if (closeActive()) return;
+  const raw = location.hash.slice(1) || "oggi";
+  const [section, arg] = raw.split("/");
+  window.__prevHash = current ? "#" + current : "";
+  current = raw;
+  const tab = section === "impostazioni" ? "progressi" : section;
+  document.querySelectorAll("[data-tab]").forEach((a) => a.setAttribute("aria-current", a.dataset.tab === tab ? "page" : "false"));
+  window.scrollTo(0, 0);
+  switch (section) {
+    case "teoria": arg ? V.renderTheoryDetail(decodeURIComponent(arg)) : V.renderTeoria(); break;
+    case "esercizi": V.renderEsercizi(); break;
+    case "lessico": V.renderLessico(); break;
+    case "progressi": V.renderProgressi(); break;
+    case "impostazioni": V.renderImpostazioni(); break;
+    default: V.renderOggi();
+  }
+  document.title = (document.querySelector(".large-title")?.textContent || "Oggi") + " · Français";
+}
+
+// barra di navigazione compatta quando si scorre (titoli grandi HIG)
+function onScroll() {
+  document.body.classList.toggle("scrolled", window.scrollY > 36);
+}
+
+async function boot() {
+  store.load();
+  V.applyTheme();
+  shell();
+  const status = document.getElementById("boot-status");
+  try {
+    await loadAll((n, tot) => { if (status) status.textContent = `Caricamento dei contenuti… ${n}/${tot}`; });
+  } catch (e) {
+    document.getElementById("view").innerHTML = `<div class="page"><div class="page-head"><h1 class="large-title">Contenuti non disponibili</h1></div><p class="empty">Non è stato possibile caricare i file dei contenuti (${String(e.message || e).replace(/[<>&]/g, "")}). Controlla la connessione e riprova.</p></div>`;
+    return;
+  }
+  document.body.classList.remove("booting");
+  setHooks({ openTheory: (id) => V.openTheory(id), onEnd: () => route() });
+  window.addEventListener("hashchange", route);
+  window.addEventListener("scroll", onScroll, { passive: true });
+  matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change", V.applyTheme);
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && closeTopSheet()) return;
+    if (e.key === "/" && !e.target.closest("input,textarea,select") && !document.body.classList.contains("in-player")) { e.preventDefault(); V.openSearch(); }
+  });
+  route();
+  if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
+    try { navigator.serviceWorker.register("sw.js").catch(() => {}); } catch {}
+  }
+  window.__app = { C, store };
+}
+boot();

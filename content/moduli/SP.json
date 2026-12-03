@@ -1,0 +1,506 @@
+{
+ "id": "SP",
+ "titolo": "Parole sparse: giocare, suonare, possessivi",
+ "tipo": "lezione",
+ "livello": "A1-A2",
+ "fonte": "parole e termini sparsi",
+ "data": "2026-10-20",
+ "temi": [
+  "jouer",
+  "possessivi",
+  "oggetti"
+ ],
+ "descrizione": "",
+ "teoria": [
+  {
+   "id": "jouer-a-de",
+   "titolo": "Jouer à / jouer de",
+   "sommario": "jouer à + gioco o sport (giocare); jouer de + strumento (suonare).",
+   "livello": "A1",
+   "blocchi": [
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "Costruzione",
+      "Esempio",
+      "Italiano"
+     ],
+     "righe": [
+      [
+       "jouer à + gioco/sport",
+       "jouer au football, aux jeux vidéo, à la balle",
+       "giocare a calcio, ai videogiochi, a palla"
+      ],
+      [
+       "jouer de + strumento",
+       "jouer du piano, de la guitare, des maracas",
+       "suonare il pianoforte, la chitarra, le maracas"
+      ]
+     ]
+    },
+    {
+     "t": "testo",
+     "md": "Preposizioni articolate: **à + le = au**, **à + les = aux**; **de + le = du**, **de + les = des**."
+    },
+    {
+     "t": "italiano",
+     "md": "L'italiano usa due verbi diversi (*giocare* / *suonare*); il francese usa sempre **jouer**, cambiando la preposizione."
+    }
+   ],
+   "vedi": []
+  },
+  {
+   "id": "possessivi",
+   "titolo": "Aggettivi possessivi",
+   "sommario": "mon/ma/mes, ton/ta/tes, son/sa/ses, notre/nos, votre/vos, leur/leurs; mai l'articolo.",
+   "livello": "A1",
+   "blocchi": [
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "",
+      "Maschile",
+      "Femminile",
+      "Plurale"
+     ],
+     "righe": [
+      [
+       "io",
+       "mon",
+       "ma",
+       "mes"
+      ],
+      [
+       "tu",
+       "ton",
+       "ta",
+       "tes"
+      ],
+      [
+       "lui / lei",
+       "son",
+       "sa",
+       "ses"
+      ],
+      [
+       "noi",
+       "notre",
+       "notre",
+       "nos"
+      ],
+      [
+       "voi",
+       "votre",
+       "votre",
+       "vos"
+      ],
+      [
+       "loro",
+       "leur",
+       "leur",
+       "leurs"
+      ]
+     ]
+    },
+    {
+     "t": "italiano",
+     "md": "- **Niente articolo**: *il mio libro* = *mon livre*.\n- *son / sa* si accorda con la cosa posseduta, non con chi possiede: *son fils* = suo figlio (di lui **o** di lei).\n- Davanti a vocale il femminile diventa *mon, ton, son*: *mon amie*.\n- *mes parents* = i miei **genitori**."
+    },
+    {
+     "t": "esempi",
+     "voci": [
+      {
+       "fr": "Marie parle avec son fils.",
+       "it": "Marie parla con suo figlio."
+      },
+      {
+       "fr": "Paolo et sa fille",
+       "it": "Paolo e sua figlia"
+      }
+     ]
+    }
+   ],
+   "vedi": [
+    "falsi-amici"
+   ]
+  }
+ ],
+ "esercizi": [
+  {
+   "tipo": "completa",
+   "tag": [
+    "jouer-a-de"
+   ],
+   "testo": "Il joue ___ piano.",
+   "risposte": [
+    "du"
+   ],
+   "aiuto": "Strumento → de + le.",
+   "it": "Suona il pianoforte.",
+   "id": "SP-01"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "jouer-a-de"
+   ],
+   "testo": "Tu joues ___ balle ?",
+   "risposte": [
+    "à la"
+   ],
+   "it": "Giochi a palla?",
+   "id": "SP-02"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "jouer-a-de"
+   ],
+   "testo": "Il joue ___ jeux vidéo.",
+   "risposte": [
+    "aux"
+   ],
+   "aiuto": "à + les.",
+   "it": "Gioca ai videogiochi.",
+   "id": "SP-03"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "jouer-a-de"
+   ],
+   "testo": "Elle joue ___ guitare.",
+   "risposte": [
+    "de la"
+   ],
+   "it": "Suona la chitarra.",
+   "id": "SP-04"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "jouer-a-de"
+   ],
+   "testo": "Nous jouons ___ football.",
+   "risposte": [
+    "au"
+   ],
+   "aiuto": "à + le.",
+   "it": "Giochiamo a calcio.",
+   "id": "SP-05"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "possessivi"
+   ],
+   "testo": "Paolo est avec ___ fille. (sua)",
+   "risposte": [
+    "sa"
+   ],
+   "id": "SP-06"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "possessivi"
+   ],
+   "testo": "Marie parle avec ___ fils. (suo)",
+   "risposte": [
+    "son"
+   ],
+   "aiuto": "Si accorda con *fils*, non con Marie.",
+   "id": "SP-07"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "possessivi"
+   ],
+   "testo": "C'est ___ amie Julie. (mia)",
+   "risposte": [
+    "mon"
+   ],
+   "aiuto": "Femminile davanti a vocale.",
+   "it": "È la mia amica Julie.",
+   "id": "SP-08"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "possessivi"
+   ],
+   "testo": "Les enfants aiment ___ parents. (loro)",
+   "risposte": [
+    "leurs"
+   ],
+   "it": "I bambini amano i loro genitori.",
+   "id": "SP-09"
+  },
+  {
+   "tipo": "traduci",
+   "tag": [
+    "possessivi"
+   ],
+   "testo": "Il mio libro è sul tavolo.",
+   "risposte": [
+    "Mon livre est sur la table."
+   ],
+   "spiegazione": "Niente articolo davanti al possessivo.",
+   "id": "SP-10"
+  },
+  {
+   "tipo": "abbina",
+   "tag": [
+    "jouer-a-de"
+   ],
+   "consegna": "Ripasso lessico: abbina.",
+   "coppie": [
+    [
+     "le drapeau",
+     "la bandiera"
+    ],
+    [
+     "la ceinture",
+     "la cintura"
+    ],
+    [
+     "l'écharpe",
+     "la sciarpa"
+    ],
+    [
+     "la nappe",
+     "la tovaglia"
+    ],
+    [
+     "le buisson",
+     "il cespuglio"
+    ]
+   ],
+   "id": "SP-11"
+  }
+ ],
+ "lessico": [
+  {
+   "id": "v-une-assiette-creuse",
+   "fr": "une assiette creuse",
+   "it": "un piatto fondo",
+   "cat": "nome",
+   "genere": "f",
+   "livello": "A2"
+  },
+  {
+   "id": "v-jouer-aux-jeux-video",
+   "fr": "jouer aux jeux vidéo",
+   "it": "giocare ai videogiochi",
+   "cat": "espressione",
+   "livello": "A2"
+  },
+  {
+   "id": "v-jouer-a-la-balle",
+   "fr": "jouer à la balle",
+   "it": "giocare a palla",
+   "cat": "espressione",
+   "livello": "A2"
+  },
+  {
+   "id": "v-jouer-du-piano",
+   "fr": "jouer du piano",
+   "it": "suonare il pianoforte",
+   "cat": "espressione",
+   "livello": "A2"
+  },
+  {
+   "id": "v-son-fils",
+   "fr": "son fils",
+   "it": "suo figlio",
+   "cat": "espressione",
+   "livello": "A1"
+  },
+  {
+   "id": "v-sa-fille",
+   "fr": "sa fille",
+   "it": "sua figlia",
+   "cat": "espressione",
+   "livello": "A1"
+  },
+  {
+   "id": "v-jusqu-au-soir",
+   "fr": "jusqu'au soir",
+   "it": "fino a sera",
+   "cat": "espressione",
+   "livello": "A2"
+  },
+  {
+   "id": "v-probablement",
+   "fr": "probablement",
+   "it": "probabilmente",
+   "cat": "parola",
+   "livello": "A2"
+  },
+  {
+   "id": "v-certains-types-de-viande",
+   "fr": "certains types de viande",
+   "it": "certi tipi di carne",
+   "cat": "espressione",
+   "livello": "A2"
+  },
+  {
+   "id": "v-le-pire",
+   "fr": "le pire",
+   "it": "il peggio, il peggiore",
+   "cat": "nome",
+   "genere": "m",
+   "livello": "A2"
+  },
+  {
+   "id": "v-un-mouchoir",
+   "fr": "un mouchoir",
+   "it": "un fazzoletto",
+   "cat": "nome",
+   "genere": "m",
+   "livello": "A2"
+  },
+  {
+   "id": "v-se-divertir",
+   "fr": "se divertir",
+   "it": "divertirsi",
+   "cat": "verbo",
+   "livello": "A2"
+  },
+  {
+   "id": "v-se-cacher",
+   "fr": "se cacher",
+   "it": "nascondersi",
+   "cat": "verbo",
+   "livello": "A2"
+  },
+  {
+   "id": "v-le-drapeau",
+   "fr": "le drapeau",
+   "it": "la bandiera",
+   "cat": "nome",
+   "genere": "m",
+   "livello": "A2"
+  },
+  {
+   "id": "v-le-fusil",
+   "fr": "le fusil",
+   "it": "il fucile",
+   "cat": "nome",
+   "genere": "m",
+   "livello": "B1"
+  },
+  {
+   "id": "v-la-ceinture",
+   "fr": "la ceinture",
+   "it": "la cintura",
+   "cat": "nome",
+   "genere": "f",
+   "livello": "A2"
+  },
+  {
+   "id": "v-la-pochette",
+   "fr": "la pochette",
+   "it": "la pochette, la custodia",
+   "cat": "nome",
+   "genere": "f",
+   "livello": "B1"
+  },
+  {
+   "id": "v-le-pistolet",
+   "fr": "le pistolet",
+   "it": "la pistola",
+   "cat": "nome",
+   "genere": "m",
+   "livello": "B1"
+  },
+  {
+   "id": "v-l-echarpe-f",
+   "fr": "l'écharpe (f.)",
+   "it": "la sciarpa",
+   "cat": "nome",
+   "genere": "f",
+   "livello": "A2"
+  },
+  {
+   "id": "v-une-veste-de-costume",
+   "fr": "une veste de costume",
+   "it": "una giacca da abito",
+   "cat": "nome",
+   "genere": "f",
+   "livello": "B1"
+  },
+  {
+   "id": "v-le-batiment",
+   "fr": "le bâtiment",
+   "it": "l'edificio",
+   "cat": "nome",
+   "genere": "m",
+   "livello": "A2"
+  },
+  {
+   "id": "v-le-nuage",
+   "fr": "le nuage",
+   "it": "la nuvola",
+   "cat": "nome",
+   "genere": "m",
+   "livello": "A2"
+  },
+  {
+   "id": "v-la-fumee",
+   "fr": "la fumée",
+   "it": "il fumo",
+   "cat": "nome",
+   "genere": "f",
+   "livello": "A2"
+  },
+  {
+   "id": "v-le-ciel",
+   "fr": "le ciel",
+   "it": "il cielo",
+   "cat": "nome",
+   "genere": "m",
+   "livello": "A1"
+  },
+  {
+   "id": "v-pas-tellement",
+   "fr": "pas tellement",
+   "it": "non tanto, non molto",
+   "cat": "espressione",
+   "livello": "A2"
+  },
+  {
+   "id": "v-certaines-dimensions",
+   "fr": "certaines dimensions",
+   "it": "certe dimensioni",
+   "cat": "espressione",
+   "livello": "B1"
+  },
+  {
+   "id": "v-la-nappe",
+   "fr": "la nappe",
+   "it": "la tovaglia",
+   "cat": "nome",
+   "genere": "f",
+   "livello": "A2"
+  },
+  {
+   "id": "v-le-buisson",
+   "fr": "le buisson",
+   "it": "il cespuglio",
+   "cat": "nome",
+   "genere": "m",
+   "livello": "B1"
+  },
+  {
+   "id": "v-une-toile",
+   "fr": "une toile",
+   "it": "una tela",
+   "cat": "nome",
+   "genere": "f",
+   "livello": "B1"
+  }
+ ],
+ "ordine": 8
+}

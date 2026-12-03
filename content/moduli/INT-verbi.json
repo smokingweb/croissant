@@ -1,0 +1,631 @@
+{
+ "id": "INT-verbi",
+ "titolo": "Integrazione A2: verbi",
+ "tipo": "integrazione",
+ "livello": "A2",
+ "fonte": "Programmi A2 di riferimento",
+ "data": "2026-12-03",
+ "temi": [
+  "presente irregolare",
+  "futur proche",
+  "condizionale",
+  "imperativo",
+  "accordo"
+ ],
+ "descrizione": "Argomenti di livello A2 che le lezioni non hanno ancora trattato.",
+ "teoria": [
+  {
+   "id": "presente-irregolari",
+   "titolo": "Presente dei verbi irregolari più usati",
+   "sommario": "être, avoir, aller, faire, prendre, venir, dire, voir…",
+   "livello": "A1",
+   "blocchi": [
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "",
+      "être",
+      "avoir",
+      "aller",
+      "faire",
+      "prendre",
+      "venir"
+     ],
+     "righe": [
+      [
+       "je",
+       "suis",
+       "ai (j')",
+       "vais",
+       "fais",
+       "prends",
+       "viens"
+      ],
+      [
+       "tu",
+       "es",
+       "as",
+       "vas",
+       "fais",
+       "prends",
+       "viens"
+      ],
+      [
+       "il / elle / on",
+       "est",
+       "a",
+       "va",
+       "fait",
+       "prend",
+       "vient"
+      ],
+      [
+       "nous",
+       "sommes",
+       "avons",
+       "allons",
+       "faisons",
+       "prenons",
+       "venons"
+      ],
+      [
+       "vous",
+       "êtes",
+       "avez",
+       "allez",
+       "faites",
+       "prenez",
+       "venez"
+      ],
+      [
+       "ils / elles",
+       "sont",
+       "ont",
+       "vont",
+       "font",
+       "prennent",
+       "viennent"
+      ]
+     ]
+    },
+    {
+     "t": "testo",
+     "md": "Schemi ricorrenti: *dire → vous dites*; *voir → nous voyons*; *boire → nous buvons*; *prendre, comprendre, apprendre* seguono lo stesso modello."
+    },
+    {
+     "t": "italiano",
+     "md": "Anche in italiano sono irregolari (*sono, ho, vado, faccio*): conviene impararli come blocco. *Venir de* + infinito non vuol dire «venire da»: vedi la scheda sul passé récent."
+    }
+   ],
+   "vedi": [
+    "presente-er",
+    "semi-ausiliari"
+   ]
+  },
+  {
+   "id": "futur-proche-passe-recent",
+   "titolo": "Futur proche, passé récent, être en train de",
+   "sommario": "aller + inf. (sto per); venir de + inf. (ho appena); être en train de + inf. (sto facendo).",
+   "livello": "A2",
+   "blocchi": [
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "Struttura",
+      "Esempio",
+      "Italiano"
+     ],
+     "righe": [
+      [
+       "aller + infinito",
+       "je vais manger",
+       "sto per mangiare / mangerò"
+      ],
+      [
+       "venir de + infinito",
+       "je viens de manger",
+       "ho appena mangiato"
+      ],
+      [
+       "être en train de + infinito",
+       "je suis en train de manger",
+       "sto mangiando"
+      ]
+     ]
+    },
+    {
+     "t": "italiano",
+     "md": "Il francese non ha un gerundio come «sto mangiando»: usa *être en train de*. Più spesso usa semplicemente il presente: *je mange* = mangio / sto mangiando.\n\n*Je viens de Milan* = vengo da Milano; *je viens de manger* = ho appena mangiato."
+    }
+   ],
+   "vedi": [
+    "futur-simple"
+   ]
+  },
+  {
+   "id": "condizionale",
+   "titolo": "Il conditionnel présent",
+   "sommario": "Radice del futuro + desinenze dell'imparfait. Si + imparfait → conditionnel.",
+   "livello": "A2",
+   "blocchi": [
+    {
+     "t": "testo",
+     "md": "**Formazione**: radice del **futuro** + desinenze dell'**imparfait**: *je voudrais, tu pourrais, il serait, nous aimerions, vous devriez, ils feraient*."
+    },
+    {
+     "t": "testo",
+     "md": "**Usi**: cortesia (*je voudrais un café*), desiderio (*j'aimerais voyager*), consiglio (*tu devrais te reposer*), ipotesi."
+    },
+    {
+     "t": "italiano",
+     "md": "**Il periodo ipotetico è la differenza più importante**: dove l'italiano usa il congiuntivo, il francese usa l'**imparfait**.\n- *Se **avessi** tempo, viaggerei* = *Si j'**avais** le temps, je voyagerais*\n- Mai il condizionale dopo *si*: ~~si j'aurais~~."
+    },
+    {
+     "t": "attenzione",
+     "md": "*je voudrai* (futuro) e *je voudrais* (condizionale) si pronunciano quasi uguali."
+    }
+   ],
+   "vedi": [
+    "futur-simple",
+    "imparfait"
+   ]
+  },
+  {
+   "id": "imperativo",
+   "titolo": "L'imperativo",
+   "sommario": "Forme tu/nous/vous senza soggetto; -er perde la s alla 2ª persona; negativo: ne parle pas!",
+   "livello": "A2",
+   "blocchi": [
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "",
+      "parler",
+      "finir",
+      "être",
+      "avoir",
+      "aller"
+     ],
+     "righe": [
+      [
+       "tu",
+       "parle",
+       "finis",
+       "sois",
+       "aie",
+       "va"
+      ],
+      [
+       "nous",
+       "parlons",
+       "finissons",
+       "soyons",
+       "ayons",
+       "allons"
+      ],
+      [
+       "vous",
+       "parlez",
+       "finissez",
+       "soyez",
+       "ayez",
+       "allez"
+      ]
+     ]
+    },
+    {
+     "t": "testo",
+     "md": "I verbi in *-er* (e *aller*) perdono la **-s** alla 2ª singolare: *parle !*, *va !* — tranne davanti a *y* ed *en*: *vas-y !*, *manges-en !*"
+    },
+    {
+     "t": "testo",
+     "md": "Con i pronomi, all'affermativo vanno **dopo** il verbo con il trattino: *regarde-moi*, *lève-toi*, *dis-le*."
+    },
+    {
+     "t": "italiano",
+     "md": "Il negativo è diverso dall'italiano: per il *tu* l'italiano usa l'infinito (*non parlare!*), il francese usa l'imperativo: ***ne parle pas !***"
+    }
+   ],
+   "vedi": [
+    "pronominali",
+    "cod"
+   ]
+  },
+  {
+   "id": "accordo-participio",
+   "titolo": "Accordo del participio con avoir",
+   "sommario": "Con avoir il participio si accorda solo con il complemento oggetto che lo precede.",
+   "livello": "B1",
+   "blocchi": [
+    {
+     "t": "testo",
+     "md": "- Con **être**: accordo con il soggetto (*elles sont parties*).\n- Con **avoir**: accordo con il **complemento oggetto diretto solo se viene prima** del verbo: *la pomme, je l'ai mangé**e***; *les lettres que j'ai écrit**es***."
+    },
+    {
+     "t": "italiano",
+     "md": "Con il pronome è come in italiano: *l'ho mangiata* = *je l'ai mangée*; *le ho viste* = *je les ai vues*.\n\nDifferenza: con il relativo **che** l'italiano non accorda (*le lettere che ho scritto*), il francese sì (*les lettres que j'ai **écrites***)."
+    }
+   ],
+   "vedi": [
+    "passe-compose",
+    "cod",
+    "relativi"
+   ]
+  }
+ ],
+ "esercizi": [
+  {
+   "tipo": "completa",
+   "tag": [
+    "presente-irregolari"
+   ],
+   "testo": "Nous ___ (faire) les courses le samedi.",
+   "risposte": [
+    "faisons"
+   ],
+   "it": "Facciamo la spesa il sabato.",
+   "id": "INT-verbi-01"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "presente-irregolari"
+   ],
+   "testo": "Vous ___ (dire) toujours la vérité ?",
+   "risposte": [
+    "dites"
+   ],
+   "it": "Dite sempre la verità?",
+   "id": "INT-verbi-02"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "presente-irregolari"
+   ],
+   "testo": "Ils ___ (aller) au travail en bus.",
+   "risposte": [
+    "vont"
+   ],
+   "it": "Vanno al lavoro in autobus.",
+   "id": "INT-verbi-03"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "presente-irregolari"
+   ],
+   "testo": "Elles ___ (prendre) le train.",
+   "risposte": [
+    "prennent"
+   ],
+   "aiuto": "Doppia n.",
+   "it": "Prendono il treno.",
+   "id": "INT-verbi-04"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "presente-irregolari"
+   ],
+   "testo": "Elle ___ (venir) de Milan.",
+   "risposte": [
+    "vient"
+   ],
+   "it": "Viene da Milano.",
+   "id": "INT-verbi-05"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "presente-irregolari"
+   ],
+   "testo": "Tu ___ (boire) du café le matin ?",
+   "risposte": [
+    "bois"
+   ],
+   "it": "Bevi caffè la mattina?",
+   "id": "INT-verbi-06"
+  },
+  {
+   "tipo": "trasforma",
+   "tag": [
+    "futur-proche-passe-recent"
+   ],
+   "consegna": "Metti la frase al futur proche.",
+   "testo": "Je mange.",
+   "risposte": [
+    "Je vais manger."
+   ],
+   "id": "INT-verbi-07"
+  },
+  {
+   "tipo": "traduci",
+   "tag": [
+    "futur-proche-passe-recent"
+   ],
+   "testo": "Ho appena finito.",
+   "risposte": [
+    "Je viens de finir.",
+    "Je viens juste de finir."
+   ],
+   "id": "INT-verbi-08"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "futur-proche-passe-recent"
+   ],
+   "testo": "Le train ___ partir. (sta per)",
+   "risposte": [
+    "va"
+   ],
+   "aiuto": "aller + infinito.",
+   "it": "Il treno sta per partire.",
+   "id": "INT-verbi-09"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "futur-proche-passe-recent"
+   ],
+   "testo": "Sto lavorando.",
+   "opzioni": [
+    "Je suis en train de travailler.",
+    "Je suis travaillant.",
+    "Je vais de travailler."
+   ],
+   "risposte": [
+    "Je suis en train de travailler."
+   ],
+   "id": "INT-verbi-10"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "futur-proche-passe-recent"
+   ],
+   "testo": "Elle ___ d'arriver. (è appena)",
+   "risposte": [
+    "vient"
+   ],
+   "aiuto": "venir de + infinito.",
+   "it": "È appena arrivata.",
+   "id": "INT-verbi-11"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "condizionale"
+   ],
+   "testo": "Je ___ (vouloir) un café, s'il vous plaît.",
+   "risposte": [
+    "voudrais"
+   ],
+   "aiuto": "Cortesia.",
+   "it": "Vorrei un caffè, per favore.",
+   "id": "INT-verbi-12"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "condizionale"
+   ],
+   "testo": "Tu ___ (devoir) te reposer.",
+   "risposte": [
+    "devrais"
+   ],
+   "aiuto": "Consiglio.",
+   "it": "Dovresti riposarti.",
+   "id": "INT-verbi-13"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "condizionale"
+   ],
+   "testo": "Si j'avais le temps, je ___ (voyager) plus.",
+   "risposte": [
+    "voyagerais"
+   ],
+   "it": "Se avessi tempo viaggerei di più.",
+   "id": "INT-verbi-14"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "condizionale"
+   ],
+   "testo": "Se avessi soldi, comprerei una casa.",
+   "opzioni": [
+    "Si j'avais de l'argent, j'achèterais une maison.",
+    "Si j'aurais de l'argent, j'achèterais une maison.",
+    "Si j'aie de l'argent, j'achèterais une maison."
+   ],
+   "risposte": [
+    "Si j'avais de l'argent, j'achèterais une maison."
+   ],
+   "spiegazione": "Dopo *si* → imparfait, mai condizionale né congiuntivo.",
+   "id": "INT-verbi-15"
+  },
+  {
+   "tipo": "traduci",
+   "tag": [
+    "condizionale"
+   ],
+   "testo": "Potresti aiutarmi?",
+   "risposte": [
+    "Tu pourrais m'aider ?",
+    "Pourrais-tu m'aider ?",
+    "Vous pourriez m'aider ?",
+    "Pourriez-vous m'aider ?"
+   ],
+   "id": "INT-verbi-16"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "condizionale"
+   ],
+   "testo": "Nous ___ (aimer) visiter Paris.",
+   "risposte": [
+    "aimerions"
+   ],
+   "it": "Ci piacerebbe visitare Parigi.",
+   "id": "INT-verbi-17"
+  },
+  {
+   "tipo": "trasforma",
+   "tag": [
+    "imperativo"
+   ],
+   "consegna": "Dai un ordine a un amico (tu).",
+   "testo": "parler plus fort",
+   "risposte": [
+    "Parle plus fort !",
+    "Parle plus fort."
+   ],
+   "spiegazione": "I verbi in -er perdono la s alla 2ª persona.",
+   "id": "INT-verbi-18"
+  },
+  {
+   "tipo": "traduci",
+   "tag": [
+    "imperativo"
+   ],
+   "testo": "Non mangiare troppo!",
+   "risposte": [
+    "Ne mange pas trop !",
+    "Ne mange pas trop."
+   ],
+   "spiegazione": "Negativo con l'imperativo, non con l'infinito.",
+   "id": "INT-verbi-19"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "imperativo"
+   ],
+   "testo": "___ (être) sages, les enfants !",
+   "risposte": [
+    "Soyez"
+   ],
+   "it": "Fate i bravi, bambini!",
+   "id": "INT-verbi-20"
+  },
+  {
+   "tipo": "traduci",
+   "tag": [
+    "imperativo",
+    "pronominali"
+   ],
+   "testo": "Alzati!",
+   "risposte": [
+    "Lève-toi !",
+    "Lève-toi."
+   ],
+   "id": "INT-verbi-21"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "imperativo"
+   ],
+   "testo": "Ascolta! (a un amico)",
+   "opzioni": [
+    "Écoute !",
+    "Écoutes !",
+    "Tu écoute !"
+   ],
+   "risposte": [
+    "Écoute !"
+   ],
+   "id": "INT-verbi-22"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "accordo-participio"
+   ],
+   "testo": "Les photos que j'ai ___ (prendre) sont belles.",
+   "risposte": [
+    "prises"
+   ],
+   "aiuto": "COD (que = les photos) prima del verbo.",
+   "it": "Le foto che ho fatto sono belle.",
+   "id": "INT-verbi-23"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "accordo-participio"
+   ],
+   "testo": "Cette pomme ? Je l'ai ___ (manger).",
+   "risposte": [
+    "mangée"
+   ],
+   "it": "Questa mela? L'ho mangiata.",
+   "id": "INT-verbi-24"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "accordo-participio"
+   ],
+   "testo": "Elles sont ___ (partir) hier.",
+   "risposte": [
+    "parties"
+   ],
+   "aiuto": "Con être: accordo col soggetto.",
+   "it": "Sono partite ieri.",
+   "id": "INT-verbi-25"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "accordo-participio"
+   ],
+   "testo": "Les lettres que tu as ___",
+   "opzioni": [
+    "écrit",
+    "écrites"
+   ],
+   "risposte": [
+    "écrites"
+   ],
+   "spiegazione": "Il COD *que* (= les lettres) precede il verbo.",
+   "id": "INT-verbi-26"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "accordo-participio"
+   ],
+   "testo": "Elle a ___ une lettre.",
+   "opzioni": [
+    "écrit",
+    "écrite"
+   ],
+   "risposte": [
+    "écrit"
+   ],
+   "spiegazione": "Il COD viene dopo il verbo: nessun accordo.",
+   "id": "INT-verbi-27"
+  },
+  {
+   "tipo": "traduci",
+   "tag": [
+    "accordo-participio",
+    "cod"
+   ],
+   "testo": "Le chiavi? Le ho trovate.",
+   "risposte": [
+    "Les clés ? Je les ai trouvées.",
+    "Les clefs ? Je les ai trouvées."
+   ],
+   "id": "INT-verbi-28"
+  }
+ ],
+ "lessico": [],
+ "ordine": 9
+}

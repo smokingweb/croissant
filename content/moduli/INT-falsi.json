@@ -1,0 +1,277 @@
+{
+ "id": "INT-falsi",
+ "titolo": "Integrazione: falsi amici italiano-francese",
+ "tipo": "integrazione",
+ "livello": "A2",
+ "fonte": "Lessico contrastivo",
+ "data": "2026-12-03",
+ "temi": [
+  "falsi amici"
+ ],
+ "descrizione": "",
+ "teoria": [
+  {
+   "id": "falsi-amici",
+   "titolo": "Falsi amici italiano-francese",
+   "sommario": "Parole che sembrano uguali ma hanno un altro significato: gare, tasse, salir, magasin, fermer…",
+   "livello": "A2",
+   "blocchi": [
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "Francese",
+      "Significa",
+      "Attenzione: in italiano…",
+      "…in francese si dice"
+     ],
+     "righe": [
+      [
+       "la gare",
+       "la stazione",
+       "gara",
+       "la course, la compétition"
+      ],
+      [
+       "la tasse",
+       "la tazza",
+       "tassa",
+       "l'impôt, la taxe"
+      ],
+      [
+       "salir",
+       "sporcare",
+       "salire",
+       "monter"
+      ],
+      [
+       "le magasin",
+       "il negozio",
+       "magazzino",
+       "l'entrepôt"
+      ],
+      [
+       "fermer",
+       "chiudere",
+       "fermare",
+       "arrêter"
+      ],
+      [
+       "la cave",
+       "la cantina",
+       "cava",
+       "la carrière"
+      ],
+      [
+       "la cantine",
+       "la mensa",
+       "cantina",
+       "la cave"
+      ],
+      [
+       "brave",
+       "buono, onesto",
+       "bravo (capace)",
+       "doué, fort"
+      ],
+      [
+       "les parents",
+       "i genitori (anche: i parenti)",
+       "parenti",
+       "la famille, les proches"
+      ],
+      [
+       "le collège",
+       "la scuola media",
+       "collegio",
+       "l'internat"
+      ],
+      [
+       "la firme",
+       "l'azienda",
+       "firma",
+       "la signature"
+      ],
+      [
+       "la caméra",
+       "la videocamera",
+       "camera",
+       "la chambre, la pièce"
+      ],
+      [
+       "entendre",
+       "sentire (udire)",
+       "intendere",
+       "comprendre, avoir l'intention"
+      ],
+      [
+       "fatigué",
+       "stanco",
+       "faticoso",
+       "fatigant"
+      ],
+      [
+       "malin",
+       "furbo",
+       "maligno",
+       "méchant"
+      ]
+     ]
+    },
+    {
+     "t": "italiano",
+     "md": "Francese e italiano vengono entrambi dal latino: molte parole si somigliano ma il significato si è allontanato. Nella tabella, l'ultima colonna dice come si esprime in francese la parola italiana che «sembra» uguale."
+    },
+    {
+     "t": "attenzione",
+     "md": "Quando una parola francese «suona» come l'italiano, verifica sempre il significato nel contesto."
+    }
+   ],
+   "vedi": [
+    "sensi"
+   ]
+  }
+ ],
+ "esercizi": [
+  {
+   "tipo": "scelta",
+   "tag": [
+    "falsi-amici"
+   ],
+   "testo": "« Je t'attends à la gare. » La gare è…",
+   "opzioni": [
+    "la stazione",
+    "la gara",
+    "il garage"
+   ],
+   "risposte": [
+    "la stazione"
+   ],
+   "id": "INT-falsi-01"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "falsi-amici"
+   ],
+   "testo": "« Il a sali son pantalon. » Ha…",
+   "opzioni": [
+    "sporcato i pantaloni",
+    "alzato i pantaloni",
+    "comprato i pantaloni"
+   ],
+   "risposte": [
+    "sporcato i pantaloni"
+   ],
+   "id": "INT-falsi-02"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "falsi-amici"
+   ],
+   "testo": "« Une tasse de thé » è…",
+   "opzioni": [
+    "una tazza di tè",
+    "una tassa sul tè",
+    "una bustina di tè"
+   ],
+   "risposte": [
+    "una tazza di tè"
+   ],
+   "id": "INT-falsi-03"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "falsi-amici"
+   ],
+   "testo": "Chiudi la porta!",
+   "opzioni": [
+    "Ferme la porte !",
+    "Arrête la porte !",
+    "Salis la porte !"
+   ],
+   "risposte": [
+    "Ferme la porte !"
+   ],
+   "id": "INT-falsi-04"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "falsi-amici"
+   ],
+   "testo": "« Mes parents habitent à Rome. » Chi abita a Roma?",
+   "opzioni": [
+    "i miei genitori",
+    "i miei parenti lontani",
+    "i miei amici"
+   ],
+   "risposte": [
+    "i miei genitori"
+   ],
+   "id": "INT-falsi-05"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "falsi-amici"
+   ],
+   "testo": "« C'est un brave homme. » È un uomo…",
+   "opzioni": [
+    "buono, onesto",
+    "bravo nel suo lavoro",
+    "coraggioso in guerra"
+   ],
+   "risposte": [
+    "buono, onesto"
+   ],
+   "id": "INT-falsi-06"
+  },
+  {
+   "tipo": "abbina",
+   "tag": [
+    "falsi-amici"
+   ],
+   "consegna": "Abbina ogni parola alla traduzione.",
+   "coppie": [
+    [
+     "le magasin",
+     "il negozio"
+    ],
+    [
+     "la cave",
+     "la cantina"
+    ],
+    [
+     "la cantine",
+     "la mensa"
+    ],
+    [
+     "le collège",
+     "la scuola media"
+    ],
+    [
+     "la firme",
+     "l'azienda"
+    ]
+   ],
+   "id": "INT-falsi-07"
+  },
+  {
+   "tipo": "traduci",
+   "tag": [
+    "falsi-amici"
+   ],
+   "testo": "Il negozio chiude alle sette.",
+   "risposte": [
+    "Le magasin ferme à sept heures.",
+    "Le magasin ferme à 7 heures.",
+    "Le magasin ferme à 19 heures."
+   ],
+   "id": "INT-falsi-08"
+  }
+ ],
+ "lessico": [],
+ "ordine": 14
+}

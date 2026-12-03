@@ -1,0 +1,709 @@
+{
+ "id": "L5",
+ "titolo": "Negazione e avverbi di tempo",
+ "tipo": "lezione",
+ "livello": "A2",
+ "fonte": "A2L5 Paolo.pptx",
+ "data": "2026-10-27",
+ "temi": [
+  "negazione",
+  "tempo",
+  "panetteria"
+ ],
+ "descrizione": "",
+ "teoria": [
+  {
+   "id": "negazione",
+   "titolo": "La negazione",
+   "sommario": "ne + verbo + pas/plus/jamais/rien…; nei tempi composti ne + ausiliare + pas + participio; pas de + nome.",
+   "livello": "A2",
+   "blocchi": [
+    {
+     "t": "testo",
+     "md": "Struttura: **ne** + verbo + secondo elemento. Davanti a vocale *ne* diventa **n'**."
+    },
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "Francese",
+      "Italiano"
+     ],
+     "righe": [
+      [
+       "ne … pas",
+       "non"
+      ],
+      [
+       "ne … plus",
+       "non … più"
+      ],
+      [
+       "ne … jamais",
+       "non … mai"
+      ],
+      [
+       "ne … rien",
+       "non … niente"
+      ],
+      [
+       "ne … personne",
+       "non … nessuno"
+      ],
+      [
+       "ne … aucun(e)",
+       "non … nessun(a)"
+      ],
+      [
+       "ne … nulle part",
+       "non … da nessuna parte"
+      ],
+      [
+       "ne … que",
+       "solo, non … che"
+      ],
+      [
+       "ne … ni … ni",
+       "né … né"
+      ]
+     ]
+    },
+    {
+     "t": "testo",
+     "md": "**Tempi composti**: *ne* + ausiliare + *pas/plus/jamais/rien* + participio: *je n'ai jamais fait d'équitation*. Ma **personne** e **nulle part** vanno dopo il participio: *je n'ai vu personne*."
+    },
+    {
+     "t": "testo",
+     "md": "**Soggetto negativo**: *Personne ne m'aime.* *Rien ne m'intéresse.*"
+    },
+    {
+     "t": "attenzione",
+     "md": "Dopo la negazione, *un, une, du, de la, des* diventano **de / d'**: *j'ai un chat* → *je n'ai pas de chat*."
+    },
+    {
+     "t": "italiano",
+     "md": "Come in italiano, la negazione è doppia (*non … mai*). Ma in italiano *non* basta da solo, in francese serve sempre il secondo elemento: *je ne mange **pas***.\n\nNel parlato i francesi spesso **eliminano *ne***: *je mange pas*. È l'opposto dell'italiano, dove resta proprio il *non*.\n\n*Moi non plus* = neanch'io · *moi aussi* = anch'io. *Je n'ai qu'un chat* = non ho che un gatto (stessa costruzione dell'italiano)."
+    }
+   ],
+   "vedi": [
+    "avverbi-tempo",
+    "partitivi"
+   ]
+  },
+  {
+   "id": "avverbi-tempo",
+   "titolo": "Avverbi ed espressioni di tempo",
+   "sommario": "il y a = fa; depuis = da; dans = tra; désormais = d'ora in poi.",
+   "livello": "A2",
+   "blocchi": [
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "Passato",
+      "Presente",
+      "Futuro",
+      "Frequenza"
+     ],
+     "righe": [
+      [
+       "hier, avant-hier",
+       "aujourd'hui",
+       "demain, après-demain",
+       "toujours"
+      ],
+      [
+       "la semaine dernière",
+       "maintenant",
+       "la semaine prochaine",
+       "souvent"
+      ],
+      [
+       "il y a trois jours",
+       "en ce moment",
+       "dans trois jours",
+       "parfois"
+      ],
+      [
+       "récemment, avant",
+       "désormais",
+       "bientôt, ensuite, d'ici trois jours",
+       "jamais"
+      ]
+     ]
+    },
+    {
+     "t": "italiano",
+     "md": "Le tre espressioni che confondono di più gli italiani:\n- **il y a** trois jours = tre giorni **fa**\n- **depuis** trois jours = **da** tre giorni (azione che continua)\n- **dans** trois jours = **tra** tre giorni\n\n*Toujours* vale «sempre» ma anche «ancora»: *il est toujours là* = è ancora lì."
+    },
+    {
+     "t": "esempi",
+     "voci": [
+      {
+       "fr": "Je suis arrivé il y a deux jours.",
+       "it": "Sono arrivato due giorni fa."
+      },
+      {
+       "fr": "J'habite ici depuis cinq ans.",
+       "it": "Abito qui da cinque anni."
+      },
+      {
+       "fr": "Le film commence dans dix minutes.",
+       "it": "Il film comincia tra dieci minuti."
+      }
+     ]
+    }
+   ],
+   "vedi": [
+    "negazione"
+   ]
+  }
+ ],
+ "esercizi": [
+  {
+   "tipo": "trasforma",
+   "tag": [
+    "negazione"
+   ],
+   "consegna": "Rendi negativa la frase.",
+   "testo": "Je mange de la viande.",
+   "risposte": [
+    "Je ne mange pas de viande."
+   ],
+   "spiegazione": "Dopo la negazione *de la* diventa *de*.",
+   "id": "L5-01"
+  },
+  {
+   "tipo": "trasforma",
+   "tag": [
+    "negazione"
+   ],
+   "consegna": "Rispondi con ne… jamais.",
+   "testo": "Tu as déjà fait de l'équitation ?",
+   "risposte": [
+    "Non, je n'ai jamais fait d'équitation.",
+    "Je n'ai jamais fait d'équitation."
+   ],
+   "id": "L5-02"
+  },
+  {
+   "tipo": "trasforma",
+   "tag": [
+    "negazione"
+   ],
+   "consegna": "Rispondi con ne… plus.",
+   "testo": "Il fume encore ?",
+   "risposte": [
+    "Non, il ne fume plus.",
+    "Il ne fume plus."
+   ],
+   "id": "L5-03"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "negazione"
+   ],
+   "testo": "Je n'ai vu ___ dans la rue. (nessuno)",
+   "risposte": [
+    "personne"
+   ],
+   "aiuto": "Va dopo il participio.",
+   "it": "Non ho visto nessuno per strada.",
+   "id": "L5-04"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "negazione"
+   ],
+   "testo": "___ ne m'intéresse ici. (niente)",
+   "risposte": [
+    "Rien"
+   ],
+   "aiuto": "Soggetto negativo.",
+   "it": "Niente mi interessa qui.",
+   "id": "L5-05"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "negazione"
+   ],
+   "testo": "Je n'ai ___ un chat. (solo)",
+   "risposte": [
+    "qu'"
+   ],
+   "aiuto": "ne … que = solo.",
+   "it": "Ho solo un gatto.",
+   "id": "L5-06"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "negazione"
+   ],
+   "testo": "Neanch'io.",
+   "opzioni": [
+    "Moi non plus.",
+    "Moi aussi.",
+    "Moi non."
+   ],
+   "risposte": [
+    "Moi non plus."
+   ],
+   "id": "L5-07"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "negazione"
+   ],
+   "testo": "Je n'ai ___ envie de sortir. (nessuna)",
+   "risposte": [
+    "aucune"
+   ],
+   "aiuto": "Si accorda con *envie* (femminile).",
+   "it": "Non ho nessuna voglia di uscire.",
+   "id": "L5-08"
+  },
+  {
+   "tipo": "traduci",
+   "tag": [
+    "negazione"
+   ],
+   "testo": "Non vado da nessuna parte.",
+   "risposte": [
+    "Je ne vais nulle part."
+   ],
+   "id": "L5-09"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "negazione"
+   ],
+   "testo": "Non ho visto nessuno.",
+   "opzioni": [
+    "Je n'ai vu personne.",
+    "Je n'ai personne vu.",
+    "Je n'ai pas vu personne."
+   ],
+   "risposte": [
+    "Je n'ai vu personne."
+   ],
+   "spiegazione": "*personne* va dopo il participio e non si combina con *pas*.",
+   "id": "L5-10"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "avverbi-tempo"
+   ],
+   "testo": "Je suis arrivé ___ trois jours. (fa)",
+   "risposte": [
+    "il y a"
+   ],
+   "spiegazione": "*il y a* + durata = «fa».",
+   "it": "Sono arrivato tre giorni fa.",
+   "id": "L5-11"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "avverbi-tempo"
+   ],
+   "testo": "J'habite ici ___ deux ans. (da)",
+   "risposte": [
+    "depuis"
+   ],
+   "it": "Abito qui da due anni.",
+   "id": "L5-12"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "avverbi-tempo"
+   ],
+   "testo": "Le train part ___ dix minutes. (tra)",
+   "risposte": [
+    "dans"
+   ],
+   "it": "Il treno parte tra dieci minuti.",
+   "id": "L5-13"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "avverbi-tempo"
+   ],
+   "testo": "d'ora in poi",
+   "opzioni": [
+    "désormais",
+    "autrefois",
+    "parfois"
+   ],
+   "risposte": [
+    "désormais"
+   ],
+   "id": "L5-14"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "avverbi-tempo"
+   ],
+   "testo": "l'altro ieri",
+   "opzioni": [
+    "avant-hier",
+    "après-demain",
+    "hier soir"
+   ],
+   "risposte": [
+    "avant-hier"
+   ],
+   "id": "L5-15"
+  },
+  {
+   "tipo": "traduci",
+   "tag": [
+    "avverbi-tempo"
+   ],
+   "testo": "Ci vediamo tra tre giorni.",
+   "risposte": [
+    "On se voit dans trois jours.",
+    "Nous nous voyons dans trois jours.",
+    "À dans trois jours."
+   ],
+   "id": "L5-16"
+  },
+  {
+   "tipo": "abbina",
+   "tag": [
+    "avverbi-tempo"
+   ],
+   "consegna": "Abbina ogni parola alla traduzione.",
+   "coppie": [
+    [
+     "souvent",
+     "spesso"
+    ],
+    [
+     "parfois",
+     "a volte"
+    ],
+    [
+     "bientôt",
+     "presto"
+    ],
+    [
+     "ensuite",
+     "poi"
+    ],
+    [
+     "récemment",
+     "recentemente"
+    ]
+   ],
+   "id": "L5-17"
+  },
+  {
+   "tipo": "ascolta",
+   "tag": [
+    "negazione"
+   ],
+   "testo": "Je ne vais plus à la boulangerie le dimanche.",
+   "risposte": [
+    "Je ne vais plus à la boulangerie le dimanche."
+   ],
+   "it": "Non vado più in panetteria la domenica.",
+   "id": "L5-18"
+  },
+  {
+   "tipo": "scrivi",
+   "tag": [
+    "negazione",
+    "avverbi-tempo"
+   ],
+   "consegna": "Dieci cose che non si fanno più da quando esiste lo smartphone.",
+   "spunti": [
+    "Usa ne… plus e ne… jamais.",
+    "Confronta prima e adesso: Avant, je… Maintenant, je ne… plus…",
+    "Usa almeno tre avverbi di tempo."
+   ],
+   "id": "L5-19"
+  }
+ ],
+ "lessico": [
+  {
+   "id": "v-apres",
+   "fr": "après",
+   "it": "dopo",
+   "cat": "parola",
+   "livello": "A1"
+  },
+  {
+   "id": "v-jamais",
+   "fr": "jamais",
+   "it": "mai",
+   "cat": "parola",
+   "livello": "A1"
+  },
+  {
+   "id": "v-apres-demain",
+   "fr": "après-demain",
+   "it": "dopodomani",
+   "cat": "parola",
+   "livello": "A1"
+  },
+  {
+   "id": "v-d-ici-trois-jours",
+   "fr": "d'ici trois jours",
+   "it": "entro tre giorni",
+   "cat": "espressione",
+   "livello": "A2"
+  },
+  {
+   "id": "v-aujourd-hui",
+   "fr": "aujourd'hui",
+   "it": "oggi",
+   "cat": "parola",
+   "livello": "A1"
+  },
+  {
+   "id": "v-avant",
+   "fr": "avant",
+   "it": "prima",
+   "cat": "parola",
+   "livello": "A1"
+  },
+  {
+   "id": "v-recemment",
+   "fr": "récemment",
+   "it": "recentemente",
+   "cat": "parola",
+   "livello": "A2"
+  },
+  {
+   "id": "v-avant-hier",
+   "fr": "avant-hier",
+   "it": "l'altro ieri",
+   "cat": "parola",
+   "livello": "A1"
+  },
+  {
+   "id": "v-bientot",
+   "fr": "bientôt",
+   "it": "presto, tra poco",
+   "cat": "parola",
+   "livello": "A1"
+  },
+  {
+   "id": "v-demain",
+   "fr": "demain",
+   "it": "domani",
+   "cat": "parola",
+   "livello": "A1"
+  },
+  {
+   "id": "v-la-semaine-derniere",
+   "fr": "la semaine dernière",
+   "it": "la settimana scorsa",
+   "cat": "nome",
+   "genere": "f",
+   "livello": "A1"
+  },
+  {
+   "id": "v-depuis-trois-jours",
+   "fr": "depuis trois jours",
+   "it": "da tre giorni",
+   "cat": "espressione",
+   "livello": "A2"
+  },
+  {
+   "id": "v-desormais",
+   "fr": "désormais",
+   "it": "d'ora in poi",
+   "cat": "parola",
+   "livello": "B1"
+  },
+  {
+   "id": "v-il-y-a-trois-jours",
+   "fr": "il y a trois jours",
+   "it": "tre giorni fa",
+   "cat": "espressione",
+   "livello": "A2"
+  },
+  {
+   "id": "v-ensuite",
+   "fr": "ensuite",
+   "it": "poi, in seguito",
+   "cat": "parola",
+   "livello": "A1"
+  },
+  {
+   "id": "v-hier",
+   "fr": "hier",
+   "it": "ieri",
+   "cat": "parola",
+   "livello": "A1"
+  },
+  {
+   "id": "v-maintenant",
+   "fr": "maintenant",
+   "it": "adesso, ora",
+   "cat": "parola",
+   "livello": "A1"
+  },
+  {
+   "id": "v-parfois",
+   "fr": "parfois",
+   "it": "a volte",
+   "cat": "parola",
+   "livello": "A1"
+  },
+  {
+   "id": "v-la-semaine-prochaine",
+   "fr": "la semaine prochaine",
+   "it": "la settimana prossima",
+   "cat": "nome",
+   "genere": "f",
+   "livello": "A1"
+  },
+  {
+   "id": "v-dans-trois-jours",
+   "fr": "dans trois jours",
+   "it": "tra tre giorni",
+   "cat": "espressione",
+   "livello": "A2"
+  },
+  {
+   "id": "v-souvent",
+   "fr": "souvent",
+   "it": "spesso",
+   "cat": "parola",
+   "livello": "A1"
+  },
+  {
+   "id": "v-toujours",
+   "fr": "toujours",
+   "it": "sempre; ancora",
+   "cat": "parola",
+   "livello": "A1",
+   "nota": "«il est toujours là» = è ancora lì"
+  },
+  {
+   "id": "v-en-ce-moment",
+   "fr": "en ce moment",
+   "it": "in questo momento",
+   "cat": "espressione",
+   "livello": "A2"
+  },
+  {
+   "id": "v-nulle-part",
+   "fr": "nulle part",
+   "it": "da nessuna parte",
+   "cat": "espressione",
+   "livello": "A2"
+  },
+  {
+   "id": "v-aucun-aucune",
+   "fr": "aucun / aucune",
+   "it": "nessuno / nessuna",
+   "cat": "espressione",
+   "livello": "A2"
+  },
+  {
+   "id": "v-personne",
+   "fr": "personne",
+   "it": "nessuno",
+   "cat": "parola",
+   "livello": "A2"
+  },
+  {
+   "id": "v-rien",
+   "fr": "rien",
+   "it": "niente",
+   "cat": "parola",
+   "livello": "A1"
+  },
+  {
+   "id": "v-la-boulangerie",
+   "fr": "la boulangerie",
+   "it": "la panetteria",
+   "cat": "nome",
+   "genere": "f",
+   "livello": "A1"
+  },
+  {
+   "id": "v-le-boulanger",
+   "fr": "le boulanger",
+   "it": "il fornaio",
+   "cat": "nome",
+   "genere": "m",
+   "livello": "A2"
+  },
+  {
+   "id": "v-le-pain",
+   "fr": "le pain",
+   "it": "il pane",
+   "cat": "nome",
+   "genere": "m",
+   "livello": "A1"
+  },
+  {
+   "id": "v-la-baguette",
+   "fr": "la baguette",
+   "it": "la baguette, il filone",
+   "cat": "nome",
+   "genere": "f",
+   "livello": "A1"
+  },
+  {
+   "id": "v-le-chiffre-d-affaires",
+   "fr": "le chiffre d'affaires",
+   "it": "il fatturato",
+   "cat": "nome",
+   "genere": "m",
+   "livello": "B1"
+  },
+  {
+   "id": "v-le-panier-moyen",
+   "fr": "le panier moyen",
+   "it": "lo scontrino medio",
+   "cat": "nome",
+   "genere": "m",
+   "livello": "B1"
+  },
+  {
+   "id": "v-un-point-de-vente",
+   "fr": "un point de vente",
+   "it": "un punto vendita",
+   "cat": "nome",
+   "genere": "m",
+   "livello": "B1"
+  },
+  {
+   "id": "v-une-tombe",
+   "fr": "une tombe",
+   "it": "una tomba",
+   "cat": "nome",
+   "genere": "f",
+   "livello": "A2"
+  },
+  {
+   "id": "v-tomber-sur",
+   "fr": "tomber sur",
+   "it": "imbattersi in",
+   "cat": "espressione",
+   "livello": "B1"
+  },
+  {
+   "id": "v-un-defunt",
+   "fr": "un défunt",
+   "it": "un defunto",
+   "cat": "nome",
+   "genere": "m",
+   "livello": "B1"
+  }
+ ],
+ "ordine": 4
+}

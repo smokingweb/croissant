@@ -1,0 +1,698 @@
+{
+ "id": "L2",
+ "titolo": "Le emozioni",
+ "tipo": "lezione",
+ "livello": "A2",
+ "fonte": "A2L2 Paolo.pptx",
+ "data": "2026-10-20",
+ "temi": [
+  "emozioni",
+  "espressioni",
+  "linguaggio SMS"
+ ],
+ "descrizione": "",
+ "teoria": [
+  {
+   "id": "espressioni-avoir",
+   "titolo": "Espressioni con avoir",
+   "sommario": "avoir peur, honte, faim, froid, X ans, mal à…: quasi tutte come in italiano.",
+   "livello": "A2",
+   "blocchi": [
+    {
+     "t": "testo",
+     "md": "Molte sensazioni si esprimono con **avoir + nome**, senza articolo."
+    },
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "Francese",
+      "Italiano"
+     ],
+     "righe": [
+      [
+       "avoir peur (de)",
+       "avere paura (di)"
+      ],
+      [
+       "avoir honte (de)",
+       "vergognarsi (di)"
+      ],
+      [
+       "avoir faim / soif",
+       "avere fame / sete"
+      ],
+      [
+       "avoir froid / chaud",
+       "avere freddo / caldo"
+      ],
+      [
+       "avoir trente ans",
+       "avere trent'anni"
+      ],
+      [
+       "avoir envie de",
+       "avere voglia di"
+      ],
+      [
+       "avoir besoin de",
+       "avere bisogno di"
+      ],
+      [
+       "avoir raison / tort",
+       "avere ragione / torto"
+      ],
+      [
+       "avoir mal à la tête",
+       "avere mal di testa"
+      ],
+      [
+       "avoir la flemme (fam.)",
+       "non avere voglia"
+      ]
+     ]
+    },
+    {
+     "t": "italiano",
+     "md": "Quasi identico all'italiano. Le eccezioni da ricordare:\n- *avoir honte* = **vergognarsi** (in italiano è un verbo riflessivo)\n- *avoir mal **à** la tête* = mal **di** testa (preposizione *à*)"
+    },
+    {
+     "t": "esempi",
+     "voci": [
+      {
+       "fr": "J'ai peur des araignées.",
+       "it": "Ho paura dei ragni."
+      },
+      {
+       "fr": "Il a honte de sa réaction.",
+       "it": "Si vergogna della sua reazione."
+      }
+     ]
+    }
+   ],
+   "vedi": [
+    "emozioni"
+   ]
+  },
+  {
+   "id": "emozioni",
+   "titolo": "Esprimere le emozioni",
+   "sommario": "Verbi pronominali (s'énerver, s'ennuyer…), être + aggettivo, espressioni figurate e linguaggio SMS.",
+   "livello": "A2",
+   "blocchi": [
+    {
+     "t": "testo",
+     "md": "Tre modi di esprimere un'emozione:\n- **être + aggettivo**: *je suis content, fatigué, énervé*\n- **verbo pronominale**: *s'énerver, se vexer, s'ennuyer, s'amuser*\n- **espressione figurata**: *fondre en larmes, avoir un fou rire*"
+    },
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "Espressione",
+      "Equivalente italiano"
+     ],
+     "righe": [
+      [
+       "avoir la moutarde qui monte au nez",
+       "sentirsi salire la rabbia"
+      ],
+      [
+       "fondre en larmes",
+       "scoppiare in lacrime"
+      ],
+      [
+       "avoir un fou rire",
+       "avere la ridarella"
+      ],
+      [
+       "rire à gorge déployée",
+       "ridere a crepapelle"
+      ],
+      [
+       "avoir froid dans le dos",
+       "avere i brividi (di paura)"
+      ],
+      [
+       "ne plus savoir où se mettre",
+       "non sapere dove nascondersi"
+      ],
+      [
+       "sourire de toutes ses dents",
+       "sorridere a trentadue denti"
+      ]
+     ]
+    },
+    {
+     "t": "italiano",
+     "md": "*Fatigué* = stanco (non «faticoso», che è *fatigant*). *Ennuyé* può voler dire annoiato ma anche **infastidito, in imbarazzo**."
+    },
+    {
+     "t": "testo",
+     "md": "**Linguaggio SMS**: *cc* = coucou, *cv* = ça va, *mdr* = mort de rire, *dsl* = désolé, *jsp* = je sais pas, *jtm* = je t'aime, *trql* = tranquille."
+    }
+   ],
+   "vedi": [
+    "espressioni-avoir",
+    "pronominali"
+   ]
+  }
+ ],
+ "esercizi": [
+  {
+   "tipo": "completa",
+   "tag": [
+    "espressioni-avoir"
+   ],
+   "testo": "J'ai ___ des araignées.",
+   "risposte": [
+    "peur"
+   ],
+   "aiuto": "avoir … de",
+   "it": "Ho paura dei ragni.",
+   "id": "L2-01"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "espressioni-avoir"
+   ],
+   "testo": "Il a ___ de sa réaction.",
+   "risposte": [
+    "honte"
+   ],
+   "aiuto": "In italiano: si vergogna.",
+   "it": "Si vergogna della sua reazione.",
+   "id": "L2-02"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "espressioni-avoir"
+   ],
+   "testo": "Ho mal di testa.",
+   "opzioni": [
+    "J'ai mal à la tête.",
+    "J'ai mal de tête.",
+    "Je suis mal à la tête."
+   ],
+   "risposte": [
+    "J'ai mal à la tête."
+   ],
+   "spiegazione": "In francese: *avoir mal **à***.",
+   "id": "L2-03"
+  },
+  {
+   "tipo": "traduci",
+   "tag": [
+    "espressioni-avoir"
+   ],
+   "testo": "Ho trent'anni.",
+   "risposte": [
+    "J'ai trente ans."
+   ],
+   "spiegazione": "L'età si esprime con *avoir*, come in italiano.",
+   "id": "L2-04"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "emozioni"
+   ],
+   "testo": "Quand il a appris la nouvelle, il a fondu en ___.",
+   "risposte": [
+    "larmes"
+   ],
+   "spiegazione": "*fondre en larmes* = scoppiare in lacrime.",
+   "id": "L2-05"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "emozioni"
+   ],
+   "testo": "« Je ne sais plus où me mettre » significa…",
+   "opzioni": [
+    "sono molto imbarazzato",
+    "mi sono perso",
+    "sono stanchissimo"
+   ],
+   "risposte": [
+    "sono molto imbarazzato"
+   ],
+   "id": "L2-06"
+  },
+  {
+   "tipo": "abbina",
+   "tag": [
+    "emozioni"
+   ],
+   "consegna": "Abbina ogni parola alla traduzione.",
+   "coppie": [
+    [
+     "la colère",
+     "la rabbia"
+    ],
+    [
+     "la honte",
+     "la vergogna"
+    ],
+    [
+     "la peur",
+     "la paura"
+    ],
+    [
+     "le dégoût",
+     "il disgusto"
+    ],
+    [
+     "la joie",
+     "la gioia"
+    ]
+   ],
+   "id": "L2-07"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "emozioni",
+    "pronominali"
+   ],
+   "testo": "Ce film est trop long, je m'___ (s'ennuyer).",
+   "risposte": [
+    "ennuie"
+   ],
+   "aiuto": "-uyer: y diventa i davanti a desinenza muta.",
+   "it": "Questo film è troppo lungo, mi annoio.",
+   "id": "L2-08"
+  },
+  {
+   "tipo": "traduci",
+   "tag": [
+    "emozioni",
+    "passe-compose"
+   ],
+   "testo": "Mi sono arrabbiato.",
+   "risposte": [
+    "Je me suis énervé.",
+    "Je me suis énervée.",
+    "Je me suis mis en colère.",
+    "Je me suis mise en colère."
+   ],
+   "id": "L2-09"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "emozioni"
+   ],
+   "testo": "« Mdr » negli SMS significa…",
+   "opzioni": [
+    "mort de rire",
+    "merci de rien",
+    "mardi"
+   ],
+   "risposte": [
+    "mort de rire"
+   ],
+   "id": "L2-10"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "emozioni"
+   ],
+   "testo": "« Je suis fatigué » significa…",
+   "opzioni": [
+    "sono stanco",
+    "è faticoso",
+    "sono affaticante"
+   ],
+   "risposte": [
+    "sono stanco"
+   ],
+   "spiegazione": "Falso amico: *fatigué* = stanco; *faticoso* = *fatigant*.",
+   "id": "L2-11"
+  },
+  {
+   "tipo": "ascolta",
+   "tag": [
+    "emozioni"
+   ],
+   "testo": "Elle avait peur, mais elle n'a pas pleuré.",
+   "risposte": [
+    "Elle avait peur, mais elle n'a pas pleuré."
+   ],
+   "it": "Aveva paura, ma non ha pianto.",
+   "id": "L2-12"
+  },
+  {
+   "tipo": "scrivi",
+   "tag": [
+    "emozioni",
+    "espressioni-avoir"
+   ],
+   "consegna": "Come reagiresti in queste situazioni? Scegline due e descrivi le tue emozioni.",
+   "spunti": [
+    "Qualcuno ti passa davanti in una fila di quaranta minuti.",
+    "C'è un enorme ragno sul soffitto.",
+    "Devi fare un discorso davanti a cinquecento persone.",
+    "Usa almeno un'espressione figurata."
+   ],
+   "id": "L2-13"
+  }
+ ],
+ "lessico": [
+  {
+   "id": "v-pensif-pensive",
+   "fr": "pensif / pensive",
+   "it": "pensieroso / pensierosa",
+   "cat": "espressione",
+   "livello": "B1"
+  },
+  {
+   "id": "v-amoureux-amoureuse",
+   "fr": "amoureux / amoureuse",
+   "it": "innamorato / innamorata",
+   "cat": "espressione",
+   "livello": "A2"
+  },
+  {
+   "id": "v-content",
+   "fr": "content",
+   "it": "contento",
+   "cat": "parola",
+   "livello": "A1"
+  },
+  {
+   "id": "v-malade",
+   "fr": "malade",
+   "it": "malato",
+   "cat": "parola",
+   "livello": "A1"
+  },
+  {
+   "id": "v-fatigue",
+   "fr": "fatigué",
+   "it": "stanco",
+   "cat": "parola",
+   "livello": "A1",
+   "nota": "falso amico: «faticoso» = fatigant"
+  },
+  {
+   "id": "v-enerve",
+   "fr": "énervé",
+   "it": "innervosito, arrabbiato",
+   "cat": "parola",
+   "livello": "A2"
+  },
+  {
+   "id": "v-triste",
+   "fr": "triste",
+   "it": "triste",
+   "cat": "parola",
+   "livello": "A1"
+  },
+  {
+   "id": "v-ennuye",
+   "fr": "ennuyé",
+   "it": "annoiato; infastidito",
+   "cat": "parola",
+   "livello": "B1"
+  },
+  {
+   "id": "v-avoir-la-flemme",
+   "fr": "avoir la flemme",
+   "it": "non avere voglia (pigrizia)",
+   "cat": "espressione",
+   "livello": "B1",
+   "nota": "registro familiare"
+  },
+  {
+   "id": "v-je-n-en-peux-plus",
+   "fr": "je n'en peux plus",
+   "it": "non ne posso più",
+   "cat": "espressione",
+   "livello": "A2"
+  },
+  {
+   "id": "v-desole",
+   "fr": "désolé",
+   "it": "dispiaciuto",
+   "cat": "parola",
+   "livello": "A1"
+  },
+  {
+   "id": "v-mort-de-rire",
+   "fr": "mort de rire",
+   "it": "morto dal ridere",
+   "cat": "espressione",
+   "livello": "A2"
+  },
+  {
+   "id": "v-la-joie",
+   "fr": "la joie",
+   "it": "la gioia",
+   "cat": "nome",
+   "genere": "f",
+   "livello": "A2"
+  },
+  {
+   "id": "v-le-rire",
+   "fr": "le rire",
+   "it": "la risata",
+   "cat": "nome",
+   "genere": "m",
+   "livello": "A2"
+  },
+  {
+   "id": "v-la-colere",
+   "fr": "la colère",
+   "it": "la rabbia, la collera",
+   "cat": "nome",
+   "genere": "f",
+   "livello": "A2"
+  },
+  {
+   "id": "v-la-tristesse",
+   "fr": "la tristesse",
+   "it": "la tristezza",
+   "cat": "nome",
+   "genere": "f",
+   "livello": "A2"
+  },
+  {
+   "id": "v-la-peur",
+   "fr": "la peur",
+   "it": "la paura",
+   "cat": "nome",
+   "genere": "f",
+   "livello": "A2"
+  },
+  {
+   "id": "v-le-degout",
+   "fr": "le dégoût",
+   "it": "il disgusto",
+   "cat": "nome",
+   "genere": "m",
+   "livello": "B1"
+  },
+  {
+   "id": "v-la-honte",
+   "fr": "la honte",
+   "it": "la vergogna",
+   "cat": "nome",
+   "genere": "f",
+   "livello": "A2"
+  },
+  {
+   "id": "v-s-enerver",
+   "fr": "s'énerver",
+   "it": "innervosirsi, arrabbiarsi",
+   "cat": "verbo",
+   "livello": "A2"
+  },
+  {
+   "id": "v-se-vexer",
+   "fr": "se vexer",
+   "it": "offendersi",
+   "cat": "verbo",
+   "livello": "B1"
+  },
+  {
+   "id": "v-pleurer",
+   "fr": "pleurer",
+   "it": "piangere",
+   "cat": "verbo",
+   "livello": "A2"
+  },
+  {
+   "id": "v-avoir-du-chagrin",
+   "fr": "avoir du chagrin",
+   "it": "essere addolorato",
+   "cat": "espressione",
+   "livello": "B1"
+  },
+  {
+   "id": "v-s-ennuyer",
+   "fr": "s'ennuyer",
+   "it": "annoiarsi",
+   "cat": "verbo",
+   "livello": "A2"
+  },
+  {
+   "id": "v-avoir-peur-de",
+   "fr": "avoir peur de",
+   "it": "avere paura di",
+   "cat": "espressione",
+   "livello": "A2"
+  },
+  {
+   "id": "v-craindre",
+   "fr": "craindre",
+   "it": "temere",
+   "cat": "verbo",
+   "livello": "B1"
+  },
+  {
+   "id": "v-angoisser",
+   "fr": "angoisser",
+   "it": "essere in ansia",
+   "cat": "verbo",
+   "livello": "B1"
+  },
+  {
+   "id": "v-trembler",
+   "fr": "trembler",
+   "it": "tremare",
+   "cat": "verbo",
+   "livello": "A2"
+  },
+  {
+   "id": "v-detester",
+   "fr": "détester",
+   "it": "detestare, odiare",
+   "cat": "verbo",
+   "livello": "A2"
+  },
+  {
+   "id": "v-hair",
+   "fr": "haïr",
+   "it": "odiare",
+   "cat": "parola",
+   "livello": "B1",
+   "nota": "h aspirata: je hais, nous haïssons"
+  },
+  {
+   "id": "v-avoir-honte",
+   "fr": "avoir honte",
+   "it": "vergognarsi",
+   "cat": "espressione",
+   "livello": "A2"
+  },
+  {
+   "id": "v-rougir",
+   "fr": "rougir",
+   "it": "arrossire",
+   "cat": "verbo",
+   "livello": "B1"
+  },
+  {
+   "id": "v-fondre-en-larmes",
+   "fr": "fondre en larmes",
+   "it": "scoppiare in lacrime",
+   "cat": "espressione",
+   "livello": "B1"
+  },
+  {
+   "id": "v-avoir-un-fou-rire",
+   "fr": "avoir un fou rire",
+   "it": "avere un attacco di ridarella",
+   "cat": "espressione",
+   "livello": "B1"
+  },
+  {
+   "id": "v-avoir-froid-dans-le-dos",
+   "fr": "avoir froid dans le dos",
+   "it": "avere i brividi (per la paura)",
+   "cat": "espressione",
+   "livello": "B1"
+  },
+  {
+   "id": "v-ne-plus-savoir-ou-se-mettre",
+   "fr": "ne plus savoir où se mettre",
+   "it": "non sapere dove nascondersi",
+   "cat": "espressione",
+   "livello": "B1"
+  },
+  {
+   "id": "v-les-larmes-f",
+   "fr": "les larmes (f.)",
+   "it": "le lacrime",
+   "cat": "nome",
+   "genere": "f",
+   "livello": "A2"
+  },
+  {
+   "id": "v-embarrasse",
+   "fr": "embarrassé",
+   "it": "imbarazzato",
+   "cat": "parola",
+   "livello": "A2"
+  },
+  {
+   "id": "v-une-araignee",
+   "fr": "une araignée",
+   "it": "un ragno",
+   "cat": "nome",
+   "genere": "f",
+   "livello": "A2"
+  },
+  {
+   "id": "v-le-plafond",
+   "fr": "le plafond",
+   "it": "il soffitto",
+   "cat": "nome",
+   "genere": "m",
+   "livello": "A2"
+  },
+  {
+   "id": "v-une-file-d-attente",
+   "fr": "une file d'attente",
+   "it": "una fila, una coda",
+   "cat": "nome",
+   "genere": "f",
+   "livello": "A2"
+  },
+  {
+   "id": "v-un-discours",
+   "fr": "un discours",
+   "it": "un discorso",
+   "cat": "nome",
+   "genere": "m",
+   "livello": "A2"
+  },
+  {
+   "id": "v-un-colocataire",
+   "fr": "un colocataire",
+   "it": "un coinquilino",
+   "cat": "nome",
+   "genere": "m",
+   "livello": "B1"
+  },
+  {
+   "id": "v-les-chaussettes-f",
+   "fr": "les chaussettes (f.)",
+   "it": "i calzini",
+   "cat": "nome",
+   "genere": "f",
+   "livello": "A2"
+  },
+  {
+   "id": "v-les-chaussures-f",
+   "fr": "les chaussures (f.)",
+   "it": "le scarpe",
+   "cat": "nome",
+   "genere": "f",
+   "livello": "A1"
+  }
+ ],
+ "ordine": 2
+}

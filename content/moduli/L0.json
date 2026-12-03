@@ -1,0 +1,984 @@
+{
+ "id": "L0",
+ "titolo": "Presente, qualità e cibo",
+ "tipo": "lezione",
+ "livello": "A1-A2",
+ "fonte": "A2L0 Paolo.pptx",
+ "data": "2026-10-12",
+ "temi": [
+  "presente",
+  "verbi pronominali",
+  "carattere",
+  "cibo"
+ ],
+ "descrizione": "",
+ "teoria": [
+  {
+   "id": "presente-er",
+   "titolo": "Presente dei verbi in -er",
+   "sommario": "Radice + -e, -es, -e, -ons, -ez, -ent; il pronome soggetto è obbligatorio.",
+   "livello": "A1",
+   "blocchi": [
+    {
+     "t": "testo",
+     "md": "I verbi del **1° gruppo** (infinito in **-er**) sono la grande maggioranza e sono regolari: si toglie *-er* e si aggiunge la desinenza."
+    },
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "Persona",
+      "Desinenza",
+      "parler"
+     ],
+     "righe": [
+      [
+       "je",
+       "-e",
+       "parle"
+      ],
+      [
+       "tu",
+       "-es",
+       "parles"
+      ],
+      [
+       "il / elle / on",
+       "-e",
+       "parle"
+      ],
+      [
+       "nous",
+       "-ons",
+       "parlons"
+      ],
+      [
+       "vous",
+       "-ez",
+       "parlez"
+      ],
+      [
+       "ils / elles",
+       "-ent",
+       "parlent"
+      ]
+     ]
+    },
+    {
+     "t": "attenzione",
+     "md": "Le desinenze **-e, -es, -ent** non si pronunciano: *je parle, tu parles, ils parlent* suonano identici."
+    },
+    {
+     "t": "testo",
+     "md": "**Particolarità ortografiche**, servono a mantenere il suono:\n- *manger* → nous mang**e**ons\n- *appeler* → j'appe**ll**e, nous appelons\n- *acheter* → j'ach**è**te, nous achetons\n- *se lever* → je me l**è**ve\n- *payer* → je pa**i**e (anche *je paye*)\n- *étudier* → j'étudie, nous étudions"
+    },
+    {
+     "t": "italiano",
+     "md": "In italiano il soggetto si omette perché la desinenza basta (*parlo*). In francese il pronome soggetto è **obbligatorio** (*je parle*), proprio perché molte forme suonano uguali.\n\nIl pronome **on** vuole il verbo alla 3ª singolare e vale «si» impersonale o «noi» colloquiale: *on mange* = si mangia / mangiamo."
+    },
+    {
+     "t": "testo",
+     "md": "Davanti a vocale o *h* muta, *je* diventa **j'**: *j'aime, j'habite, j'étudie*."
+    },
+    {
+     "t": "esempi",
+     "voci": [
+      {
+       "fr": "Je travaille le matin.",
+       "it": "Lavoro la mattina."
+      },
+      {
+       "fr": "Nous mangeons à midi.",
+       "it": "Mangiamo a mezzogiorno."
+      },
+      {
+       "fr": "On regarde un film ?",
+       "it": "Guardiamo un film?"
+      }
+     ]
+    }
+   ],
+   "vedi": [
+    "pronominali",
+    "presente-irregolari"
+   ]
+  },
+  {
+   "id": "pronominali",
+   "titolo": "Verbi pronominali",
+   "sommario": "me, te, se, nous, vous, se prima del verbo; al passé composé vogliono être.",
+   "livello": "A1",
+   "blocchi": [
+    {
+     "t": "testo",
+     "md": "I verbi pronominali hanno un pronome riflessivo che cambia con la persona. Davanti a vocale o *h* muta: **m', t', s'**."
+    },
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "Persona",
+      "se lever",
+      "s'habiller"
+     ],
+     "righe": [
+      [
+       "je",
+       "me lève",
+       "m'habille"
+      ],
+      [
+       "tu",
+       "te lèves",
+       "t'habilles"
+      ],
+      [
+       "il / elle / on",
+       "se lève",
+       "s'habille"
+      ],
+      [
+       "nous",
+       "nous levons",
+       "nous habillons"
+      ],
+      [
+       "vous",
+       "vous levez",
+       "vous habillez"
+      ],
+      [
+       "ils / elles",
+       "se lèvent",
+       "s'habillent"
+      ]
+     ]
+    },
+    {
+     "t": "italiano",
+     "md": "Funzionano come in italiano (*mi alzo, ti alzi, si alza*), ma il pronome sta **sempre prima del verbo**, anche all'infinito: *je vais me coucher* = vado a coricarmi.\n\nAl passé composé vogliono sempre **être**, come in italiano: *je me suis levé* = mi sono alzato."
+    },
+    {
+     "t": "esempi",
+     "voci": [
+      {
+       "fr": "Je me réveille à sept heures.",
+       "it": "Mi sveglio alle sette."
+      },
+      {
+       "fr": "Les enfants s'amusent.",
+       "it": "I bambini si divertono."
+      },
+      {
+       "fr": "Nous nous couchons tard.",
+       "it": "Andiamo a letto tardi."
+      }
+     ]
+    }
+   ],
+   "vedi": [
+    "presente-er",
+    "passe-compose"
+   ]
+  },
+  {
+   "id": "contrari-prefissi",
+   "titolo": "Qualità, difetti e contrari",
+   "sommario": "Contrari con in-/im-, mal-, anti-; femminile di -eux in -euse.",
+   "livello": "A2",
+   "blocchi": [
+    {
+     "t": "testo",
+     "md": "Molti aggettivi formano il contrario con un **prefisso**:\n- **in- / im-**: patient → *impatient*\n- **mal-**: honnête → *malhonnête*, adroit → *maladroit*\n- **anti-**: sympathique → *antipathique*"
+    },
+    {
+     "t": "italiano",
+     "md": "L'italiano usa spesso **dis-** dove il francese usa **mal-**: *disonesto* = *malhonnête*. *Maladroit* = maldestro, goffo."
+    },
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "Maschile",
+      "Femminile",
+      "Italiano"
+     ],
+     "righe": [
+      [
+       "paresseux",
+       "paresseuse",
+       "pigro/a"
+      ],
+      [
+       "généreux",
+       "généreuse",
+       "generoso/a"
+      ],
+      [
+       "ponctuel",
+       "ponctuelle",
+       "puntuale"
+      ],
+      [
+       "patient",
+       "patiente",
+       "paziente"
+      ],
+      [
+       "réservé",
+       "réservée",
+       "riservato/a"
+      ]
+     ]
+    },
+    {
+     "t": "attenzione",
+     "md": "Gli aggettivi in **-eux** fanno il femminile in **-euse**; in **-el** raddoppiano la *l*: *ponctuelle*."
+    }
+   ],
+   "vedi": []
+  }
+ ],
+ "esercizi": [
+  {
+   "tipo": "completa",
+   "tag": [
+    "presente-er"
+   ],
+   "testo": "Nous ___ (manger) au restaurant ce soir.",
+   "risposte": [
+    "mangeons"
+   ],
+   "aiuto": "Con i verbi in -ger, davanti a -ons serve una e.",
+   "spiegazione": "*nous mangeons*: la **e** mantiene il suono dolce della g.",
+   "it": "Stasera mangiamo al ristorante.",
+   "id": "L0-01"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "presente-er"
+   ],
+   "testo": "Tu ___ (travailler) le samedi ?",
+   "risposte": [
+    "travailles"
+   ],
+   "aiuto": "2ª persona singolare: -es.",
+   "it": "Lavori il sabato?",
+   "id": "L0-02"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "presente-er",
+    "pronominali"
+   ],
+   "testo": "Je m'___ (appeler) Paolo.",
+   "risposte": [
+    "appelle"
+   ],
+   "aiuto": "Appeler raddoppia la l davanti a desinenza muta.",
+   "spiegazione": "*je m'appelle*, ma *nous nous appelons*.",
+   "it": "Mi chiamo Paolo.",
+   "id": "L0-03"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "presente-er"
+   ],
+   "testo": "Elle ___ (acheter) du pain tous les jours.",
+   "risposte": [
+    "achète"
+   ],
+   "aiuto": "Serve un accento sulla e della radice.",
+   "spiegazione": "*acheter* → *elle achète* (è aperta).",
+   "it": "Compra il pane tutti i giorni.",
+   "id": "L0-04"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "presente-er"
+   ],
+   "testo": "Vous ___ (étudier) le français depuis longtemps ?",
+   "risposte": [
+    "étudiez"
+   ],
+   "it": "Studiate francese da tanto?",
+   "id": "L0-05"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "pronominali"
+   ],
+   "testo": "Le dimanche, je ___ (se lever) à neuf heures.",
+   "risposte": [
+    "me lève"
+   ],
+   "aiuto": "Pronome riflessivo + verbo con è.",
+   "it": "La domenica mi alzo alle nove.",
+   "id": "L0-06"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "pronominali"
+   ],
+   "testo": "Les enfants ___ (s'amuser) dans le jardin.",
+   "risposte": [
+    "s'amusent"
+   ],
+   "it": "I bambini si divertono in giardino.",
+   "id": "L0-07"
+  },
+  {
+   "tipo": "traduci",
+   "tag": [
+    "pronominali"
+   ],
+   "testo": "Ci vestiamo e usciamo.",
+   "risposte": [
+    "Nous nous habillons et nous sortons.",
+    "Nous nous habillons et sortons.",
+    "On s'habille et on sort."
+   ],
+   "spiegazione": "Con *nous* il pronome riflessivo è *nous*: *nous nous habillons*.",
+   "id": "L0-08"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "presente-er"
+   ],
+   "testo": "Quale forma si pronuncia diversamente dalle altre?",
+   "opzioni": [
+    "je parle",
+    "tu parles",
+    "ils parlent",
+    "nous parlons"
+   ],
+   "risposte": [
+    "nous parlons"
+   ],
+   "spiegazione": "*-e, -es, -ent* sono mute: le prime tre forme suonano uguali.",
+   "id": "L0-09"
+  },
+  {
+   "tipo": "ordina",
+   "tag": [
+    "pronominali"
+   ],
+   "risposte": [
+    "Je me couche à onze heures."
+   ],
+   "it": "Vado a letto alle undici.",
+   "id": "L0-10"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "contrari-prefissi"
+   ],
+   "testo": "Il n'est pas honnête, il est ___.",
+   "risposte": [
+    "malhonnête"
+   ],
+   "aiuto": "Prefisso mal-.",
+   "spiegazione": "Italiano *disonesto* = francese *malhonnête*.",
+   "id": "L0-11"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "contrari-prefissi"
+   ],
+   "testo": "Elle n'est pas patiente, elle est ___.",
+   "risposte": [
+    "impatiente"
+   ],
+   "aiuto": "Prefisso im- e accordo al femminile.",
+   "id": "L0-12"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "contrari-prefissi"
+   ],
+   "testo": "Il arrive toujours en retard : il est…",
+   "opzioni": [
+    "ponctuel",
+    "retardataire",
+    "expérimenté"
+   ],
+   "risposte": [
+    "retardataire"
+   ],
+   "id": "L0-13"
+  },
+  {
+   "tipo": "abbina",
+   "tag": [
+    "contrari-prefissi"
+   ],
+   "consegna": "Abbina ogni parola alla traduzione.",
+   "coppie": [
+    [
+     "paresseux",
+     "pigro"
+    ],
+    [
+     "ponctuel",
+     "puntuale"
+    ],
+    [
+     "maladroit",
+     "maldestro"
+    ],
+    [
+     "généreux",
+     "generoso"
+    ],
+    [
+     "réservé",
+     "riservato"
+    ]
+   ],
+   "id": "L0-14"
+  },
+  {
+   "tipo": "ascolta",
+   "tag": [
+    "presente-er"
+   ],
+   "testo": "Le matin, je prépare le café et je regarde les nouvelles.",
+   "risposte": [
+    "Le matin, je prépare le café et je regarde les nouvelles."
+   ],
+   "it": "La mattina preparo il caffè e guardo le notizie.",
+   "id": "L0-15"
+  },
+  {
+   "tipo": "scrivi",
+   "tag": [
+    "presente-er",
+    "pronominali"
+   ],
+   "consegna": "Racconta la tua giornata tipo al presente.",
+   "spunti": [
+    "Usa almeno quattro verbi pronominali (se réveiller, se lever, s'habiller, se coucher…).",
+    "Aggiungi orari e momenti della giornata.",
+    "Prova a usare on almeno una volta."
+   ],
+   "id": "L0-16"
+  }
+ ],
+ "lessico": [
+  {
+   "id": "v-appeler",
+   "fr": "appeler",
+   "it": "chiamare",
+   "cat": "verbo",
+   "livello": "A1"
+  },
+  {
+   "id": "v-manger",
+   "fr": "manger",
+   "it": "mangiare",
+   "cat": "verbo",
+   "livello": "A1"
+  },
+  {
+   "id": "v-donner",
+   "fr": "donner",
+   "it": "dare",
+   "cat": "verbo",
+   "livello": "A1"
+  },
+  {
+   "id": "v-payer",
+   "fr": "payer",
+   "it": "pagare",
+   "cat": "verbo",
+   "livello": "A1"
+  },
+  {
+   "id": "v-acheter",
+   "fr": "acheter",
+   "it": "comprare",
+   "cat": "verbo",
+   "livello": "A1"
+  },
+  {
+   "id": "v-travailler",
+   "fr": "travailler",
+   "it": "lavorare",
+   "cat": "verbo",
+   "livello": "A1"
+  },
+  {
+   "id": "v-cuisiner",
+   "fr": "cuisiner",
+   "it": "cucinare",
+   "cat": "verbo",
+   "livello": "A1"
+  },
+  {
+   "id": "v-s-habiller",
+   "fr": "s'habiller",
+   "it": "vestirsi",
+   "cat": "verbo",
+   "livello": "A1"
+  },
+  {
+   "id": "v-se-reveiller",
+   "fr": "se réveiller",
+   "it": "svegliarsi",
+   "cat": "verbo",
+   "livello": "A1"
+  },
+  {
+   "id": "v-se-coucher",
+   "fr": "se coucher",
+   "it": "andare a letto",
+   "cat": "verbo",
+   "livello": "A1"
+  },
+  {
+   "id": "v-regarder",
+   "fr": "regarder",
+   "it": "guardare",
+   "cat": "verbo",
+   "livello": "A1"
+  },
+  {
+   "id": "v-jouer",
+   "fr": "jouer",
+   "it": "giocare",
+   "cat": "verbo",
+   "livello": "A1"
+  },
+  {
+   "id": "v-etudier",
+   "fr": "étudier",
+   "it": "studiare",
+   "cat": "verbo",
+   "livello": "A1"
+  },
+  {
+   "id": "v-parler",
+   "fr": "parler",
+   "it": "parlare",
+   "cat": "verbo",
+   "livello": "A1"
+  },
+  {
+   "id": "v-preparer",
+   "fr": "préparer",
+   "it": "preparare",
+   "cat": "verbo",
+   "livello": "A1"
+  },
+  {
+   "id": "v-se-lever",
+   "fr": "se lever",
+   "it": "alzarsi",
+   "cat": "verbo",
+   "livello": "A1"
+  },
+  {
+   "id": "v-promener-le-chien",
+   "fr": "promener le chien",
+   "it": "portare a spasso il cane",
+   "cat": "espressione",
+   "livello": "A2"
+  },
+  {
+   "id": "v-chatouiller",
+   "fr": "chatouiller",
+   "it": "fare il solletico",
+   "cat": "verbo",
+   "livello": "B1"
+  },
+  {
+   "id": "v-reconforter",
+   "fr": "réconforter",
+   "it": "confortare, consolare",
+   "cat": "verbo",
+   "livello": "B1"
+  },
+  {
+   "id": "v-melanger",
+   "fr": "mélanger",
+   "it": "mescolare",
+   "cat": "verbo",
+   "livello": "A2"
+  },
+  {
+   "id": "v-caresser",
+   "fr": "caresser",
+   "it": "accarezzare",
+   "cat": "verbo",
+   "livello": "A2"
+  },
+  {
+   "id": "v-s-amuser",
+   "fr": "s'amuser",
+   "it": "divertirsi",
+   "cat": "verbo",
+   "livello": "A1"
+  },
+  {
+   "id": "v-reserve",
+   "fr": "réservé",
+   "it": "riservato",
+   "cat": "parola",
+   "livello": "A2"
+  },
+  {
+   "id": "v-paresseux-paresseuse",
+   "fr": "paresseux / paresseuse",
+   "it": "pigro / pigra",
+   "cat": "espressione",
+   "livello": "A2"
+  },
+  {
+   "id": "v-egoiste",
+   "fr": "égoïste",
+   "it": "egoista",
+   "cat": "parola",
+   "livello": "A2"
+  },
+  {
+   "id": "v-maladroit",
+   "fr": "maladroit",
+   "it": "maldestro, goffo",
+   "cat": "parola",
+   "livello": "A2"
+  },
+  {
+   "id": "v-impatient",
+   "fr": "impatient",
+   "it": "impaziente",
+   "cat": "parola",
+   "livello": "A2"
+  },
+  {
+   "id": "v-malhonnete",
+   "fr": "malhonnête",
+   "it": "disonesto",
+   "cat": "parola",
+   "livello": "A2"
+  },
+  {
+   "id": "v-pessimiste",
+   "fr": "pessimiste",
+   "it": "pessimista",
+   "cat": "parola",
+   "livello": "A2"
+  },
+  {
+   "id": "v-antipathique",
+   "fr": "antipathique",
+   "it": "antipatico",
+   "cat": "parola",
+   "livello": "A2"
+  },
+  {
+   "id": "v-retardataire",
+   "fr": "retardataire",
+   "it": "ritardatario",
+   "cat": "verbo",
+   "livello": "B1"
+  },
+  {
+   "id": "v-patient",
+   "fr": "patient",
+   "it": "paziente",
+   "cat": "parola",
+   "livello": "A2"
+  },
+  {
+   "id": "v-sociable",
+   "fr": "sociable",
+   "it": "socievole",
+   "cat": "parola",
+   "livello": "A2"
+  },
+  {
+   "id": "v-motive",
+   "fr": "motivé",
+   "it": "motivato",
+   "cat": "parola",
+   "livello": "A2"
+  },
+  {
+   "id": "v-ponctuel",
+   "fr": "ponctuel",
+   "it": "puntuale",
+   "cat": "parola",
+   "livello": "A2"
+  },
+  {
+   "id": "v-experimente",
+   "fr": "expérimenté",
+   "it": "esperto (con esperienza)",
+   "cat": "parola",
+   "livello": "A2"
+  },
+  {
+   "id": "v-sympathique",
+   "fr": "sympathique",
+   "it": "simpatico",
+   "cat": "parola",
+   "livello": "A1"
+  },
+  {
+   "id": "v-honnete",
+   "fr": "honnête",
+   "it": "onesto",
+   "cat": "parola",
+   "livello": "A2"
+  },
+  {
+   "id": "v-optimiste",
+   "fr": "optimiste",
+   "it": "ottimista",
+   "cat": "parola",
+   "livello": "A2"
+  },
+  {
+   "id": "v-genereux-genereuse",
+   "fr": "généreux / généreuse",
+   "it": "generoso / generosa",
+   "cat": "espressione",
+   "livello": "A2"
+  },
+  {
+   "id": "v-habile",
+   "fr": "habile",
+   "it": "abile",
+   "cat": "parola",
+   "livello": "A2"
+  },
+  {
+   "id": "v-l-eau-f",
+   "fr": "l'eau (f.)",
+   "it": "l'acqua",
+   "cat": "nome",
+   "genere": "f",
+   "livello": "A1"
+  },
+  {
+   "id": "v-la-pomme",
+   "fr": "la pomme",
+   "it": "la mela",
+   "cat": "nome",
+   "genere": "f",
+   "livello": "A1"
+  },
+  {
+   "id": "v-les-pates-f",
+   "fr": "les pâtes (f.)",
+   "it": "la pasta",
+   "cat": "nome",
+   "genere": "f",
+   "livello": "A1",
+   "nota": "nome plurale in francese: «les pâtes»"
+  },
+  {
+   "id": "v-le-poisson",
+   "fr": "le poisson",
+   "it": "il pesce",
+   "cat": "nome",
+   "genere": "m",
+   "livello": "A1"
+  },
+  {
+   "id": "v-les-ufs-m",
+   "fr": "les œufs (m.)",
+   "it": "le uova",
+   "cat": "nome",
+   "genere": "m",
+   "livello": "A1",
+   "nota": "un œuf [œf], des œufs [ø]"
+  },
+  {
+   "id": "v-la-tomate",
+   "fr": "la tomate",
+   "it": "il pomodoro",
+   "cat": "nome",
+   "genere": "f",
+   "livello": "A1"
+  },
+  {
+   "id": "v-le-yaourt",
+   "fr": "le yaourt",
+   "it": "lo yogurt",
+   "cat": "nome",
+   "genere": "m",
+   "livello": "A1"
+  },
+  {
+   "id": "v-la-courgette",
+   "fr": "la courgette",
+   "it": "la zucchina",
+   "cat": "nome",
+   "genere": "f",
+   "livello": "A2"
+  },
+  {
+   "id": "v-la-poire",
+   "fr": "la poire",
+   "it": "la pera",
+   "cat": "nome",
+   "genere": "f",
+   "livello": "A1"
+  },
+  {
+   "id": "v-le-citron",
+   "fr": "le citron",
+   "it": "il limone",
+   "cat": "nome",
+   "genere": "m",
+   "livello": "A1"
+  },
+  {
+   "id": "v-le-riz",
+   "fr": "le riz",
+   "it": "il riso",
+   "cat": "nome",
+   "genere": "m",
+   "livello": "A1"
+  },
+  {
+   "id": "v-les-pommes-de-terre-f",
+   "fr": "les pommes de terre (f.)",
+   "it": "le patate",
+   "cat": "nome",
+   "genere": "f",
+   "livello": "A1",
+   "nota": "anche: les patates (familiare)"
+  },
+  {
+   "id": "v-l-aubergine-f",
+   "fr": "l'aubergine (f.)",
+   "it": "la melanzana",
+   "cat": "nome",
+   "genere": "f",
+   "livello": "A2"
+  },
+  {
+   "id": "v-le-jus",
+   "fr": "le jus",
+   "it": "il succo",
+   "cat": "nome",
+   "genere": "m",
+   "livello": "A1"
+  },
+  {
+   "id": "v-le-fromage",
+   "fr": "le fromage",
+   "it": "il formaggio",
+   "cat": "nome",
+   "genere": "m",
+   "livello": "A1"
+  },
+  {
+   "id": "v-le-lait",
+   "fr": "le lait",
+   "it": "il latte",
+   "cat": "nome",
+   "genere": "m",
+   "livello": "A1"
+  },
+  {
+   "id": "v-les-lentilles-f",
+   "fr": "les lentilles (f.)",
+   "it": "le lenticchie",
+   "cat": "nome",
+   "genere": "f",
+   "livello": "A2"
+  },
+  {
+   "id": "v-le-mais",
+   "fr": "le maïs",
+   "it": "il mais",
+   "cat": "nome",
+   "genere": "m",
+   "livello": "A2"
+  },
+  {
+   "id": "v-la-creme",
+   "fr": "la crème",
+   "it": "la panna; la crema",
+   "cat": "nome",
+   "genere": "f",
+   "livello": "A2",
+   "nota": "«la crema pasticcera» = la crème pâtissière"
+  },
+  {
+   "id": "v-la-viande",
+   "fr": "la viande",
+   "it": "la carne",
+   "cat": "nome",
+   "genere": "f",
+   "livello": "A1"
+  },
+  {
+   "id": "v-les-fruits-de-mer-m",
+   "fr": "les fruits de mer (m.)",
+   "it": "i frutti di mare",
+   "cat": "nome",
+   "genere": "m",
+   "livello": "A2"
+  },
+  {
+   "id": "v-l-avoine-f",
+   "fr": "l'avoine (f.)",
+   "it": "l'avena",
+   "cat": "nome",
+   "genere": "f",
+   "livello": "B1"
+  },
+  {
+   "id": "v-le-ble",
+   "fr": "le blé",
+   "it": "il grano",
+   "cat": "nome",
+   "genere": "m",
+   "livello": "A2"
+  },
+  {
+   "id": "v-les-legumes-m",
+   "fr": "les légumes (m.)",
+   "it": "le verdure",
+   "cat": "nome",
+   "genere": "m",
+   "livello": "A1"
+  },
+  {
+   "id": "v-les-boissons-f",
+   "fr": "les boissons (f.)",
+   "it": "le bevande",
+   "cat": "nome",
+   "genere": "f",
+   "livello": "A1"
+  },
+  {
+   "id": "v-les-feculents-m",
+   "fr": "les féculents (m.)",
+   "it": "i carboidrati (amidacei)",
+   "cat": "nome",
+   "genere": "m",
+   "livello": "B1"
+  },
+  {
+   "id": "v-un-etranger-une-etrangere",
+   "fr": "un étranger / une étrangère",
+   "it": "uno straniero / una straniera",
+   "cat": "nome",
+   "genere": "m",
+   "livello": "A2"
+  }
+ ],
+ "ordine": 0
+}
