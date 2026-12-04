@@ -176,7 +176,7 @@ Quando lo studente scrive «nuova lezione» o aggiunge un file `A2Lxx Paolo.pptx
 8. **Audio**: non serve fare nulla, la procedura GitHub lo genera dopo la pubblicazione (vedi 2.5).
 9. **Consegna** i file nuovi o modificati, ricorda allo studente come pubblicarli (vedi README) e aggiorna nel progetto `claude/app-inventario.md`.
 
-**Dove trovare i file.** Il codice e i contenuti stanno nel repository GitHub dello studente. Se il repository è pubblico (o se GitHub è collegato), clonalo per lavorare sui file reali e lanciare validatore e generatori. Se non è raggiungibile, lavora dall'inventario e da queste linee guida, chiedi allo studente di allegare i file che servono (es. `indice.json`) e consegna i JSON completi.
+**Dove trovare i file.** Il codice e i contenuti stanno nel repository GitHub **`smokingweb/croissant`** (pubblico), pubblicato con GitHub Pages su https://smokingweb.github.io/croissant/. Decisione dello studente: gli aggiornamenti si pubblicano **direttamente su `main`** (niente pull request), dopo validazione e test; a ogni modifica si aggiorna la `VERSION` in `sw.js` e si mandano allo studente le schermate dei casi cambiati. Se il repository è pubblico (o se GitHub è collegato), clonalo per lavorare sui file reali e lanciare validatore e generatori. Se non è raggiungibile, lavora dall'inventario e da queste linee guida, chiedi allo studente di allegare i file che servono (es. `indice.json`) e consegna i JSON completi.
 
 ### Segnalazioni dallo studente
 Lo studente può incollare le «segnalazioni» raccolte nell'app (formato `- [ex:L1-07] testo`). Per ognuna: trova l'esercizio per id, correggilo (di solito aggiungendo una risposta accettata o chiarendo la consegna) senza cambiare l'id, rivalida e consegna.
