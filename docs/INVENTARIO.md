@@ -98,17 +98,17 @@ Versione contenuti: **2026-12-04.1** (aggiornato 2026-12-04). Generato da tools/
 
 ## Lessico per tema
 
-**Vita quotidiana** (`quotidiano`, 21): appeler, manger, donner, payer, acheter, travailler, s'habiller, se réveiller, se coucher, regarder, étudier, parler, se lever, promener le chien, chatouiller, réconforter, caresser, une file d'attente, une excuse, se débrouiller, se dépêcher
+**Vita quotidiana** (`quotidiano`, 22): appeler, manger, donner, payer, acheter, travailler, s'habiller, se réveiller, se coucher, regarder, étudier, parler, se lever, promener le chien, chatouiller, réconforter, caresser, une file d'attente, se cacher, une excuse, se débrouiller, se dépêcher
 
 **Famiglia e relazioni** (`famiglia`, 15): la tante, un colocataire, l'âge (m.), une tombe, un défunt, son fils, sa fille, l'asile de vieillards (m.), l'enterrement (m.), décédé / décédée, les condoléances (f.), être en deuil, veiller, s'entendre bien, la complicité
 
-**Carattere e qualità** (`carattere`, 20): réservé, paresseux / paresseuse, égoïste, maladroit, impatient, malhonnête, pessimiste, antipathique, patient, sociable, motivé, ponctuel, expérimenté, sympathique, honnête, optimiste, généreux / généreuse, habile, un rigolo / une rigolote, frisé / frisée
+**Carattere e qualità** (`carattere`, 21): réservé, paresseux / paresseuse, égoïste, maladroit, impatient, malhonnête, pessimiste, antipathique, retardataire, patient, sociable, motivé, ponctuel, expérimenté, sympathique, honnête, optimiste, généreux / généreuse, habile, un rigolo / une rigolote, frisé / frisée
 
 **Emozioni e stati d'animo** (`emozioni`, 42): pensif / pensive, amoureux / amoureuse, content, malade, fatigué, énervé, triste, ennuyé, avoir la flemme, je n'en peux plus, désolé, mort de rire, la joie, le rire, la colère, la tristesse, la peur, le dégoût, la honte, s'énerver, se vexer, pleurer, avoir du chagrin, s'ennuyer, avoir peur de, craindre, angoisser, trembler, détester, haïr, avoir honte, rougir, fondre en larmes, avoir un fou rire, avoir froid dans le dos, ne plus savoir où se mettre, les larmes (f.), embarrassé, rigoler, une plaisanterie, une blague, se faire des illusions
 
-**Cibo e cucina** (`cibo`, 42): cuisiner, préparer, mélanger, retardataire, l'eau (f.), la pomme, les pâtes (f.), le poisson, les œufs (m.), la tomate, le yaourt, la courgette, la poire, le citron, le riz, les pommes de terre (f.), l'aubergine (f.), le jus, le fromage, le lait, les lentilles (f.), le maïs, la crème, la viande, les fruits de mer (m.), l'avoine (f.), le blé, les légumes (m.), les boissons (f.), les féculents (m.), le pain, la baguette, la farine, le sel, la croûte, le pain de mie, la cuisson, la saveur, une assiette creuse, certains types de viande, un affineur / une affineuse, l'affinage (m.)
+**Cibo e cucina** (`cibo`, 41): cuisiner, préparer, mélanger, l'eau (f.), la pomme, les pâtes (f.), le poisson, les œufs (m.), la tomate, le yaourt, la courgette, la poire, le citron, le riz, les pommes de terre (f.), l'aubergine (f.), le jus, le fromage, le lait, les lentilles (f.), le maïs, la crème, la viande, les fruits de mer (m.), l'avoine (f.), le blé, les légumes (m.), les boissons (f.), les féculents (m.), le pain, la baguette, la farine, le sel, la croûte, le pain de mie, la cuisson, la saveur, une assiette creuse, certains types de viande, un affineur / une affineuse, l'affinage (m.)
 
-**Casa, oggetti e abbigliamento** (`casa`, 24): les gants (m.), la cheminée, une araignée, le plafond, les chaussettes (f.), les chaussures (f.), une poche, une poubelle, un mouchoir, se cacher, le drapeau, le fusil, la ceinture, la pochette, le pistolet, l'écharpe (f.), une veste de costume, le bâtiment, la nappe, une toile, un mannequin, une perruque, le propriétaire, faire des travaux
+**Casa, oggetti e abbigliamento** (`casa`, 23): les gants (m.), la cheminée, une araignée, le plafond, les chaussettes (f.), les chaussures (f.), une poche, une poubelle, un mouchoir, le drapeau, le fusil, la ceinture, la pochette, le pistolet, l'écharpe (f.), une veste de costume, le bâtiment, la nappe, une toile, un mannequin, une perruque, le propriétaire, faire des travaux
 
 **Svago e giochi** (`svago`, 6): jouer, s'amuser, jouer aux jeux vidéo, jouer à la balle, jouer du piano, se divertir
 
