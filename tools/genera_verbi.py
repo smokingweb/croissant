@@ -77,6 +77,16 @@ V = {
  "vivre": ("vivere", "avoir", "vécu", ["vis","vis","vit","vivons","vivez","vivent"], None),
  "ouvrir": ("aprire", "avoir", "ouvert", ["ouvre","ouvres","ouvre","ouvrons","ouvrez","ouvrent"], None),
  "rire": ("ridere", "avoir", "ri", ["ris","ris","rit","rions","riez","rient"], None),
+ "voler": ("rubare", "avoir", "volé", None, None),
+ "cambrioler": ("svaligiare", "avoir", "cambriolé", None, None),
+ "dérober": ("sottrarre, rubare", "avoir", "dérobé", None, None),
+ "commettre": ("commettere", "avoir", "commis", ["commets","commets","commet","commettons","commettez","commettent"], None),
+ "subir": ("subire", "avoir", "subi", ["subis","subis","subit","subissons","subissez","subissent"], None),
+ "freiner": ("frenare", "avoir", "freiné", None, None),
+ "accélérer": ("accelerare", "avoir", "accéléré", ["accélère","accélères","accélère","accélérons","accélérez","accélèrent"], None),
+ "dépasser": ("sorpassare, superare", "avoir", "dépassé", None, None),
+ "démarrer": ("mettere in moto, partire", "avoir", "démarré", None, None),
+ "stationner": ("sostare, parcheggiare", "avoir", "stationné", None, None),
 }
 
 # lezione in cui il verbo compare (per l'ordine di introduzione)
@@ -85,6 +95,7 @@ LESSON.update({v: "L1" for v in ["danser","chanter","finir","vendre","arriver","
 LESSON.update({v: "L2" for v in ["pleurer","s'ennuyer","se cacher"]})
 LESSON.update({v: "L3" for v in ["envoyer","recevoir","tenir","comprendre","attendre","choisir"]})
 LESSON.update({v: "L9" for v in ["pouvoir","vouloir","devoir","savoir"]})
+LESSON.update({v: "B1L2" for v in ["voler","cambrioler","dérober","commettre","subir","freiner","accélérer","dépasser","démarrer","stationner"]})
 
 # tempi da allenare per lezione (insegnati nelle lezioni)
 TENSES = {"pres": "presente", "imp": "imparfait", "pc": "passé composé", "fut": "futur simple", "cond": "conditionnel"}

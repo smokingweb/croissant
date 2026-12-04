@@ -1,6 +1,6 @@
 # Inventario dei contenuti dell'app «Croissant»
 
-Versione contenuti: **2026-12-03.1** (aggiornato 2026-12-03). Generato da tools/inventario.py: va rigenerato a ogni aggiornamento.
+Versione contenuti: **2026-12-04.1** (aggiornato 2026-12-04). Generato da tools/inventario.py: va rigenerato a ogni aggiornamento.
 
 ## L0 — Presente, qualità e cibo (lezione, A1-A2)
 Fonte: A2L0 Paolo.pptx · esercizi: 16 (ultimo id: L0-16) · parole: 68
@@ -75,6 +75,16 @@ Fonte: parole e termini sparsi · esercizi: 11 (ultimo id: SP-11) · parole: 29
 
 Lessico: une assiette creuse, jouer aux jeux vidéo, jouer à la balle, jouer du piano, son fils, sa fille, jusqu'au soir, probablement, certains types de viande, le pire, un mouchoir, se divertir, se cacher, le drapeau, le fusil, la ceinture, la pochette, le pistolet, l'écharpe (f.), une veste de costume, le bâtiment, le nuage, la fumée, le ciel, pas tellement, certaines dimensions, la nappe, le buisson, une toile
 
+## B1L2 — Regole, infrazioni e fatti di cronaca (lezione, B1)
+Fonte: B1L2 Paolo.pptx · esercizi: 57 (ultimo id: B1L2-57) · parole: 74
+
+- `fatti-di-cronaca` — Raccontare un fatto di cronaca · 17 esercizi in questo modulo
+- `forma-passiva` — La forma passiva · 12 esercizi in questo modulo
+- `regole-obbligo` — Regole: obbligo, permesso e consiglio · 18 esercizi in questo modulo
+- `infrazioni-strada` — La strada: guida e infrazioni · 12 esercizi in questo modulo
+
+Lessico: un fait divers, insolite, un cambriolage, cambrioler, un cambrioleur / une cambrioleuse, une effraction, voler, dérober, un vol, un voleur / une voleuse, le butin, s'emparer de, écouler, la gendarmerie, un gendarme, les forces de l'ordre (f.), les pompiers (m.), déposer plainte, un préjudice, les dégâts (m.), une victime, subir, estimer, un affineur / une affineuse, l'affinage (m.), un rigolo / une rigolote, rigoler, une plaisanterie, une blague, sans ménagement, ne... guère, se faire des illusions, rocambolesque, coincé / coincée, dégager, briser, une vitrine, un mannequin, une perruque, frisé / frisée, aux dires de, dans la nuit de lundi à mardi, un individu, alerter, signaler, une règle, absurde, le savoir-vivre, la politesse, le code de la route, une infraction, commettre une infraction, freiner, accélérer, dépasser, démarrer, griller un feu, le feu (rouge), un excès de vitesse, le clignotant, un piéton / une piétonne, le passage piéton, le bonhomme rouge, stationner, la piste cyclable, le péage, le permis (de conduire), il est obligatoire de, il est permis de, il est interdit de, il vaut mieux, il est préférable de, c'est dommage, un nouvel arrivant
+
 ## INT-verbi — Integrazione A2: verbi (integrazione, A2)
 Fonte: Programmi A2 di riferimento · esercizi: 28 (ultimo id: INT-verbi-28) · parole: 0
 
@@ -113,13 +123,13 @@ Fonte: Lessico contrastivo · esercizi: 8 (ultimo id: INT-falsi-08) · parole: 0
 - `falsi-amici` — Falsi amici italiano-francese · 8 esercizi in questo modulo
 
 ## Verbi in verbi.json
-acheter, aimer, aller, appeler, arriver, attendre, avoir, boire, chanter, choisir, comprendre, conduire, connaître, cuisiner, danser, descendre, devoir, dire, donner, envoyer, faire, finir, habiter, jouer, lire, manger, mettre, monter, mourir, naître, ouvrir, parler, partir, payer, pleurer, pouvoir, prendre, préparer, recevoir, regarder, rentrer, rester, rire, s'amuser, s'ennuyer, s'habiller, savoir, se cacher, se coucher, se lever, se réveiller, sortir, tenir, tomber, travailler, vendre, venir, vivre, voir, vouloir, écrire, étudier, être
+accélérer, acheter, aimer, aller, appeler, arriver, attendre, avoir, boire, cambrioler, chanter, choisir, commettre, comprendre, conduire, connaître, cuisiner, danser, descendre, devoir, dire, donner, démarrer, dépasser, dérober, envoyer, faire, finir, freiner, habiter, jouer, lire, manger, mettre, monter, mourir, naître, ouvrir, parler, partir, payer, pleurer, pouvoir, prendre, préparer, recevoir, regarder, rentrer, rester, rire, s'amuser, s'ennuyer, s'habiller, savoir, se cacher, se coucher, se lever, se réveiller, sortir, stationner, subir, tenir, tomber, travailler, vendre, venir, vivre, voir, voler, vouloir, écrire, étudier, être
 
 ## indice.json attuale
 ```json
 {
- "versione": "2026-12-03.1",
- "aggiornato": "2026-12-03",
+ "versione": "2026-12-04.1",
+ "aggiornato": "2026-12-04",
  "moduli": [
   {
    "id": "L0",
@@ -192,6 +202,14 @@ acheter, aimer, aller, appeler, arriver, attendre, avoir, boire, chanter, choisi
    "tipo": "lezione",
    "livello": "A1-A2",
    "data": "2026-10-20"
+  },
+  {
+   "id": "B1L2",
+   "file": "moduli/B1L2.json",
+   "titolo": "Regole, infrazioni e fatti di cronaca",
+   "tipo": "lezione",
+   "livello": "B1",
+   "data": "2026-12-03"
   },
   {
    "id": "INT-verbi",

@@ -12,7 +12,7 @@ const S = () => store.get();
 const audioBtn = (text, label = "Ascolta") => speech.supported() ? `<button class="icon-btn audio" data-say="${esc(text)}" aria-label="${label}">${icon("audio")}</button>` : "";
 import { cleanFr, subjForm } from "./testi.js";
 const modTitle = (id) => C.modules.find((m) => m.id === id)?.titolo || id;
-const modLabel = (id) => (id.startsWith("INT") ? "Integrazione" : id === "SP" ? "Parole sparse" : "Lezione " + id.slice(1));
+const modLabel = (id) => (id.startsWith("INT") ? "Integrazione" : id === "SP" ? "Parole sparse" : /^[A-C]\dL/.test(id) ? `${id.slice(0, 2)} · Lezione ${id.slice(3)}` : "Lezione " + id.slice(1));
 document.addEventListener("click", (e) => {
   const b = e.target.closest("[data-say]");
   if (b) { e.stopPropagation(); speech.speak(b.dataset.say); }

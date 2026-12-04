@@ -54,7 +54,7 @@ tools/genera_verbi.py  generatore delle coniugazioni
   "esercizi": [ … esercizi … ]
 }
 ```
-- `id`: `L` + numero della lezione per le lezioni; `INT-nome` per le integrazioni; `SP` è il modulo delle parole sparse.
+- `id`: `L` + numero della lezione per le lezioni A2 (`A2Lxx Paolo.pptx`); `B1L` + numero per quelle B1 (`B1Lxx Paolo.pptx`, es. `B1L2`), perché la numerazione riparte; `INT-nome` per le integrazioni; `SP` è il modulo delle parole sparse.
 - `tipo`: `"lezione"` oppure `"integrazione"`. Le schede di un modulo di integrazione entrano nel ripasso quotidiano solo dopo che lo studente le ha segnate come lette.
 - `livello`: `A1`, `A2`, `B1`… oppure un intervallo come `A1-A2`.
 
@@ -159,7 +159,7 @@ Conseguenze pratiche per chi scrive i contenuti:
 
 ## 3. Procedura «nuova lezione»
 
-Quando lo studente scrive «nuova lezione» o aggiunge un file `A2Lxx Paolo.pptx` al progetto:
+Quando lo studente scrive «nuova lezione» o aggiunge un file `A2Lxx Paolo.pptx` o `B1Lxx Paolo.pptx` al progetto:
 
 1. **Leggi** la lezione dal progetto e annota: argomenti di grammatica, lessico, testi, attività e compiti.
 2. **Confronta con l'esistente**: leggi l'inventario (`docs/INVENTARIO.md` nel repository, copiato nel progetto come `claude/app-inventario.md`), che elenca schede, parole, verbi, ultimo id di esercizio di ogni modulo e l'`indice.json` attuale. Non duplicare: se un argomento esiste, arricchisci la scheda esistente; se una parola esiste, non aggiungerla di nuovo.

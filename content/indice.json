@@ -1,6 +1,6 @@
 {
- "versione": "2026-12-03.1",
- "aggiornato": "2026-12-03",
+ "versione": "2026-12-04.1",
+ "aggiornato": "2026-12-04",
  "moduli": [
   {
    "id": "L0",
@@ -73,6 +73,14 @@
    "tipo": "lezione",
    "livello": "A1-A2",
    "data": "2026-10-20"
+  },
+  {
+   "id": "B1L2",
+   "file": "moduli/B1L2.json",
+   "titolo": "Regole, infrazioni e fatti di cronaca",
+   "tipo": "lezione",
+   "livello": "B1",
+   "data": "2026-12-03"
   },
   {
    "id": "INT-verbi",
