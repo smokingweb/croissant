@@ -1,0 +1,33 @@
+{
+ "id": "L5",
+ "titolo": "Negazione e avverbi di tempo",
+ "livello": "A2",
+ "fonte": "A2L5 Paolo.pptx",
+ "data": "2026-10-27",
+ "temi": [
+  "negazione",
+  "tempo",
+  "panetteria"
+ ],
+ "descrizione": "",
+ "grammatica": {
+  "spiegata": [
+   "negazione",
+   "avverbi-tempo"
+  ],
+  "usata": [
+   {
+    "id": "futur-simple",
+    "esempio": "Les tombes (être) maintenant pourvues d'un numéro"
+   },
+   {
+    "id": "congiuntivo",
+    "esempio": "Penses-tu que cette fiction puisse devenir une réalité ?"
+   },
+   {
+    "id": "relativi",
+    "esempio": "jusqu'au jour où les tombes commencent…"
+   }
+  ]
+ }
+}

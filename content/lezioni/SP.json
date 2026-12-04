@@ -1,0 +1,25 @@
+{
+ "id": "SP",
+ "titolo": "Parole sparse: giocare, suonare, possessivi",
+ "livello": "A1-A2",
+ "fonte": "parole e termini sparsi",
+ "data": "2026-10-20",
+ "temi": [
+  "jouer",
+  "possessivi",
+  "oggetti"
+ ],
+ "descrizione": "",
+ "grammatica": {
+  "spiegata": [
+   "jouer-a-de",
+   "possessivi"
+  ],
+  "usata": [
+   {
+    "id": "preposizioni-articolate",
+    "esempio": "jouer aux jeux vidéo, jusqu'au soir"
+   }
+  ]
+ }
+}

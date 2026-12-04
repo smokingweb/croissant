@@ -1,0 +1,49 @@
+{
+ "id": "L11",
+ "titolo": "Diritti e libertà; pronomi tonici, COD e COI",
+ "livello": "A2",
+ "fonte": "A2L11 Paolo.pptx",
+ "data": "2026-12-04",
+ "temi": [
+  "diritti fondamentali",
+  "libertà di espressione",
+  "pronomi tonici",
+  "COD",
+  "COI"
+ ],
+ "descrizione": "I diritti e le libertà fondamentali, la testimonianza di un giornalista sull'autocensura, i pronomi tonici e i pronomi complemento diretto e indiretto.",
+ "grammatica": {
+  "spiegata": [
+   "pronomi-tonici",
+   "cod",
+   "coi",
+   "diritti"
+  ],
+  "usata": [
+   {
+    "id": "y-en",
+    "esempio": "On (n')en parle (pas) souvent"
+   },
+   {
+    "id": "dimostrativi",
+    "esempio": "le droit de ne pas être inquiété pour ses opinions et celui de chercher…"
+   },
+   {
+    "id": "infinito-passato",
+    "esempio": "J'ai le sentiment de n'avoir pas toujours bénéficié de la liberté d'expression"
+   },
+   {
+    "id": "condizionale",
+    "esempio": "des questions qui pourraient déranger"
+   },
+   {
+    "id": "domande",
+    "esempio": "Où travaille-t-il ?"
+   },
+   {
+    "id": "imperativo",
+    "esempio": "dépêche-toi"
+   }
+  ]
+ }
+}

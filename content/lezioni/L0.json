@@ -1,0 +1,35 @@
+{
+ "id": "L0",
+ "titolo": "Presente, qualità e cibo",
+ "livello": "A1-A2",
+ "fonte": "A2L0 Paolo.pptx",
+ "data": "2026-10-12",
+ "temi": [
+  "presente",
+  "verbi pronominali",
+  "carattere",
+  "cibo"
+ ],
+ "descrizione": "",
+ "grammatica": {
+  "spiegata": [
+   "presente-er",
+   "pronominali",
+   "contrari-prefissi"
+  ],
+  "usata": [
+   {
+    "id": "domande",
+    "esempio": "Que manges-tu d'habitude le matin ?"
+   },
+   {
+    "id": "congiuntivo",
+    "esempio": "Penses-tu que d'autres compétences ou qualités soient nécessaires ?"
+   },
+   {
+    "id": "femminile-aggettivi",
+    "esempio": "Réservé, paresseux, généreux…"
+   }
+  ]
+ }
+}

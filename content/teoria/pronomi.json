@@ -1,0 +1,1219 @@
+{
+ "id": "pronomi",
+ "titolo": "Pronomi",
+ "descrizione": "Pronomi complemento, tonici, relativi e dimostrativi.",
+ "schede": [
+  {
+   "id": "pronomi-tonici",
+   "titolo": "Pronomi tonici: moi, toi, lui, eux",
+   "livello": "A2",
+   "sommario": "moi, toi, lui, elle, nous, vous, eux, elles: per rafforzare il soggetto, dopo una preposizione, dopo c'est, all'imperativo affermativo.",
+   "blocchi": [
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "Soggetto",
+      "Tonico",
+      "Italiano"
+     ],
+     "righe": [
+      [
+       "je",
+       "moi",
+       "io, me"
+      ],
+      [
+       "tu",
+       "toi",
+       "tu, te"
+      ],
+      [
+       "il",
+       "lui",
+       "lui"
+      ],
+      [
+       "elle",
+       "elle",
+       "lei"
+      ],
+      [
+       "nous",
+       "nous",
+       "noi"
+      ],
+      [
+       "vous",
+       "vous",
+       "voi"
+      ],
+      [
+       "ils",
+       "eux",
+       "loro (m.)"
+      ],
+      [
+       "elles",
+       "elles",
+       "loro (f.)"
+      ]
+     ]
+    },
+    {
+     "t": "testo",
+     "md": "**Quando si usano**:\n- per **rafforzare** il soggetto: ***Moi**, je pense que c'est important*; *Les filles, **elles**, se débrouilleront*;\n- dopo una **preposizione**: *chez **vous**, avec **lui**, pour **elles**, entre **eux***;\n- dopo **c'est**: *C'est bien **elle** !*;\n- nelle risposte brevi: ***Moi** aussi. **Toi** non plus ?*;\n- con **-même**: *je l'ai fait **moi-même***;\n- nei confronti: *plus grand que **moi***;\n- con *penser à, s'intéresser à* + persona: *je pense à **elle***;\n- all'**imperativo affermativo**: *parle-**moi**, dépêche-**toi***."
+    },
+    {
+     "t": "italiano",
+     "md": "In italiano il soggetto si rafforza con *io* (*io penso*); in francese *je* non basta, si aggiunge *moi*: ***Moi**, je pense que…*\n\nDopo una preposizione è come in italiano: *con me* = *avec moi*, *per loro* = *pour eux*.\n\n*C'est moi* = sono io; *c'est toi* = sei tu: il verbo non cambia.\n\n*Chez moi* = a casa mia, da me. *Chez* + pronome tonico non ha un equivalente diretto in italiano."
+    },
+    {
+     "t": "attenzione",
+     "md": "All'imperativo *me* e *te* diventano **moi** e **toi** solo all'affermativo: *dépêche-toi !* ma *ne te dépêche pas !*"
+    },
+    {
+     "t": "esempi",
+     "voci": [
+      {
+       "fr": "Regarde, maman, ce gâteau, je l'ai fait moi-même !",
+       "it": "Guarda, mamma, questa torta l'ho fatta io!"
+      },
+      {
+       "fr": "Paul et Marie s'entendent bien : il y a une grande complicité entre eux.",
+       "it": "Paul e Marie vanno d'accordo: c'è una grande complicità tra loro."
+      },
+      {
+       "fr": "L'hiver, nous aimons rester chez nous.",
+       "it": "D'inverno ci piace stare a casa."
+      },
+      {
+       "fr": "Dépêche-toi, nous allons être en retard !",
+       "it": "Sbrigati, faremo tardi!"
+      }
+     ]
+    }
+   ],
+   "vedi": [
+    "cod",
+    "coi",
+    "imperativo"
+   ]
+  },
+  {
+   "id": "cod",
+   "titolo": "Pronomi complemento oggetto (COD)",
+   "sommario": "me, te, le, la, nous, vous, les — prima del verbo (o dell'infinito).",
+   "livello": "A2",
+   "blocchi": [
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "Francese",
+      "Italiano"
+     ],
+     "righe": [
+      [
+       "me (m')",
+       "mi"
+      ],
+      [
+       "te (t')",
+       "ti"
+      ],
+      [
+       "le / la (l')",
+       "lo / la"
+      ],
+      [
+       "nous",
+       "ci"
+      ],
+      [
+       "vous",
+       "vi"
+      ],
+      [
+       "les",
+       "li / le"
+      ]
+     ]
+    },
+    {
+     "t": "testo",
+     "md": "Si mettono **prima del verbo coniugato**: *je **la** regarde*. Con un infinito, prima dell'**infinito**: *je vais **le** voir*. Nei tempi composti, prima dell'ausiliare: *je **l'**ai vu*."
+    },
+    {
+     "t": "italiano",
+     "md": "Stessa posizione dell'italiano con il verbo coniugato (*la guardo* = *je la regarde*). Ma con l'infinito il francese ha una sola possibilità: *vado a vederlo / lo vado a vedere* = *je vais **le** voir*.\n\n*Les* vale sia «li» sia «le»."
+    }
+   ],
+   "vedi": [
+    "coi",
+    "y-en",
+    "accordo-participio"
+   ]
+  },
+  {
+   "id": "coi",
+   "titolo": "Pronomi complemento di termine (COI)",
+   "sommario": "me, te, lui, nous, vous, leur — per verbi con à + persona.",
+   "livello": "A2",
+   "blocchi": [
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "Francese",
+      "Italiano"
+     ],
+     "righe": [
+      [
+       "me (m')",
+       "mi"
+      ],
+      [
+       "te (t')",
+       "ti"
+      ],
+      [
+       "lui",
+       "gli / le"
+      ],
+      [
+       "nous",
+       "ci"
+      ],
+      [
+       "vous",
+       "vi"
+      ],
+      [
+       "leur",
+       "gli (a loro)"
+      ]
+     ]
+    },
+    {
+     "t": "testo",
+     "md": "Sostituiscono **à + persona**: *je parle à Paul* → *je **lui** parle*; *il téléphone à ses parents* → *il **leur** téléphone*."
+    },
+    {
+     "t": "testo",
+     "md": "**Due pronomi insieme** (raro, ma utile): l'ordine è *me / te / nous / vous* → *le / la / les* → *lui / leur*.\n- *J'ai donné ce livre à mon frère* → *Je **le lui** ai donné*.\n- *Il **me les** montre.*"
+    },
+    {
+     "t": "italiano",
+     "md": "**Lui** vale sia «gli» sia «le» (a lui / a lei): *je lui écris* = gli scrivo / le scrivo.\n\n*Leur* come pronome **non prende mai la s** (≠ aggettivo possessivo *leurs*)."
+    },
+    {
+     "t": "italiano",
+     "md": "Con due pronomi l'ordine francese di 3ª persona è diverso dall'italiano: *glie**lo*** do = je **le lui** donne (prima l'oggetto diretto). Con *me, te* invece è come in italiano: *te **lo** do* = je **te le** donne."
+    }
+   ],
+   "vedi": [
+    "cod",
+    "y-en"
+   ]
+  },
+  {
+   "id": "y-en",
+   "titolo": "I pronomi y ed en",
+   "sommario": "en = ne (quantità, de + cosa); y = ci (luogo, à + cosa).",
+   "livello": "A2",
+   "blocchi": [
+    {
+     "t": "testo",
+     "md": "- **en** sostituisce *de* + cosa o una quantità: *tu veux du café ? Oui, j'**en** veux*; *j'**en** ai deux*.\n- **y** sostituisce un luogo o *à* + cosa: *tu vas à Paris ? Oui, j'**y** vais*; *je pense à mon voyage* → *j'**y** pense*."
+    },
+    {
+     "t": "italiano",
+     "md": "Corrispondenza quasi perfetta: **en = ne** (*ne ho due* = *j'en ai deux*), **y = ci** (*ci vado* = *j'y vais*). La differenza: in francese sono **obbligatori**, mentre l'italiano parlato a volte li omette."
+    }
+   ],
+   "vedi": [
+    "cod",
+    "coi"
+   ]
+  },
+  {
+   "id": "relativi",
+   "titolo": "Pronomi relativi qui, que, où",
+   "sommario": "qui = che (soggetto); que = che (oggetto); où = dove / in cui.",
+   "livello": "A2",
+   "blocchi": [
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "Relativo",
+      "Funzione",
+      "Esempio"
+     ],
+     "righe": [
+      [
+       "qui",
+       "soggetto del verbo che segue",
+       "La femme qui parle est ma tante."
+      ],
+      [
+       "que (qu')",
+       "complemento oggetto",
+       "Le livre que je lis est passionnant."
+      ],
+      [
+       "où",
+       "luogo o tempo",
+       "La ville où j'habite · le jour où je suis né"
+      ]
+     ]
+    },
+    {
+     "t": "italiano",
+     "md": "L'italiano usa **che** per entrambi i casi: il francese distingue *qui* e *que*.\n\n**Trucco**: guarda cosa segue. Se c'è subito il verbo, senza soggetto → **qui**. Se c'è un soggetto (*je, tu, Marie…*) → **que**.\n\n*Où* traduce anche «in cui» per il tempo: *le jour où…* = il giorno in cui…"
+    }
+   ],
+   "vedi": [
+    "accordo-participio"
+   ]
+  },
+  {
+   "id": "relativi-composti",
+   "titolo": "Relativi con preposizione: lequel, auquel, dont",
+   "livello": "B1",
+   "sommario": "Dopo una preposizione: avec lequel, pour laquelle; à + lequel = auquel, auxquels… Per le persone anche avec qui. «di cui» = dont.",
+   "blocchi": [
+    {
+     "t": "testo",
+     "md": "Quando il relativo segue una **preposizione** (*avec, pour, sans, dans, sur, à…*), per le cose si usa **lequel**, che si accorda col nome:"
+    },
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "",
+      "Singolare",
+      "Plurale"
+     ],
+     "righe": [
+      [
+       "maschile",
+       "lequel",
+       "lesquels"
+      ],
+      [
+       "femminile",
+       "laquelle",
+       "lesquelles"
+      ]
+     ]
+    },
+    {
+     "t": "testo",
+     "md": "Con **à** si contrae come l'articolo: à + lequel = **auquel**, à + lesquels = **auxquels**, à + lesquelles = **auxquelles**; *à laquelle* resta separato.\n\nPer le **persone** dopo la preposizione si usa di solito **qui**: *la personne **avec qui** je travaille*."
+    },
+    {
+     "t": "italiano",
+     "md": "Corrisponde a «il quale, la quale, i quali, le quali» o a «cui»: *un téléphone **avec lequel** vous pourrez appeler* = un telefono **con il quale** (con cui) potrete chiamare; *les catégories **auxquelles** ils font référence* = le categorie **alle quali** (a cui) fanno riferimento.\n\nDove l'italiano può usare «cui» invariabile, il francese deve scegliere la forma giusta per genere e numero."
+    },
+    {
+     "t": "attenzione",
+     "md": "«Di cui» si traduce di solito con **dont**: *le livre dont je parle* = il libro di cui parlo; *la femme dont le fils est médecin* = la donna il cui figlio è medico."
+    },
+    {
+     "t": "esempi",
+     "voci": [
+      {
+       "fr": "La raison pour laquelle je suis venu.",
+       "it": "Il motivo per cui sono venuto."
+      },
+      {
+       "fr": "Voici le stylo avec lequel j'écris.",
+       "it": "Ecco la penna con cui scrivo."
+      },
+      {
+       "fr": "Ce sont des questions auxquelles je pense souvent.",
+       "it": "Sono domande a cui penso spesso."
+      },
+      {
+       "fr": "Le livre dont je parle est de Camus.",
+       "it": "Il libro di cui parlo è di Camus."
+      }
+     ]
+    }
+   ],
+   "vedi": [
+    "relativi"
+   ]
+  },
+  {
+   "id": "dimostrativi",
+   "titolo": "Dimostrativi: ce, cette, celui, celle",
+   "livello": "A2",
+   "sommario": "Aggettivi ce/cet/cette/ces (questo, quel); pronomi celui/celle/ceux/celles (quello…) + -ci/-là, de, qui/que.",
+   "blocchi": [
+    {
+     "t": "testo",
+     "md": "**Aggettivi** (davanti al nome):"
+    },
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "",
+      "Singolare",
+      "Plurale"
+     ],
+     "righe": [
+      [
+       "maschile",
+       "ce téléphone · cet appareil",
+       "ces téléphones"
+      ],
+      [
+       "femminile",
+       "cette école",
+       "ces écoles"
+      ]
+     ]
+    },
+    {
+     "t": "testo",
+     "md": "**Pronomi** (al posto del nome, per non ripeterlo):"
+    },
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "",
+      "Singolare",
+      "Plurale"
+     ],
+     "righe": [
+      [
+       "maschile",
+       "celui",
+       "ceux"
+      ],
+      [
+       "femminile",
+       "celle",
+       "celles"
+      ]
+     ]
+    },
+    {
+     "t": "testo",
+     "md": "Il pronome non sta mai da solo. È seguito da:\n- **-ci / -là**: *je prends celui-ci* (questo qui), *celle-là* (quella lì);\n- **de** + nome: *la blessure du piéton est plus grave que **celle de** l'automobiliste*;\n- **qui / que**: *un diplôme pour **ceux qui** n'avaient plus de certitudes*."
+    },
+    {
+     "t": "italiano",
+     "md": "*Ce / cette / ces* valgono sia «questo» sia «quello»: *cette école* = questa o quella scuola. Per distinguere si aggiunge *-ci* (qui) o *-là* (lì): *cette école-ci, cette école-là*.\n\n*Celui de, celle de* = «quello di, quella di», come in italiano: *cet hiver est pire que celui de l'année dernière* = quest'inverno è peggio di quello dell'anno scorso.\n\n*Ceux qui* = «quelli che», «coloro che»."
+    },
+    {
+     "t": "attenzione",
+     "md": "Davanti a un nome maschile che comincia per vocale o *h* muta si usa **cet**: *cet homme, cet hiver, cet appareil*. Si pronuncia come *cette*."
+    },
+    {
+     "t": "esempi",
+     "voci": [
+      {
+       "fr": "Cet hiver est pire que celui de l'année dernière.",
+       "it": "Quest'inverno è peggio di quello dell'anno scorso."
+      },
+      {
+       "fr": "Quelle robe préfères-tu ? Celle-ci ou celle-là ?",
+       "it": "Quale vestito preferisci? Questo o quello?"
+      },
+      {
+       "fr": "Ceux qui étudient progressent.",
+       "it": "Quelli che studiano fanno progressi."
+      }
+     ]
+    }
+   ],
+   "vedi": [
+    "relativi",
+    "comparativi"
+   ]
+  }
+ ],
+ "esercizi": [
+  {
+   "tipo": "completa",
+   "tag": [
+    "cod",
+    "passe-compose"
+   ],
+   "testo": "Les gendarmes ont vu le cambrioleur et ils ___ arrêté tout de suite.",
+   "risposte": [
+    "l'ont"
+   ],
+   "aiuto": "Pronome complemento oggetto + ausiliare.",
+   "it": "I gendarmi hanno visto lo scassinatore e l'hanno arrestato subito.",
+   "id": "B1L2-52",
+   "lezione": "B1L2"
+  },
+  {
+   "tipo": "trasforma",
+   "tag": [
+    "cod"
+   ],
+   "consegna": "Sostituisci il complemento con un pronome.",
+   "testo": "Je regarde la télévision.",
+   "risposte": [
+    "Je la regarde."
+   ],
+   "id": "INT-pronomi-01"
+  },
+  {
+   "tipo": "trasforma",
+   "tag": [
+    "cod"
+   ],
+   "consegna": "Sostituisci il complemento con un pronome.",
+   "testo": "Il aime ses enfants.",
+   "risposte": [
+    "Il les aime."
+   ],
+   "id": "INT-pronomi-02"
+  },
+  {
+   "tipo": "trasforma",
+   "tag": [
+    "cod"
+   ],
+   "consegna": "Sostituisci il complemento con un pronome.",
+   "testo": "Je vais voir le film.",
+   "risposte": [
+    "Je vais le voir."
+   ],
+   "spiegazione": "Con l'infinito il pronome va prima dell'infinito.",
+   "id": "INT-pronomi-03"
+  },
+  {
+   "tipo": "traduci",
+   "tag": [
+    "cod"
+   ],
+   "testo": "Lo conosco bene.",
+   "risposte": [
+    "Je le connais bien."
+   ],
+   "id": "INT-pronomi-04"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "cod"
+   ],
+   "testo": "Non la vedo.",
+   "opzioni": [
+    "Je ne la vois pas.",
+    "Je la ne vois pas.",
+    "Je ne vois pas la."
+   ],
+   "risposte": [
+    "Je ne la vois pas."
+   ],
+   "id": "INT-pronomi-05"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "cod"
+   ],
+   "testo": "Tu connais Marie ? Oui, je ___ connais.",
+   "risposte": [
+    "la"
+   ],
+   "id": "INT-pronomi-06"
+  },
+  {
+   "tipo": "trasforma",
+   "tag": [
+    "coi"
+   ],
+   "consegna": "Sostituisci il complemento con un pronome.",
+   "testo": "Je parle à Paul.",
+   "risposte": [
+    "Je lui parle."
+   ],
+   "id": "INT-pronomi-07"
+  },
+  {
+   "tipo": "trasforma",
+   "tag": [
+    "coi"
+   ],
+   "consegna": "Sostituisci il complemento con un pronome.",
+   "testo": "Il téléphone à ses parents.",
+   "risposte": [
+    "Il leur téléphone."
+   ],
+   "id": "INT-pronomi-08"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "coi"
+   ],
+   "testo": "Tu as écrit à Marie ? Oui, je ___ ai écrit.",
+   "risposte": [
+    "lui"
+   ],
+   "aiuto": "A lei = lui.",
+   "spiegazione": "*lui* vale sia per lui sia per lei.",
+   "id": "INT-pronomi-09"
+  },
+  {
+   "tipo": "traduci",
+   "tag": [
+    "coi"
+   ],
+   "testo": "Do loro un regalo.",
+   "risposte": [
+    "Je leur donne un cadeau.",
+    "Je leur offre un cadeau."
+   ],
+   "id": "INT-pronomi-10"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "coi"
+   ],
+   "testo": "Parlo con loro (= a loro).",
+   "opzioni": [
+    "Je leur parle.",
+    "Je leurs parle.",
+    "Je les parle."
+   ],
+   "risposte": [
+    "Je leur parle."
+   ],
+   "spiegazione": "*Leur* pronome non prende la s.",
+   "id": "INT-pronomi-11"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "y-en"
+   ],
+   "testo": "Tu vas à Paris ? Oui, j'___ vais.",
+   "risposte": [
+    "y"
+   ],
+   "id": "INT-pronomi-12"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "y-en"
+   ],
+   "testo": "Tu veux du café ? Oui, j'___ veux.",
+   "risposte": [
+    "en"
+   ],
+   "id": "INT-pronomi-13"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "y-en"
+   ],
+   "testo": "Combien d'enfants as-tu ? J'___ ai deux.",
+   "risposte": [
+    "en"
+   ],
+   "id": "INT-pronomi-14"
+  },
+  {
+   "tipo": "trasforma",
+   "tag": [
+    "y-en"
+   ],
+   "consegna": "Sostituisci con y o en.",
+   "testo": "Je pense à mon voyage.",
+   "risposte": [
+    "J'y pense."
+   ],
+   "id": "INT-pronomi-15"
+  },
+  {
+   "tipo": "traduci",
+   "tag": [
+    "y-en"
+   ],
+   "testo": "Ne ho tre.",
+   "risposte": [
+    "J'en ai trois."
+   ],
+   "id": "INT-pronomi-16"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "relativi"
+   ],
+   "testo": "Le livre ___ je lis est passionnant.",
+   "risposte": [
+    "que"
+   ],
+   "aiuto": "Dopo c'è un soggetto (je).",
+   "it": "Il libro che leggo è appassionante.",
+   "id": "INT-pronomi-17"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "relativi"
+   ],
+   "testo": "La femme ___ parle est ma tante.",
+   "risposte": [
+    "qui"
+   ],
+   "aiuto": "Dopo c'è subito il verbo.",
+   "it": "La donna che parla è mia zia.",
+   "id": "INT-pronomi-18"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "relativi"
+   ],
+   "testo": "La ville ___ j'habite est petite.",
+   "risposte": [
+    "où"
+   ],
+   "id": "INT-pronomi-19"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "relativi"
+   ],
+   "testo": "Le jour ___ je suis né, il neigeait.",
+   "risposte": [
+    "où"
+   ],
+   "aiuto": "Tempo: il giorno in cui.",
+   "it": "Il giorno in cui sono nato nevicava.",
+   "id": "INT-pronomi-20"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "relativi"
+   ],
+   "testo": "L'homme ___ tu as vu est mon oncle.",
+   "opzioni": [
+    "qui",
+    "que"
+   ],
+   "risposte": [
+    "que"
+   ],
+   "spiegazione": "Dopo c'è un soggetto (*tu*) → *que*.",
+   "id": "INT-pronomi-21"
+  },
+  {
+   "tipo": "traduci",
+   "tag": [
+    "relativi"
+   ],
+   "testo": "La ragazza che canta è mia sorella.",
+   "risposte": [
+    "La fille qui chante est ma sœur."
+   ],
+   "id": "INT-pronomi-22"
+  },
+  {
+   "id": "G-dimostrativi-01",
+   "tipo": "completa",
+   "tag": [
+    "dimostrativi"
+   ],
+   "testo": "___ hiver est très froid.",
+   "risposte": [
+    "Cet"
+   ],
+   "aiuto": "*hiver* è maschile e comincia per h muta.",
+   "it": "Quest'inverno è molto freddo."
+  },
+  {
+   "id": "G-dimostrativi-02",
+   "tipo": "completa",
+   "tag": [
+    "dimostrativi"
+   ],
+   "testo": "J'adore ___ chanson.",
+   "risposte": [
+    "cette"
+   ],
+   "it": "Adoro questa canzone."
+  },
+  {
+   "id": "G-dimostrativi-03",
+   "tipo": "completa",
+   "tag": [
+    "dimostrativi"
+   ],
+   "testo": "___ livres sont à toi ?",
+   "risposte": [
+    "Ces"
+   ],
+   "it": "Questi libri sono tuoi?"
+  },
+  {
+   "id": "G-dimostrativi-04",
+   "tipo": "completa",
+   "tag": [
+    "dimostrativi"
+   ],
+   "testo": "Ma voiture est plus vieille que ___ de mon frère.",
+   "risposte": [
+    "celle"
+   ],
+   "aiuto": "*voiture* è femminile.",
+   "it": "La mia macchina è più vecchia di quella di mio fratello."
+  },
+  {
+   "id": "G-dimostrativi-05",
+   "tipo": "completa",
+   "tag": [
+    "dimostrativi"
+   ],
+   "testo": "Ces gâteaux sont bons, mais ___ de la boulangerie sont meilleurs.",
+   "risposte": [
+    "ceux"
+   ],
+   "it": "Questi dolci sono buoni, ma quelli della panetteria sono migliori."
+  },
+  {
+   "id": "G-dimostrativi-06",
+   "tipo": "scelta",
+   "tag": [
+    "dimostrativi"
+   ],
+   "testo": "Tu veux quel pull ? ___-ci ?",
+   "opzioni": [
+    "Celui",
+    "Celle",
+    "Ce"
+   ],
+   "risposte": [
+    "Celui"
+   ],
+   "spiegazione": "*Pull* è maschile singolare: *celui-ci*.",
+   "it": "Quale maglione vuoi? Questo?"
+  },
+  {
+   "id": "G-dimostrativi-07",
+   "tipo": "traduci",
+   "tag": [
+    "dimostrativi"
+   ],
+   "testo": "Quelli che parlano francese possono aiutarci.",
+   "risposte": [
+    "Ceux qui parlent français peuvent nous aider."
+   ]
+  },
+  {
+   "id": "G-dimostrativi-08",
+   "tipo": "errore",
+   "tag": [
+    "dimostrativi"
+   ],
+   "testo": "Quale frase è corretta?",
+   "opzioni": [
+    "Je préfère celle-ci.",
+    "Je préfère celle.",
+    "Je préfère cette-ci."
+   ],
+   "risposte": [
+    "Je préfère celle-ci."
+   ],
+   "spiegazione": "Il pronome *celle* non sta da solo: serve *-ci / -là*, *de* o *qui / que*. *Cette* è un aggettivo e vuole un nome."
+  },
+  {
+   "id": "G-dimostrativi-09",
+   "tipo": "traduci",
+   "tag": [
+    "dimostrativi"
+   ],
+   "testo": "Questo telefono è meno caro di quello di Paul.",
+   "risposte": [
+    "Ce téléphone est moins cher que celui de Paul.",
+    "Ce téléphone-ci est moins cher que celui de Paul."
+   ]
+  },
+  {
+   "id": "G-relcomp-01",
+   "tipo": "completa",
+   "tag": [
+    "relativi-composti"
+   ],
+   "testo": "C'est la raison pour ___ je pars.",
+   "risposte": [
+    "laquelle"
+   ],
+   "aiuto": "*raison* è femminile.",
+   "it": "È il motivo per cui parto."
+  },
+  {
+   "id": "G-relcomp-02",
+   "tipo": "completa",
+   "tag": [
+    "relativi-composti"
+   ],
+   "testo": "Voici le stylo avec ___ j'écris.",
+   "risposte": [
+    "lequel"
+   ],
+   "it": "Ecco la penna con cui scrivo."
+  },
+  {
+   "id": "G-relcomp-03",
+   "tipo": "completa",
+   "tag": [
+    "relativi-composti"
+   ],
+   "testo": "Ce sont des questions ___ je pense souvent.",
+   "risposte": [
+    "auxquelles"
+   ],
+   "aiuto": "*penser à* + *questions* (femminile plurale).",
+   "it": "Sono domande a cui penso spesso."
+  },
+  {
+   "id": "G-relcomp-04",
+   "tipo": "completa",
+   "tag": [
+    "relativi-composti"
+   ],
+   "testo": "Le projet ___ je travaille est difficile.",
+   "risposte": [
+    "sur lequel",
+    "auquel"
+   ],
+   "aiuto": "*travailler sur* (o *à*) un projet.",
+   "it": "Il progetto a cui lavoro è difficile."
+  },
+  {
+   "id": "G-relcomp-05",
+   "tipo": "scelta",
+   "tag": [
+    "relativi-composti"
+   ],
+   "testo": "La personne avec ___ je travaille est sympa.",
+   "opzioni": [
+    "qui",
+    "que",
+    "lequel"
+   ],
+   "risposte": [
+    "qui"
+   ],
+   "spiegazione": "Per una persona dopo preposizione: **qui** (possibile anche *avec laquelle*). *Que* non segue mai una preposizione.",
+   "it": "La persona con cui lavoro è simpatica."
+  },
+  {
+   "id": "G-relcomp-06",
+   "tipo": "completa",
+   "tag": [
+    "relativi-composti"
+   ],
+   "testo": "Le livre ___ je parle est passionnant.",
+   "risposte": [
+    "dont"
+   ],
+   "aiuto": "*parler de* → «di cui».",
+   "it": "Il libro di cui parlo è appassionante."
+  },
+  {
+   "id": "G-relcomp-07",
+   "tipo": "traduci",
+   "tag": [
+    "relativi-composti"
+   ],
+   "testo": "Il motivo per cui sono qui.",
+   "risposte": [
+    "La raison pour laquelle je suis ici.",
+    "La raison pour laquelle je suis là."
+   ]
+  },
+  {
+   "id": "G-relcomp-08",
+   "tipo": "errore",
+   "tag": [
+    "relativi-composti"
+   ],
+   "testo": "Quale frase è corretta?",
+   "opzioni": [
+    "Les amis avec qui je sors sont drôles.",
+    "Les amis avec que je sors sont drôles.",
+    "Les amis que avec je sors sont drôles."
+   ],
+   "risposte": [
+    "Les amis avec qui je sors sont drôles."
+   ],
+   "spiegazione": "Dopo preposizione, per le persone: *avec qui* (o *avec lesquels*). *Que* non segue una preposizione."
+  },
+  {
+   "id": "L11-01",
+   "tipo": "completa",
+   "tag": [
+    "pronomi-tonici"
+   ],
+   "testo": "Tu viens avec ___ (me) ?",
+   "risposte": [
+    "moi"
+   ],
+   "lezione": "L11",
+   "it": "Vieni con me?"
+  },
+  {
+   "id": "L11-02",
+   "tipo": "completa",
+   "tag": [
+    "pronomi-tonici"
+   ],
+   "testo": "Ce sont mes amis : je dîne chez ___ ce soir.",
+   "risposte": [
+    "eux"
+   ],
+   "lezione": "L11",
+   "it": "Sono i miei amici: stasera ceno da loro."
+  },
+  {
+   "id": "L11-03",
+   "tipo": "completa",
+   "tag": [
+    "pronomi-tonici"
+   ],
+   "testo": "___, je préfère le thé.",
+   "risposte": [
+    "Moi"
+   ],
+   "aiuto": "Rafforza *je*.",
+   "lezione": "L11",
+   "it": "Io preferisco il tè."
+  },
+  {
+   "id": "L11-04",
+   "tipo": "completa",
+   "tag": [
+    "pronomi-tonici"
+   ],
+   "testo": "C'est ___ qui as raison.",
+   "risposte": [
+    "toi"
+   ],
+   "aiuto": "Il verbo è alla 2ª persona: *as*.",
+   "lezione": "L11",
+   "it": "Sei tu che hai ragione."
+  },
+  {
+   "id": "L11-05",
+   "tipo": "completa",
+   "tag": [
+    "pronomi-tonici"
+   ],
+   "testo": "Elle a fait ce gâteau ___-même.",
+   "risposte": [
+    "elle"
+   ],
+   "lezione": "L11",
+   "it": "Ha fatto questa torta da sola."
+  },
+  {
+   "id": "L11-06",
+   "tipo": "trasforma",
+   "tag": [
+    "pronomi-tonici",
+    "imperativo"
+   ],
+   "consegna": "Volgi all'imperativo affermativo.",
+   "testo": "Tu te lèves.",
+   "risposte": [
+    "Lève-toi."
+   ],
+   "lezione": "L11",
+   "it": "Alzati!"
+  },
+  {
+   "id": "L11-07",
+   "tipo": "traduci",
+   "tag": [
+    "pronomi-tonici"
+   ],
+   "testo": "Lui è più alto di me.",
+   "risposte": [
+    "Il est plus grand que moi.",
+    "Lui, il est plus grand que moi.",
+    "Lui est plus grand que moi."
+   ],
+   "lezione": "L11"
+  },
+  {
+   "id": "L11-08",
+   "tipo": "scelta",
+   "tag": [
+    "pronomi-tonici"
+   ],
+   "testo": "Marie est loin, mais je pense souvent à ___.",
+   "opzioni": [
+    "elle",
+    "lui",
+    "la"
+   ],
+   "risposte": [
+    "elle"
+   ],
+   "spiegazione": "*Penser à* + persona vuole il pronome **tonico**: *je pense à elle* (non *je lui pense*).",
+   "lezione": "L11",
+   "it": "Marie è lontana, ma penso spesso a lei."
+  },
+  {
+   "id": "L11-09",
+   "tipo": "traduci",
+   "tag": [
+    "pronomi-tonici"
+   ],
+   "testo": "Sono io!",
+   "risposte": [
+    "C'est moi !"
+   ],
+   "lezione": "L11"
+  },
+  {
+   "id": "L11-10",
+   "tipo": "trasforma",
+   "tag": [
+    "coi"
+   ],
+   "consegna": "Sostituisci il complemento con un pronome.",
+   "testo": "Je téléphone à mes parents.",
+   "risposte": [
+    "Je leur téléphone."
+   ],
+   "lezione": "L11",
+   "it": "Telefono loro."
+  },
+  {
+   "id": "L11-11",
+   "tipo": "trasforma",
+   "tag": [
+    "cod"
+   ],
+   "consegna": "Sostituisci il complemento con un pronome.",
+   "testo": "Nous défendons ce droit.",
+   "risposte": [
+    "Nous le défendons."
+   ],
+   "lezione": "L11",
+   "it": "Lo difendiamo."
+  },
+  {
+   "id": "L11-12",
+   "tipo": "trasforma",
+   "tag": [
+    "coi"
+   ],
+   "consegna": "Sostituisci il complemento con un pronome.",
+   "testo": "Le juge a donné raison à la victime.",
+   "risposte": [
+    "Le juge lui a donné raison."
+   ],
+   "lezione": "L11",
+   "it": "Il giudice le ha dato ragione."
+  },
+  {
+   "id": "L11-13",
+   "tipo": "trasforma",
+   "tag": [
+    "cod"
+   ],
+   "consegna": "Sostituisci il complemento con un pronome.",
+   "testo": "Il faut protéger les libertés.",
+   "risposte": [
+    "Il faut les protéger."
+   ],
+   "spiegazione": "Con un infinito il pronome va davanti all'infinito.",
+   "lezione": "L11",
+   "it": "Bisogna proteggerle."
+  },
+  {
+   "id": "L11-14",
+   "tipo": "trasforma",
+   "tag": [
+    "coi",
+    "cod",
+    "accordo-participio"
+   ],
+   "consegna": "Sostituisci i due complementi con i pronomi.",
+   "testo": "J'ai envoyé la lettre à Julien.",
+   "risposte": [
+    "Je la lui ai envoyée."
+   ],
+   "spiegazione": "Ordine: *la* prima di *lui*. Il COD *la* precede *avoir*: participio accordato, *envoyée*.",
+   "lezione": "L11",
+   "it": "Gliel'ho mandata."
+  },
+  {
+   "id": "L11-15",
+   "tipo": "scelta",
+   "tag": [
+    "coi"
+   ],
+   "testo": "Les migrants ? Cette loi ___ nuit.",
+   "opzioni": [
+    "leur",
+    "les",
+    "lui"
+   ],
+   "risposte": [
+    "leur"
+   ],
+   "spiegazione": "*Nuire **à** quelqu'un* → COI; plurale: **leur**.",
+   "lezione": "L11",
+   "it": "I migranti? Questa legge nuoce loro."
+  },
+  {
+   "id": "L11-16",
+   "tipo": "completa",
+   "tag": [
+    "coi"
+   ],
+   "testo": "Tu parles à Sophie ? Oui, je ___ parle.",
+   "risposte": [
+    "lui"
+   ],
+   "lezione": "L11",
+   "it": "Parli con Sophie? Sì, le parlo."
+  },
+  {
+   "id": "L11-17",
+   "tipo": "traduci",
+   "tag": [
+    "coi",
+    "cod"
+   ],
+   "testo": "Glielo do (a lui).",
+   "risposte": [
+    "Je le lui donne."
+   ],
+   "spiegazione": "Italiano *glie-lo*, francese *le lui*: in francese *le* viene prima di *lui*.",
+   "lezione": "L11"
+  },
+  {
+   "id": "L11-18",
+   "tipo": "completa",
+   "tag": [
+    "y-en"
+   ],
+   "testo": "La liberté d'expression ? On n'___ parle pas assez.",
+   "risposte": [
+    "en"
+   ],
+   "aiuto": "*parler de* quelque chose",
+   "lezione": "L11",
+   "it": "La libertà di espressione? Non se ne parla abbastanza."
+  }
+ ]
+}

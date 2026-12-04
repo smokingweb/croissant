@@ -1,0 +1,561 @@
+{
+ "id": "frase",
+ "titolo": "Costruire la frase",
+ "descrizione": "Domande, negazione e struttura della frase.",
+ "schede": [
+  {
+   "id": "domande",
+   "titolo": "Fare domande",
+   "livello": "A1-A2",
+   "sommario": "Tre modi: intonazione (Tu viens ?), est-ce que (Est-ce que tu viens ?), inversione (Viens-tu ?). E le parole interrogative.",
+   "blocchi": [
+    {
+     "t": "testo",
+     "md": "Ci sono **tre modi** per fare una domanda, dal più familiare al più formale:"
+    },
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "Registro",
+      "Domanda sì / no",
+      "Con parola interrogativa"
+     ],
+     "righe": [
+      [
+       "parlato",
+       "*Tu viens ?*",
+       "*Tu vas où ?*"
+      ],
+      [
+       "neutro",
+       "*Est-ce que tu viens ?*",
+       "*Où est-ce que tu vas ?*"
+      ],
+      [
+       "scritto, formale",
+       "*Viens-tu ?*",
+       "*Où vas-tu ?*"
+      ]
+     ]
+    },
+    {
+     "t": "testo",
+     "md": "**Inversione**: il pronome soggetto va dopo il verbo, unito da un trattino: *Aimes-tu… ? Que manges-tu ?*\n\nSe il verbo finisce per vocale e il pronome comincia per vocale, si inserisce una **-t-** per la pronuncia: *A-t-il… ? Parlera-t-on… ? Y a-t-il… ?*\n\nCon un **nome** soggetto, il nome resta davanti e si aggiunge il pronome: *Le téléphone est-il cher ?* *Pourquoi ce fait divers est-il insolite ?*"
+    },
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "Francese",
+      "Italiano",
+      "Esempio"
+     ],
+     "righe": [
+      [
+       "qui",
+       "chi",
+       "*Qui est-ce ?*"
+      ],
+      [
+       "que · qu'est-ce que",
+       "che cosa",
+       "*Que fais-tu ?* · *Qu'est-ce que tu fais ?*"
+      ],
+      [
+       "quoi",
+       "che cosa (dopo preposizione o in fondo)",
+       "*De quoi parles-tu ?* · *Tu fais quoi ?*"
+      ],
+      [
+       "où",
+       "dove",
+       "*Où habites-tu ?*"
+      ],
+      [
+       "quand",
+       "quando",
+       "*Quand pars-tu ?*"
+      ],
+      [
+       "comment",
+       "come",
+       "*Comment vas-tu ?*"
+      ],
+      [
+       "combien (de)",
+       "quanto",
+       "*Combien de frères as-tu ?*"
+      ],
+      [
+       "pourquoi",
+       "perché",
+       "*Pourquoi ris-tu ?*"
+      ],
+      [
+       "quel, quelle, quels, quelles",
+       "quale, che",
+       "*Quelle heure est-il ?*"
+      ]
+     ]
+    },
+    {
+     "t": "italiano",
+     "md": "In italiano la domanda si riconosce solo dall'intonazione (*Vieni?*), e il francese parlato fa lo stesso: *Tu viens ?*\n\n**Est-ce que** non ha un equivalente italiano: è una formula che segnala la domanda senza cambiare l'ordine delle parole.\n\n*Quel* si accorda come un aggettivo (*quel livre, quelle couleur, quels films, quelles chansons*) e vale «quale» ma anche «che» davanti a un nome: *Quelle heure est-il ?* = Che ore sono?\n\n«Perché?» nella domanda è *pourquoi*; «perché» nella risposta è *parce que*."
+    },
+    {
+     "t": "attenzione",
+     "md": "La -t- non serve quando il verbo finisce già per *t* o *d*: ***est-il*** (non ~~est-t-il~~), *sait-elle*, *prend-il*."
+    },
+    {
+     "t": "esempi",
+     "voci": [
+      {
+       "fr": "Est-ce que tu aimes la grammaire ?",
+       "it": "Ti piace la grammatica?"
+      },
+      {
+       "fr": "Que manges-tu le matin ?",
+       "it": "Che cosa mangi la mattina?"
+      },
+      {
+       "fr": "De quoi parlera-t-on ?",
+       "it": "Di che cosa si parlerà?"
+      },
+      {
+       "fr": "Combien de chats as-tu ?",
+       "it": "Quanti gatti hai?"
+      }
+     ]
+    }
+   ],
+   "vedi": [
+    "negazione"
+   ]
+  },
+  {
+   "id": "negazione",
+   "titolo": "La negazione",
+   "sommario": "ne + verbo + pas/plus/jamais/rien…; nei tempi composti ne + ausiliare + pas + participio; pas de + nome.",
+   "livello": "A2",
+   "blocchi": [
+    {
+     "t": "testo",
+     "md": "Struttura: **ne** + verbo + secondo elemento. Davanti a vocale *ne* diventa **n'**."
+    },
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "Francese",
+      "Italiano"
+     ],
+     "righe": [
+      [
+       "ne … pas",
+       "non"
+      ],
+      [
+       "ne … plus",
+       "non … più"
+      ],
+      [
+       "ne … jamais",
+       "non … mai"
+      ],
+      [
+       "ne … rien",
+       "non … niente"
+      ],
+      [
+       "ne … personne",
+       "non … nessuno"
+      ],
+      [
+       "ne … aucun(e)",
+       "non … nessun(a)"
+      ],
+      [
+       "ne … nulle part",
+       "non … da nessuna parte"
+      ],
+      [
+       "ne … que",
+       "solo, non … che"
+      ],
+      [
+       "ne … ni … ni",
+       "né … né"
+      ]
+     ]
+    },
+    {
+     "t": "testo",
+     "md": "**Tempi composti**: *ne* + ausiliare + *pas/plus/jamais/rien* + participio: *je n'ai jamais fait d'équitation*. Ma **personne** e **nulle part** vanno dopo il participio: *je n'ai vu personne*."
+    },
+    {
+     "t": "testo",
+     "md": "**Soggetto negativo**: *Personne ne m'aime.* *Rien ne m'intéresse.*"
+    },
+    {
+     "t": "attenzione",
+     "md": "Dopo la negazione, *un, une, du, de la, des* diventano **de / d'**: *j'ai un chat* → *je n'ai pas de chat*."
+    },
+    {
+     "t": "italiano",
+     "md": "Come in italiano, la negazione è doppia (*non … mai*). Ma in italiano *non* basta da solo, in francese serve sempre il secondo elemento: *je ne mange **pas***.\n\nNel parlato i francesi spesso **eliminano *ne***: *je mange pas*. È l'opposto dell'italiano, dove resta proprio il *non*.\n\n*Moi non plus* = neanch'io · *moi aussi* = anch'io. *Je n'ai qu'un chat* = non ho che un gatto (stessa costruzione dell'italiano)."
+    }
+   ],
+   "vedi": [
+    "avverbi-tempo",
+    "partitivi"
+   ]
+  }
+ ],
+ "esercizi": [
+  {
+   "tipo": "trasforma",
+   "tag": [
+    "negazione"
+   ],
+   "consegna": "Rendi negativa la frase.",
+   "testo": "Je mange de la viande.",
+   "risposte": [
+    "Je ne mange pas de viande."
+   ],
+   "spiegazione": "Dopo la negazione *de la* diventa *de*.",
+   "id": "L5-01",
+   "lezione": "L5"
+  },
+  {
+   "tipo": "trasforma",
+   "tag": [
+    "negazione"
+   ],
+   "consegna": "Rispondi con ne… jamais.",
+   "testo": "Tu as déjà fait de l'équitation ?",
+   "risposte": [
+    "Non, je n'ai jamais fait d'équitation.",
+    "Je n'ai jamais fait d'équitation."
+   ],
+   "id": "L5-02",
+   "lezione": "L5"
+  },
+  {
+   "tipo": "trasforma",
+   "tag": [
+    "negazione"
+   ],
+   "consegna": "Rispondi con ne… plus.",
+   "testo": "Il fume encore ?",
+   "risposte": [
+    "Non, il ne fume plus.",
+    "Il ne fume plus."
+   ],
+   "id": "L5-03",
+   "lezione": "L5"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "negazione"
+   ],
+   "testo": "Je n'ai vu ___ dans la rue. (nessuno)",
+   "risposte": [
+    "personne"
+   ],
+   "aiuto": "Va dopo il participio.",
+   "it": "Non ho visto nessuno per strada.",
+   "id": "L5-04",
+   "lezione": "L5"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "negazione"
+   ],
+   "testo": "___ ne m'intéresse ici. (niente)",
+   "risposte": [
+    "Rien"
+   ],
+   "aiuto": "Soggetto negativo.",
+   "it": "Niente mi interessa qui.",
+   "id": "L5-05",
+   "lezione": "L5"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "negazione"
+   ],
+   "testo": "Je n'ai ___ un chat. (solo)",
+   "risposte": [
+    "qu'"
+   ],
+   "aiuto": "ne … que = solo.",
+   "it": "Ho solo un gatto.",
+   "id": "L5-06",
+   "lezione": "L5"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "negazione"
+   ],
+   "testo": "Neanch'io.",
+   "opzioni": [
+    "Moi non plus.",
+    "Moi aussi.",
+    "Moi non."
+   ],
+   "risposte": [
+    "Moi non plus."
+   ],
+   "id": "L5-07",
+   "lezione": "L5"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "negazione"
+   ],
+   "testo": "Je n'ai ___ envie de sortir. (nessuna)",
+   "risposte": [
+    "aucune"
+   ],
+   "aiuto": "Si accorda con *envie* (femminile).",
+   "it": "Non ho nessuna voglia di uscire.",
+   "id": "L5-08",
+   "lezione": "L5"
+  },
+  {
+   "tipo": "traduci",
+   "tag": [
+    "negazione"
+   ],
+   "testo": "Non vado da nessuna parte.",
+   "risposte": [
+    "Je ne vais nulle part."
+   ],
+   "id": "L5-09",
+   "lezione": "L5"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "negazione"
+   ],
+   "testo": "Non ho visto nessuno.",
+   "opzioni": [
+    "Je n'ai vu personne.",
+    "Je n'ai personne vu.",
+    "Je n'ai pas vu personne."
+   ],
+   "risposte": [
+    "Je n'ai vu personne."
+   ],
+   "spiegazione": "*personne* va dopo il participio e non si combina con *pas*.",
+   "id": "L5-10",
+   "lezione": "L5"
+  },
+  {
+   "tipo": "ascolta",
+   "tag": [
+    "negazione"
+   ],
+   "testo": "Je ne vais plus à la boulangerie le dimanche.",
+   "risposte": [
+    "Je ne vais plus à la boulangerie le dimanche."
+   ],
+   "it": "Non vado più in panetteria la domenica.",
+   "id": "L5-18",
+   "lezione": "L5"
+  },
+  {
+   "tipo": "scrivi",
+   "tag": [
+    "negazione",
+    "avverbi-tempo"
+   ],
+   "consegna": "Dieci cose che non si fanno più da quando esiste lo smartphone.",
+   "spunti": [
+    "Usa ne… plus e ne… jamais.",
+    "Confronta prima e adesso: Avant, je… Maintenant, je ne… plus…",
+    "Usa almeno tre avverbi di tempo."
+   ],
+   "id": "L5-19",
+   "lezione": "L5"
+  },
+  {
+   "tipo": "trasforma",
+   "tag": [
+    "negazione",
+    "passe-compose"
+   ],
+   "consegna": "Rispondi negativamente usando *rien*.",
+   "testo": "Les voleurs ont laissé quelque chose ?",
+   "risposte": [
+    "Non, ils n'ont rien laissé.",
+    "Ils n'ont rien laissé."
+   ],
+   "it": "No, non hanno lasciato niente.",
+   "id": "B1L2-50",
+   "lezione": "B1L2"
+  },
+  {
+   "id": "G-domande-01",
+   "tipo": "trasforma",
+   "tag": [
+    "domande"
+   ],
+   "consegna": "Trasforma con est-ce que.",
+   "testo": "Tu aimes le fromage ?",
+   "risposte": [
+    "Est-ce que tu aimes le fromage ?"
+   ],
+   "it": "Ti piace il formaggio?"
+  },
+  {
+   "id": "G-domande-02",
+   "tipo": "trasforma",
+   "tag": [
+    "domande"
+   ],
+   "consegna": "Trasforma con l'inversione.",
+   "testo": "Tu parles français ?",
+   "risposte": [
+    "Parles-tu français ?"
+   ],
+   "it": "Parli francese?"
+  },
+  {
+   "id": "G-domande-03",
+   "tipo": "trasforma",
+   "tag": [
+    "domande"
+   ],
+   "consegna": "Trasforma con l'inversione.",
+   "testo": "Il a un chat ?",
+   "risposte": [
+    "A-t-il un chat ?"
+   ],
+   "aiuto": "Verbo che finisce per vocale + pronome che comincia per vocale.",
+   "spiegazione": "Tra *a* e *il* si inserisce **-t-**: *a-t-il*.",
+   "it": "Ha un gatto?"
+  },
+  {
+   "id": "G-domande-04",
+   "tipo": "trasforma",
+   "tag": [
+    "domande"
+   ],
+   "consegna": "Trasforma con l'inversione.",
+   "testo": "Elle parle italien ?",
+   "risposte": [
+    "Parle-t-elle italien ?"
+   ],
+   "it": "Parla italiano?"
+  },
+  {
+   "id": "G-domande-05",
+   "tipo": "errore",
+   "tag": [
+    "domande"
+   ],
+   "testo": "Quale frase è corretta?",
+   "opzioni": [
+    "Le téléphone est-il cher ?",
+    "Le téléphone est-t-il cher ?",
+    "Est le téléphone cher ?"
+   ],
+   "risposte": [
+    "Le téléphone est-il cher ?"
+   ],
+   "spiegazione": "*Est* finisce già per *t*: niente -t- in più. Il nome soggetto resta davanti e si aggiunge il pronome *il*."
+  },
+  {
+   "id": "G-domande-06",
+   "tipo": "completa",
+   "tag": [
+    "domande"
+   ],
+   "testo": "___ heure est-il ?",
+   "risposte": [
+    "Quelle"
+   ],
+   "aiuto": "*heure* è femminile.",
+   "it": "Che ore sono?"
+  },
+  {
+   "id": "G-domande-07",
+   "tipo": "completa",
+   "tag": [
+    "domande"
+   ],
+   "testo": "___ films préfères-tu ?",
+   "risposte": [
+    "Quels"
+   ],
+   "aiuto": "*films* è maschile plurale.",
+   "it": "Quali film preferisci?"
+  },
+  {
+   "id": "G-domande-08",
+   "tipo": "scelta",
+   "tag": [
+    "domande"
+   ],
+   "testo": "Tu parles de ___ ?",
+   "opzioni": [
+    "quoi",
+    "que",
+    "qu'est-ce que"
+   ],
+   "risposte": [
+    "quoi"
+   ],
+   "spiegazione": "Dopo una preposizione (*de, avec, à…*) «che cosa» è **quoi**.",
+   "it": "Di che cosa parli?"
+  },
+  {
+   "id": "G-domande-09",
+   "tipo": "traduci",
+   "tag": [
+    "domande"
+   ],
+   "testo": "Dove abiti?",
+   "risposte": [
+    "Où habites-tu ?",
+    "Où est-ce que tu habites ?",
+    "Tu habites où ?",
+    "Où habitez-vous ?",
+    "Où est-ce que vous habitez ?",
+    "Vous habitez où ?"
+   ]
+  },
+  {
+   "id": "G-domande-10",
+   "tipo": "traduci",
+   "tag": [
+    "domande"
+   ],
+   "testo": "Quanti fratelli hai?",
+   "risposte": [
+    "Combien de frères as-tu ?",
+    "Combien de frères est-ce que tu as ?",
+    "Tu as combien de frères ?",
+    "Combien de frères avez-vous ?",
+    "Vous avez combien de frères ?"
+   ]
+  },
+  {
+   "id": "G-domande-11",
+   "tipo": "completa",
+   "tag": [
+    "domande"
+   ],
+   "testo": "Pourquoi ris-tu ? – ___ tu es drôle.",
+   "risposte": [
+    "Parce que"
+   ],
+   "it": "Perché ridi? – Perché sei buffo."
+  }
+ ]
+}

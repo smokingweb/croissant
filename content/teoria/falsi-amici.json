@@ -1,15 +1,8 @@
 {
- "id": "INT-falsi",
- "titolo": "Integrazione: falsi amici italiano-francese",
- "tipo": "integrazione",
- "livello": "A2",
- "fonte": "Lessico contrastivo",
- "data": "2026-12-03",
- "temi": [
-  "falsi amici"
- ],
- "descrizione": "",
- "teoria": [
+ "id": "falsi-amici",
+ "titolo": "Falsi amici",
+ "descrizione": "Parole che sembrano italiane ma non lo sono.",
+ "schede": [
   {
    "id": "falsi-amici",
    "titolo": "Falsi amici italiano-francese",
@@ -126,6 +119,30 @@
        "la patente",
        "permesso",
        "la permission"
+      ],
+      [
+       "l'asile (de vieillards)",
+       "la casa di riposo",
+       "asilo (infantile)",
+       "l'école maternelle"
+      ],
+      [
+       "sans doute",
+       "probabilmente",
+       "senza dubbio",
+       "sans aucun doute"
+      ],
+      [
+       "s'entendre (bien)",
+       "andare d'accordo",
+       "intendersi (di qualcosa)",
+       "s'y connaître"
+      ],
+      [
+       "le patron",
+       "il capo, il titolare",
+       "patrono (santo)",
+       "le saint patron"
       ]
      ]
     },
@@ -283,7 +300,5 @@
    ],
    "id": "INT-falsi-08"
   }
- ],
- "lessico": [],
- "ordine": 14
+ ]
 }

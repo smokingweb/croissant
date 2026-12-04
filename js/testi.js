@@ -21,7 +21,8 @@ export function audioHash(t) {
 }
 
 // Tutti i testi da registrare. multi = true: anche con le voci alternative (dettati, coppie di suoni).
-export function testiDaLeggere(moduli, verbi) {
+// aree: file di content/teoria (schede + esercizi); voci: content/lessico.json → voci.
+export function testiDaLeggere(aree, voci, verbi) {
   const out = new Map();
   const add = (t, multi = false) => {
     if (!t || !String(t).trim()) return;
@@ -29,9 +30,9 @@ export function testiDaLeggere(moduli, verbi) {
     const prev = out.get(k);
     out.set(k, { t: prev?.t || String(t).trim(), multi: multi || !!prev?.multi });
   };
-  for (const m of moduli) {
-    for (const v of m.lessico || []) add(cleanFr(v.fr));
-    for (const th of m.teoria || []) for (const b of th.blocchi || []) if (b.t === "esempi") for (const x of b.voci) add(x.fr);
+  for (const v of voci || []) add(cleanFr(v.fr));
+  for (const m of aree) {
+    for (const th of m.schede || []) for (const b of th.blocchi || []) if (b.t === "esempi") for (const x of b.voci) add(x.fr);
     for (const e of m.esercizi || []) {
       if (e.tipo === "completa") for (const a of e.risposte) add(completaFrase(e.testo, a));
       if (e.tipo === "trasforma") { add(e.testo); for (const a of e.risposte) add(a); }

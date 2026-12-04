@@ -30,11 +30,12 @@ function route() {
   const [section, arg] = raw.split("/");
   window.__prevHash = current ? "#" + current : "";
   current = raw;
-  const tab = section === "impostazioni" ? "progressi" : section;
+  const tab = section === "impostazioni" ? "progressi" : section === "lezione" ? "teoria" : section;
   document.querySelectorAll("[data-tab]").forEach((a) => a.setAttribute("aria-current", a.dataset.tab === tab ? "page" : "false"));
   window.scrollTo(0, 0);
   switch (section) {
     case "teoria": arg ? V.renderTheoryDetail(decodeURIComponent(arg)) : V.renderTeoria(); break;
+    case "lezione": V.renderLezione(decodeURIComponent(arg || "")); break;
     case "esercizi": V.renderEsercizi(); break;
     case "lessico": V.renderLessico(); break;
     case "progressi": V.renderProgressi(); break;

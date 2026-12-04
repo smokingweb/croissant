@@ -87,6 +87,19 @@ V = {
  "dépasser": ("sorpassare, superare", "avoir", "dépassé", None, None),
  "démarrer": ("mettere in moto, partire", "avoir", "démarré", None, None),
  "stationner": ("sostare, parcheggiare", "avoir", "stationné", None, None),
+
+ "sentir": ("sentire (odore), avere odore", "avoir", "senti", ["sens","sens","sent","sentons","sentez","sentent"], None),
+ "entendre": ("sentire, udire", "avoir", "entendu", ["entends","entends","entend","entendons","entendez","entendent"], None),
+ "écouter": ("ascoltare", "avoir", "écouté", None, None),
+ "protéger": ("proteggere", "avoir", "protégé", ["protège","protèges","protège","protégeons","protégez","protègent"], None),
+ "défendre": ("difendere; vietare", "avoir", "défendu", ["défends","défends","défend","défendons","défendez","défendent"], None),
+ "interdire": ("vietare", "avoir", "interdit", ["interdis","interdis","interdit","interdisons","interdisez","interdisent"], None),
+ "fuir": ("fuggire", "avoir", "fui", ["fuis","fuis","fuit","fuyons","fuyez","fuient"], None),
+ "déranger": ("disturbare", "avoir", "dérangé", ["dérange","déranges","dérange","dérangeons","dérangez","dérangent"], None),
+ "témoigner": ("testimoniare", "avoir", "témoigné", None, None),
+ "se dépêcher": ("sbrigarsi", "être", "dépêché", None, None),
+ "se débrouiller": ("cavarsela", "être", "débrouillé", None, None),
+
 }
 
 # lezione in cui il verbo compare (per l'ordine di introduzione)
@@ -95,6 +108,8 @@ LESSON.update({v: "L1" for v in ["danser","chanter","finir","vendre","arriver","
 LESSON.update({v: "L2" for v in ["pleurer","s'ennuyer","se cacher"]})
 LESSON.update({v: "L3" for v in ["envoyer","recevoir","tenir","comprendre","attendre","choisir"]})
 LESSON.update({v: "L9" for v in ["pouvoir","vouloir","devoir","savoir"]})
+LESSON.update({v: "L8" for v in ["sentir","entendre","écouter"]})
+LESSON.update({v: "L11" for v in ["protéger","défendre","interdire","fuir","déranger","témoigner","se dépêcher","se débrouiller"]})
 LESSON.update({v: "B1L2" for v in ["voler","cambrioler","dérober","commettre","subir","freiner","accélérer","dépasser","démarrer","stationner"]})
 
 # tempi da allenare per lezione (insegnati nelle lezioni)

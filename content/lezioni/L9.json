@@ -1,0 +1,40 @@
+{
+ "id": "L9",
+ "titolo": "Semi-ausiliari e dati personali",
+ "livello": "A2",
+ "fonte": "A2L9 Paolo.pptx",
+ "data": "2026-11-18",
+ "temi": [
+  "pouvoir",
+  "vouloir",
+  "devoir",
+  "savoir",
+  "faire",
+  "falloir",
+  "dati personali"
+ ],
+ "descrizione": "",
+ "grammatica": {
+  "spiegata": [
+   "semi-ausiliari"
+  ],
+  "usata": [
+   {
+    "id": "faire-infinito",
+    "esempio": "pour ne pas se faire manipuler"
+   },
+   {
+    "id": "infinito-passato",
+    "esempio": "Après avoir posté une photo de famille"
+   },
+   {
+    "id": "condizionale",
+    "esempio": "les informations qui ne devraient pas figurer"
+   },
+   {
+    "id": "domande",
+    "esempio": "Peux-tu définir les mots en gras ?"
+   }
+  ]
+ }
+}

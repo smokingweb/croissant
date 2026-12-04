@@ -1,0 +1,49 @@
+{
+ "id": "L10",
+ "titolo": "Avverbi e L'Étranger di Camus",
+ "livello": "A2",
+ "fonte": "A2L10 Paolo.pptx",
+ "data": "2026-12-04",
+ "temi": [
+  "avverbi di tempo",
+  "avverbi di modo",
+  "avverbi di luogo",
+  "letteratura",
+  "Camus",
+  "lutto"
+ ],
+ "descrizione": "Gli avverbi di tempo, di modo e di luogo; l'inizio di L'Étranger di Albert Camus (1942) e la letteratura dell'assurdo.",
+ "grammatica": {
+  "spiegata": [
+   "avverbi-tempo",
+   "avverbi-maniera",
+   "avverbi-luogo"
+  ],
+  "usata": [
+   {
+    "id": "futur-simple",
+    "esempio": "Je prendrai l'autobus à deux heures"
+   },
+   {
+    "id": "imparfait-vs-pc",
+    "esempio": "Quels verbes sont au passé composé ? À l'imparfait ?"
+   },
+   {
+    "id": "forma-passiva",
+    "esempio": "Ce roman a été écrit en 1942"
+   },
+   {
+    "id": "congiuntivo",
+    "esempio": "Penses-tu que le sujet de l'absurdité soit toujours d'actualité ?"
+   },
+   {
+    "id": "domande",
+    "esempio": "Qu'as-tu entendu dire de ce roman ?"
+   },
+   {
+    "id": "negazione",
+    "esempio": "Meursault n'a jamais trouvé de sens à son existence"
+   }
+  ]
+ }
+}

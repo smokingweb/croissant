@@ -202,7 +202,7 @@ function grade(S, item, g, detail) {
 function presentCard(S, item) {
   const v = item.v;
   const el = h(`<article class="ex-card">
-    <p class="ex-kicker"><span class="badge new">Nuova parola</span> <span>${esc(moduleTitle(v.modulo))}</span></p>
+    <p class="ex-kicker"><span class="badge new">Nuova parola</span> <span>${esc(C.lessonById.get(v.lezione)?.titolo || "")}</span></p>
     <div class="present">
       <div class="present-fr" lang="fr">${esc(v.fr)} ${audioBtn()}</div>
       <div class="present-it">${esc(v.it)}</div>
@@ -218,7 +218,6 @@ function presentCard(S, item) {
   S.onKey = (e) => { if (e.key === "Enter") { e.preventDefault(); go(); } };
   return el;
 }
-const moduleTitle = (id) => C.modules.find((m) => m.id === id)?.titolo || id;
 const audioBtn = (label = "Ascolta") => speech.supported() ? `<button class="icon-btn audio" aria-label="${label}">${icon("audio")}</button>` : "";
 
 function tagChips(tags) {

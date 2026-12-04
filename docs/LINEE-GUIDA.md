@@ -6,57 +6,59 @@ Lo studente è **italiano**: ogni spiegazione di grammatica, lessico o falsi ami
 
 ---
 
-## 1. Struttura dei file
+## 1. Principio: grammatica, lessico e lezioni sono separati
+
+- La **teoria** è un catalogo **per argomento** (aree: verbi, pronomi, nomi, avverbi, frase, comunicare, pronuncia, falsi amici). Ogni argomento ha **una sola scheda**, che si arricchisce nel tempo, con i suoi esercizi.
+- Il **lessico** è unico: ogni parola ha un **tema** (cibo, emozioni, diritti…) e ricorda da quale lezione viene.
+- Le **lezioni** sono **percorsi**: metadati più i collegamenti alla grammatica *spiegata* e *usata* in classe. Esercizi e parole indicano la lezione da cui vengono con il campo `lezione`.
+
+Così grammatica, esercizi e lessico restano validi anche quando il ciclo di lezioni sarà finito: le lezioni si possono ignorare o usare come spunti.
+
+## 2. Struttura dei file
 
 ```
 content/
-  indice.json          elenco ordinato dei moduli + versione
-  moduli/L0.json …     un file per lezione (tipo "lezione")
-  moduli/INT-….json    argomenti aggiunti per colmare lacune (tipo "integrazione")
-  verbi.json           tabelle di coniugazione (generate da tools/genera_verbi.py)
-  risorse.json         link esterni per livello
-tools/valida.mjs       validatore: va eseguito prima di ogni pubblicazione
-tools/genera_verbi.py  generatore delle coniugazioni
+  indice.json            versione, elenco delle aree e delle lezioni (in ordine)
+  teoria/<area>.json     schede ed esercizi di un'area (verbi, pronomi, nomi, avverbi, frase, comunicare, pronuncia, falsi-amici)
+  lezioni/<id>.json      una lezione: metadati + grammatica spiegata / usata
+  lessico.json           temi + tutte le voci di lessico
+  verbi.json             coniugazioni (generate da tools/genera_verbi.py)
+  risorse.json           link esterni per livello
+tools/valida.mjs         validatore: va eseguito prima di ogni pubblicazione
+tools/genera_verbi.py    generatore delle coniugazioni
+tools/inventario.py      genera docs/INVENTARIO.md
 ```
 
 ### indice.json
 ```json
 {
-  "versione": "2026-12-03.1",
-  "aggiornato": "2026-12-03",
-  "moduli": [
-    { "id": "L0", "file": "moduli/L0.json", "titolo": "Presente, qualità e cibo", "tipo": "lezione", "livello": "A1-A2", "data": "2026-10-12" }
-  ],
-  "verbi": "verbi.json",
-  "risorse": "risorse.json"
+  "versione": "2026-12-04.1", "aggiornato": "2026-12-04",
+  "aree": [ { "id": "verbi", "titolo": "Verbi e tempi", "file": "teoria/verbi.json" } ],
+  "lezioni": [ { "id": "L10", "file": "lezioni/L10.json", "titolo": "…", "livello": "A2", "data": "2026-12-04" } ],
+  "lessico": "lessico.json", "verbi": "verbi.json", "risorse": "risorse.json"
 }
 ```
-- L'**ordine** dei moduli nell'indice è l'ordine in cui l'app introduce gli elementi nuovi nel ripasso: le lezioni vanno in ordine cronologico, le integrazioni dopo.
-- A ogni aggiornamento cambia `versione` (data + numero progressivo) e `aggiornato`.
-- Un modulo che non compare nell'indice non viene caricato.
+- L'**ordine delle lezioni** è cronologico ed è l'ordine in cui l'app introduce gli elementi nuovi nel ripasso. Gli esercizi senza lezione entrano dopo.
+- A ogni aggiornamento cambiano `versione` (data + numero progressivo) e `aggiornato`.
 
----
-
-## 2. Il file di un modulo
-
+### Una lezione (`lezioni/L10.json`)
 ```json
-{
-  "id": "L10",
-  "titolo": "Titolo breve in italiano",
-  "tipo": "lezione",
-  "livello": "A2",
-  "fonte": "A2L10 Paolo.pptx",
-  "data": "2026-12-10",
-  "temi": ["tema 1", "tema 2"],
-  "descrizione": "",
-  "teoria": [ … schede … ],
-  "lessico": [ … voci … ],
-  "esercizi": [ … esercizi … ]
-}
+{ "id": "L10", "titolo": "Avverbi e L'Étranger di Camus", "livello": "A2", "fonte": "A2L10 Paolo.pptx", "data": "2026-12-04",
+  "temi": ["avverbi di modo", "letteratura"], "descrizione": "Una o due frasi.",
+  "grammatica": {
+    "spiegata": ["avverbi-tempo", "avverbi-maniera"],
+    "usata": [ { "id": "futur-simple", "esempio": "Je prendrai l'autobus à deux heures" } ] } }
 ```
-- `id`: `L` + numero della lezione per le lezioni A2 (`A2Lxx Paolo.pptx`); `B1L` + numero per quelle B1 (`B1Lxx Paolo.pptx`, es. `B1L2`), perché la numerazione riparte; `INT-nome` per le integrazioni; `SP` è il modulo delle parole sparse.
-- `tipo`: `"lezione"` oppure `"integrazione"`. Le schede di un modulo di integrazione entrano nel ripasso quotidiano solo dopo che lo studente le ha segnate come lette.
-- `livello`: `A1`, `A2`, `B1`… oppure un intervallo come `A1-A2`.
+- `id`: `L` + numero per le lezioni A2 (`A2Lxx Paolo.pptx`); `B1L` + numero per quelle B1 (`B1Lxx Paolo.pptx`), perché la numerazione riparte; `SP` = parole sparse.
+- `spiegata`: schede che la lezione **spiega esplicitamente** (slide di grammatica). Queste schede sono «aperte»: i loro esercizi entrano subito nel ripasso.
+- `usata`: schede che compaiono **nei testi** della lezione senza essere spiegate, con un breve esempio tratto dalla lezione (massimo una riga; mai testi di canzoni). Se la scheda non è spiegata altrove, l'app la mostra «da leggere» e ne aggiunge gli esercizi al ripasso dopo la lettura.
+- Una scheda è aperta se è `spiegata` in almeno una lezione, se lo studente l'ha letta o se ne ha già iniziato gli esercizi.
+
+### Un'area (`teoria/<area>.json`)
+```json
+{ "id": "verbi", "titolo": "Verbi e tempi", "descrizione": "…", "schede": [ … ], "esercizi": [ … ] }
+```
+Le schede sono in **ordine didattico** (non per lezione). Ogni esercizio sta nel file dell'area del suo **primo tag**.
 
 ### 2.1 Schede di teoria
 ```json
@@ -80,22 +82,29 @@ tools/genera_verbi.py  generatore delle coniugazioni
 - Markdown ammesso: `**grassetto**`, `*corsivo*` (si usa per le parole francesi), `~~barrato~~`, elenchi con `- ` a inizio riga, paragrafi separati da una riga vuota.
 - Nelle tabelle, ogni riga deve avere lo stesso numero di celle delle intestazioni.
 - `vedi`: id di altre schede collegate (devono esistere).
-- Prima di creare una scheda, cerca se l'argomento esiste già (anche in un modulo di integrazione). Se esiste, **aggiungi** blocchi o esempi a quella scheda invece di duplicarla.
+- Prima di creare una scheda, cerca se l'argomento esiste già (inventario o `teoria/*.json`). Se esiste, **aggiungi** blocchi o esempi a quella scheda invece di duplicarla.
+- Una scheda nuova va nell'area giusta, nella posizione didattica giusta.
 
-### 2.2 Lessico
+### 2.2 Lessico (`lessico.json`)
 ```json
-{ "id": "v-la-boulangerie", "fr": "la boulangerie", "it": "la panetteria", "cat": "nome", "genere": "f", "livello": "A1", "nota": "facoltativa" }
+{ "id": "v-la-boulangerie", "fr": "la boulangerie", "it": "la panetteria", "cat": "nome", "genere": "f", "livello": "A1",
+  "nota": "facoltativa", "tema": "lavoro", "lezione": "L5", "cerca": "facoltativo" }
 ```
-- `id`: `v-` + francese senza accenti, minuscolo, con trattini. Univoco; se esiste già una voce uguale in un altro modulo, **non duplicarla**.
-- `fr`: con l'articolo per i nomi (`le`, `la`, `l'`, `les`, `un`, `une`). Per i nomi con `l'` o `les` aggiungi il genere tra parentesi: `l'orage (m.)`. Maschile e femminile degli aggettivi si scrivono `paresseux / paresseuse`.
-- `cat`: `nome`, `verbo`, `espressione`, `parola`.
-- `livello`: stima (A1/A2/B1). Per orientarsi si può consultare FLELex (cental.uclouvain.be/flelex), che riporta la frequenza delle parole nei manuali per livello.
-- `nota`: falsi amici, registro, plurali irregolari, costruzioni.
+- `id`: `v-` + francese senza accenti, minuscolo, con trattini. Univoco: se la parola esiste già, **non duplicarla**.
+- `fr`: con l'articolo per i nomi (`le`, `la`, `l'`, `les`, `un`, `une`). Per i nomi con `l'` o `les` aggiungi il genere tra parentesi: `l'orage (m.)`. Maschile e femminile degli aggettivi: `paresseux / paresseuse`.
+- `cat`: `nome`, `verbo`, `parola` (aggettivi, avverbi, parole grammaticali), `espressione`.
+- `tema`: uno dei temi elencati in `temi` all'inizio del file. Se nessuno va bene se ne può aggiungere uno nuovo, ma con parsimonia.
+- `lezione`: la lezione da cui viene la parola (facoltativo).
+- `livello`: stima (A1/A2/B1). Per orientarsi: FLELex (cental.uclouvain.be/flelex).
+- `nota`: solo quando serve **a un italiano**: falsi amici, preposizione diversa, genere diverso, registro, plurale irregolare.
+- `cerca`: la parola da cercare nei dizionari quando la voce è un'espressione (`avoir peur de` → `peur`). Per le parole semplici non serve: l'app toglie articoli, note e femminile.
+- Nella scheda della parola l'app mostra in automatico: le frasi dell'app che la contengono, il ripasso dello studente e due link fissi al **Larousse** (francese-italiano e francese). Non si scrivono definizioni o esempi in più nel lessico: per approfondire ci sono i dizionari.
 - Le parole del lessico diventano automaticamente carte di ripasso (italiano → francese).
 
 ### 2.3 Esercizi
 Campi comuni:
-- `id`: `<id modulo>-<numero a due cifre>` (es. `L10-07`). Si **aggiungono in coda**: mai rinumerare o riusare un id (i progressi dello studente sono legati all'id).
+- `id`: per gli esercizi di una lezione `<id lezione>-<numero>` (es. `L10-07`); per quelli di sola grammatica `G-<argomento>-<numero>` (es. `G-gerondif-03`). Mai rinumerare o riusare un id (i progressi dello studente sono legati all'id). Gli id esistenti con prefisso `INT-…` restano così.
+- `lezione` (facoltativo): la lezione da cui viene l'esercizio. Serve per «Esercizi della lezione».
 - `tipo`: uno dei tipi qui sotto.
 - `tag`: elenco di id di schede di teoria (almeno uno). Servono per aprire la teoria dall'esercizio, per filtrare per argomento e per la padronanza.
 - `spiegazione` (facoltativa, markdown): appare dopo la risposta. Va scritta quando l'errore è prevedibile, soprattutto se nasce dal confronto con l'italiano.
@@ -130,7 +139,7 @@ Esempio:
 ```
 
 ### 2.4 Verbi
-Le coniugazioni non si scrivono a mano: si aggiunge il verbo al dizionario `V` di `tools/genera_verbi.py` (traduzione, ausiliare, participio, presente se irregolare, radice del futuro se irregolare) e a `LESSON` (il modulo in cui compare), poi:
+Le coniugazioni non si scrivono a mano: si aggiunge il verbo al dizionario `V` di `tools/genera_verbi.py` (traduzione, ausiliare, participio, presente se irregolare, radice del futuro se irregolare) e a `LESSON` (la lezione in cui compare), poi:
 ```
 python3 tools/genera_verbi.py prova nouveauverbe   # controlla le forme
 python3 tools/genera_verbi.py                      # riscrive content/verbi.json
@@ -141,7 +150,7 @@ Se il generatore non è disponibile, una voce di `verbi.json` ha questa forma (s
   "t": { "pres": [{ "s": "je", "f": "finis", "alt": [] }, …], "imp": […], "pc": [{ "s": "j'", "f": "ai fini", "alt": [] }, …], "fut": […], "cond": […] } }
 ```
 
-Per ogni verbo l'app crea carte di coniugazione per i tempi la cui scheda di teoria è disponibile. Ogni tempo in `verbi.json` è collegato a una scheda (`presente-er`, `imparfait`, `passe-compose`, `futur-simple`, `condizionale`): per un tempo nuovo (es. il subjonctif) servono la scheda di teoria e la voce in `TEORIA`/`NOMI` del generatore.
+Per ogni verbo l'app crea carte di coniugazione per i tempi la cui scheda di teoria è aperta. Ogni tempo in `verbi.json` è collegato a una scheda (`presente-er`, `imparfait`, `passe-compose`, `futur-simple`, `condizionale`): per un tempo nuovo (es. il subjonctif) servono la scheda di teoria e la voce in `TEORIA`/`NOMI` del generatore.
 
 ### 2.5 Audio (automatico)
 L'audio non si scrive a mano. A ogni modifica di `content/` su `main`, la procedura GitHub **Audio** (`.github/workflows/audio.yml`):
@@ -151,7 +160,7 @@ L'audio non si scrive a mano. A ogni modifica di `content/` su `main`, la proced
 
 Voci: **siwis** (principale, per tutto); **siwis, upmc-0 (donna), upmc-1 (uomo)** alternate per dettati (`ascolta`) e coppie di suoni (`suoni`). L'app usa l'MP3 quando esiste e la voce del dispositivo altrimenti.
 Conseguenze pratiche per chi scrive i contenuti:
-- dopo aver pubblicato un modulo, l'audio arriva da solo in pochi minuti; prima di modificare di nuovo il repository conviene aggiornare la copia locale (`git pull`), perché la procedura aggiunge un commit;
+- dopo aver pubblicato una lezione, l'audio arriva da solo in pochi minuti; prima di modificare di nuovo il repository conviene aggiornare la copia locale (`git pull`), perché la procedura aggiunge un commit;
 - le frasi vengono lette così come sono scritte: punteggiatura e accenti corretti contano anche per la pronuncia;
 - per aggiungere un nuovo tipo di testo da pronunciare si modifica `testiDaLeggere` in `js/testi.js`.
 
@@ -161,22 +170,22 @@ Conseguenze pratiche per chi scrive i contenuti:
 
 Quando lo studente scrive «nuova lezione» o aggiunge un file `A2Lxx Paolo.pptx` o `B1Lxx Paolo.pptx` al progetto:
 
-1. **Leggi** la lezione dal progetto e annota: argomenti di grammatica, lessico, testi, attività e compiti.
-2. **Confronta con l'esistente**: leggi l'inventario (`docs/INVENTARIO.md` nel repository, copiato nel progetto come `claude/app-inventario.md`), che elenca schede, parole, verbi, ultimo id di esercizio di ogni modulo e l'`indice.json` attuale. Non duplicare: se un argomento esiste, arricchisci la scheda esistente; se una parola esiste, non aggiungerla di nuovo.
-3. **Scrivi il modulo** `moduli/Lxx.json`:
-   - schede di teoria per gli argomenti nuovi, sempre con il blocco `italiano`;
-   - tutto il lessico nuovo della lezione, con traduzione e note;
-   - 8–15 esercizi per ogni argomento, di tipi diversi, con frasi **originali** sul tema della lezione (non copiare testi o canzoni delle slide: riscrivi frasi tue);
-   - almeno un dettato (`ascolta`) e, se la lezione ha dei compiti scritti, un esercizio `scrivi` che li riprenda;
-   - esercizi che **riusano il lessico delle lezioni precedenti** e mescolano argomenti già visti (ripasso misto).
-4. **Integrazioni**: se la lezione presuppone argomenti mai spiegati, crea o completa un modulo `INT-…`.
-5. **Verbi**: aggiungi a `tools/genera_verbi.py` i verbi nuovi e rigenera `verbi.json`.
-6. **Aggiorna `indice.json`**: nuovo modulo nella posizione cronologica giusta, nuova `versione`.
-7. **Valida**: `node tools/valida.mjs` deve terminare con `OK`. Poi `python3 tools/inventario.py` per aggiornare l'inventario.
-8. **Audio**: non serve fare nulla, la procedura GitHub lo genera dopo la pubblicazione (vedi 2.5).
-9. **Consegna** i file nuovi o modificati, ricorda allo studente come pubblicarli (vedi README) e aggiorna nel progetto `claude/app-inventario.md`.
+1. **Leggi** la lezione e annota: grammatica spiegata nelle slide, grammatica **usata** nei testi ma non spiegata, lessico, testi, attività e compiti. Anche una lezione «senza grammatica» ne usa sempre: cercala (domande con inversione, gérondif, pronomi, tempi…).
+2. **Confronta con l'esistente** con l'inventario (`docs/INVENTARIO.md`, copiato nel progetto come `claude/app-inventario.md`): schede per area, lezioni, lessico per tema, verbi, ultimo numero di esercizio per prefisso.
+3. **Grammatica**:
+   - argomento già presente → arricchisci la scheda esistente (blocchi, esempi) e aggiungi esercizi;
+   - argomento nuovo → nuova scheda nell'area giusta, sempre con il blocco `italiano`, più 8–10 esercizi `G-…` o `Lxx-…`;
+   - argomento solo usato e non ancora presente → crea comunque la scheda: lo studente la troverà «da leggere».
+4. **Lezione** `lezioni/Lxx.json`: metadati, `spiegata`, `usata` con un esempio breve per ciascuna.
+5. **Lessico**: tutte le parole nuove in `lessico.json`, con `tema`, `lezione` e, per le espressioni, `cerca`. Note solo dove servono a un italiano.
+6. **Esercizi sul tema** della lezione (con `lezione`): frasi **originali** (non copiare testi o canzoni delle slide), almeno un dettato (`ascolta`), un esercizio `scrivi` se la lezione ha compiti scritti, e qualche esercizio che riusa lessico e grammatica delle lezioni precedenti.
+7. **Verbi**: aggiungi a `tools/genera_verbi.py` i verbi nuovi (con la lezione) e rigenera `verbi.json`.
+8. **Indice**: lezione nella posizione cronologica giusta, nuova `versione`.
+9. **Valida** con `node tools/valida.mjs` (deve dire `OK`), poi `python3 tools/inventario.py`.
+10. **Audio**: automatico dopo la pubblicazione (vedi 2.5).
+11. **Pubblica** e aggiorna nel progetto `claude/app-inventario.md` (e queste linee guida, se cambiano).
 
-**Dove trovare i file.** Il codice e i contenuti stanno nel repository GitHub **`smokingweb/croissant`** (pubblico), pubblicato con GitHub Pages su https://smokingweb.github.io/croissant/. Decisione dello studente: gli aggiornamenti si pubblicano **direttamente su `main`** (niente pull request), dopo validazione e test; a ogni modifica si aggiorna la `VERSION` in `sw.js` e si mandano allo studente le schermate dei casi cambiati. Se il repository è pubblico (o se GitHub è collegato), clonalo per lavorare sui file reali e lanciare validatore e generatori. Se non è raggiungibile, lavora dall'inventario e da queste linee guida, chiedi allo studente di allegare i file che servono (es. `indice.json`) e consegna i JSON completi.
+**Dove trovare i file.** Il codice e i contenuti stanno nel repository GitHub **`smokingweb/croissant`** (pubblico), pubblicato con GitHub Pages su https://smokingweb.github.io/croissant/. Decisione dello studente: gli aggiornamenti si pubblicano **direttamente su `main`** (niente pull request), dopo validazione e test; a ogni modifica si aggiorna la `VERSION` in `sw.js` e si mandano allo studente le schermate dei casi cambiati. Clona il repository per lavorare sui file reali e lanciare validatore e generatori. Se non è raggiungibile, lavora dall'inventario e da queste linee guida, chiedi allo studente di allegare i file che servono e consegna i JSON completi.
 
 ### Segnalazioni dallo studente
 Lo studente può incollare le «segnalazioni» raccolte nell'app (formato `- [ex:L1-07] testo`). Per ognuna: trova l'esercizio per id, correggilo (di solito aggiungendo una risposta accettata o chiarendo la consegna) senza cambiare l'id, rivalida e consegna.

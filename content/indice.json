@@ -1,136 +1,135 @@
 {
  "versione": "2026-12-04.1",
  "aggiornato": "2026-12-04",
- "moduli": [
+ "aree": [
+  {
+   "id": "verbi",
+   "titolo": "Verbi e tempi",
+   "file": "teoria/verbi.json"
+  },
+  {
+   "id": "pronomi",
+   "titolo": "Pronomi",
+   "file": "teoria/pronomi.json"
+  },
+  {
+   "id": "nomi",
+   "titolo": "Articoli, nomi e aggettivi",
+   "file": "teoria/nomi.json"
+  },
+  {
+   "id": "avverbi",
+   "titolo": "Avverbi, quantità e confronti",
+   "file": "teoria/avverbi.json"
+  },
+  {
+   "id": "frase",
+   "titolo": "Costruire la frase",
+   "file": "teoria/frase.json"
+  },
+  {
+   "id": "comunicare",
+   "titolo": "Comunicare",
+   "file": "teoria/comunicare.json"
+  },
+  {
+   "id": "pronuncia",
+   "titolo": "Pronuncia",
+   "file": "teoria/pronuncia.json"
+  },
+  {
+   "id": "falsi-amici",
+   "titolo": "Falsi amici",
+   "file": "teoria/falsi-amici.json"
+  }
+ ],
+ "lezioni": [
   {
    "id": "L0",
-   "file": "moduli/L0.json",
+   "file": "lezioni/L0.json",
    "titolo": "Presente, qualità e cibo",
-   "tipo": "lezione",
    "livello": "A1-A2",
    "data": "2026-10-12"
   },
   {
    "id": "L1",
-   "file": "moduli/L1.json",
+   "file": "lezioni/L1.json",
    "titolo": "Imparfait e passé composé",
-   "tipo": "lezione",
    "livello": "A2",
    "data": "2026-10-12"
   },
   {
    "id": "L2",
-   "file": "moduli/L2.json",
+   "file": "lezioni/L2.json",
    "titolo": "Le emozioni",
-   "tipo": "lezione",
    "livello": "A2",
    "data": "2026-10-20"
   },
   {
    "id": "L3",
-   "file": "moduli/L3.json",
+   "file": "lezioni/L3.json",
    "titolo": "Il futuro e la tecnologia",
-   "tipo": "lezione",
    "livello": "A2",
    "data": "2026-10-20"
   },
   {
    "id": "L5",
-   "file": "moduli/L5.json",
+   "file": "lezioni/L5.json",
    "titolo": "Negazione e avverbi di tempo",
-   "tipo": "lezione",
    "livello": "A2",
    "data": "2026-10-27"
   },
   {
    "id": "L6",
-   "file": "moduli/L6.json",
+   "file": "lezioni/L6.json",
    "titolo": "Quantità e confronti",
-   "tipo": "lezione",
    "livello": "A2",
    "data": "2026-10-30"
   },
   {
    "id": "L8",
-   "file": "moduli/L8.json",
+   "file": "lezioni/L8.json",
    "titolo": "Meteo, stagioni e sensi",
-   "tipo": "lezione",
    "livello": "A2",
    "data": "2026-11-18"
   },
   {
    "id": "L9",
-   "file": "moduli/L9.json",
+   "file": "lezioni/L9.json",
    "titolo": "Semi-ausiliari e dati personali",
-   "tipo": "lezione",
    "livello": "A2",
    "data": "2026-11-18"
   },
   {
+   "id": "L10",
+   "file": "lezioni/L10.json",
+   "titolo": "Avverbi e L'Étranger di Camus",
+   "livello": "A2",
+   "data": "2026-12-04"
+  },
+  {
+   "id": "L11",
+   "file": "lezioni/L11.json",
+   "titolo": "Diritti e libertà; pronomi tonici, COD e COI",
+   "livello": "A2",
+   "data": "2026-12-04"
+  },
+  {
    "id": "SP",
-   "file": "moduli/SP.json",
+   "file": "lezioni/SP.json",
    "titolo": "Parole sparse: giocare, suonare, possessivi",
-   "tipo": "lezione",
    "livello": "A1-A2",
    "data": "2026-10-20"
   },
   {
    "id": "B1L2",
-   "file": "moduli/B1L2.json",
+   "file": "lezioni/B1L2.json",
    "titolo": "Regole, infrazioni e fatti di cronaca",
-   "tipo": "lezione",
    "livello": "B1",
-   "data": "2026-12-03"
-  },
-  {
-   "id": "INT-verbi",
-   "file": "moduli/INT-verbi.json",
-   "titolo": "Integrazione A2: verbi",
-   "tipo": "integrazione",
-   "livello": "A2",
-   "data": "2026-12-03"
-  },
-  {
-   "id": "INT-pronomi",
-   "file": "moduli/INT-pronomi.json",
-   "titolo": "Integrazione A2: pronomi",
-   "tipo": "integrazione",
-   "livello": "A2",
-   "data": "2026-12-03"
-  },
-  {
-   "id": "INT-articoli",
-   "file": "moduli/INT-articoli.json",
-   "titolo": "Integrazione A2: articoli partitivi",
-   "tipo": "integrazione",
-   "livello": "A1-A2",
-   "data": "2026-12-03"
-  },
-  {
-   "id": "INT-luoghi",
-   "file": "moduli/INT-luoghi.json",
-   "titolo": "Integrazione A2: preposizioni di luogo",
-   "tipo": "integrazione",
-   "livello": "A1-A2",
-   "data": "2026-12-03"
-  },
-  {
-   "id": "INT-suoni",
-   "file": "moduli/INT-suoni.json",
-   "titolo": "Integrazione: pronuncia per italiani",
-   "tipo": "integrazione",
-   "livello": "A1-A2",
-   "data": "2026-12-03"
-  },
-  {
-   "id": "INT-falsi",
-   "file": "moduli/INT-falsi.json",
-   "titolo": "Integrazione: falsi amici italiano-francese",
-   "tipo": "integrazione",
-   "livello": "A2",
    "data": "2026-12-03"
   }
  ],
+ "lessico": "lessico.json",
  "verbi": "verbi.json",
  "risorse": "risorse.json"
 }

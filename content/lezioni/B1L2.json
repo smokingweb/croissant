@@ -1,0 +1,40 @@
+{
+ "id": "B1L2",
+ "titolo": "Regole, infrazioni e fatti di cronaca",
+ "livello": "B1",
+ "fonte": "B1L2 Paolo.pptx",
+ "data": "2026-12-03",
+ "temi": [
+  "fatti di cronaca",
+  "furto e denuncia",
+  "forma passiva",
+  "obbligo, permesso e consiglio",
+  "codice della strada"
+ ],
+ "descrizione": "Due fatti di cronaca insoliti (i formaggi rubati in Alvernia, il ladro incastrato nella vetrina), il lessico del furto e della denuncia, il passivo, le regole e le infrazioni stradali.",
+ "grammatica": {
+  "spiegata": [
+   "fatti-di-cronaca",
+   "regole-obbligo",
+   "infrazioni-strada"
+  ],
+  "usata": [
+   {
+    "id": "forma-passiva",
+    "esempio": "Entre 650 et 700 Saint-Nectaire ont été dérobés"
+   },
+   {
+    "id": "semi-ausiliari",
+    "esempio": "le cambrioleur a dû être dégagé par les pompiers"
+   },
+   {
+    "id": "domande",
+    "esempio": "Pourquoi ce fait divers est-il insolite ?"
+   },
+   {
+    "id": "condizionale",
+    "esempio": "Il faudrait…, il vaudrait mieux…"
+   }
+  ]
+ }
+}

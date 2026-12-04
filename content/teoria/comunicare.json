@@ -1,0 +1,2175 @@
+{
+ "id": "comunicare",
+ "titolo": "Comunicare",
+ "descrizione": "Espressioni e lessico per parlare di un tema: emozioni, tempo, regole, cronaca…",
+ "schede": [
+  {
+   "id": "contrari-prefissi",
+   "titolo": "Qualità, difetti e contrari",
+   "sommario": "Contrari con in-/im-, mal-, anti-; femminile di -eux in -euse.",
+   "livello": "A2",
+   "blocchi": [
+    {
+     "t": "testo",
+     "md": "Molti aggettivi formano il contrario con un **prefisso**:\n- **in- / im-**: patient → *impatient*\n- **mal-**: honnête → *malhonnête*, adroit → *maladroit*\n- **anti-**: sympathique → *antipathique*"
+    },
+    {
+     "t": "italiano",
+     "md": "L'italiano usa spesso **dis-** dove il francese usa **mal-**: *disonesto* = *malhonnête*. *Maladroit* = maldestro, goffo."
+    },
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "Maschile",
+      "Femminile",
+      "Italiano"
+     ],
+     "righe": [
+      [
+       "paresseux",
+       "paresseuse",
+       "pigro/a"
+      ],
+      [
+       "généreux",
+       "généreuse",
+       "generoso/a"
+      ],
+      [
+       "ponctuel",
+       "ponctuelle",
+       "puntuale"
+      ],
+      [
+       "patient",
+       "patiente",
+       "paziente"
+      ],
+      [
+       "réservé",
+       "réservée",
+       "riservato/a"
+      ]
+     ]
+    },
+    {
+     "t": "attenzione",
+     "md": "Gli aggettivi in **-eux** fanno il femminile in **-euse**; in **-el** raddoppiano la *l*: *ponctuelle*."
+    }
+   ],
+   "vedi": []
+  },
+  {
+   "id": "espressioni-avoir",
+   "titolo": "Espressioni con avoir",
+   "sommario": "avoir peur, honte, faim, froid, X ans, mal à…: quasi tutte come in italiano.",
+   "livello": "A2",
+   "blocchi": [
+    {
+     "t": "testo",
+     "md": "Molte sensazioni si esprimono con **avoir + nome**, senza articolo."
+    },
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "Francese",
+      "Italiano"
+     ],
+     "righe": [
+      [
+       "avoir peur (de)",
+       "avere paura (di)"
+      ],
+      [
+       "avoir honte (de)",
+       "vergognarsi (di)"
+      ],
+      [
+       "avoir faim / soif",
+       "avere fame / sete"
+      ],
+      [
+       "avoir froid / chaud",
+       "avere freddo / caldo"
+      ],
+      [
+       "avoir trente ans",
+       "avere trent'anni"
+      ],
+      [
+       "avoir envie de",
+       "avere voglia di"
+      ],
+      [
+       "avoir besoin de",
+       "avere bisogno di"
+      ],
+      [
+       "avoir raison / tort",
+       "avere ragione / torto"
+      ],
+      [
+       "avoir mal à la tête",
+       "avere mal di testa"
+      ],
+      [
+       "avoir la flemme (fam.)",
+       "non avere voglia"
+      ]
+     ]
+    },
+    {
+     "t": "italiano",
+     "md": "Quasi identico all'italiano. Le eccezioni da ricordare:\n- *avoir honte* = **vergognarsi** (in italiano è un verbo riflessivo)\n- *avoir mal **à** la tête* = mal **di** testa (preposizione *à*)"
+    },
+    {
+     "t": "esempi",
+     "voci": [
+      {
+       "fr": "J'ai peur des araignées.",
+       "it": "Ho paura dei ragni."
+      },
+      {
+       "fr": "Il a honte de sa réaction.",
+       "it": "Si vergogna della sua reazione."
+      }
+     ]
+    }
+   ],
+   "vedi": [
+    "emozioni"
+   ]
+  },
+  {
+   "id": "emozioni",
+   "titolo": "Esprimere le emozioni",
+   "sommario": "Verbi pronominali (s'énerver, s'ennuyer…), être + aggettivo, espressioni figurate e linguaggio SMS.",
+   "livello": "A2",
+   "blocchi": [
+    {
+     "t": "testo",
+     "md": "Tre modi di esprimere un'emozione:\n- **être + aggettivo**: *je suis content, fatigué, énervé*\n- **verbo pronominale**: *s'énerver, se vexer, s'ennuyer, s'amuser*\n- **espressione figurata**: *fondre en larmes, avoir un fou rire*"
+    },
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "Espressione",
+      "Equivalente italiano"
+     ],
+     "righe": [
+      [
+       "avoir la moutarde qui monte au nez",
+       "sentirsi salire la rabbia"
+      ],
+      [
+       "fondre en larmes",
+       "scoppiare in lacrime"
+      ],
+      [
+       "avoir un fou rire",
+       "avere la ridarella"
+      ],
+      [
+       "rire à gorge déployée",
+       "ridere a crepapelle"
+      ],
+      [
+       "avoir froid dans le dos",
+       "avere i brividi (di paura)"
+      ],
+      [
+       "ne plus savoir où se mettre",
+       "non sapere dove nascondersi"
+      ],
+      [
+       "sourire de toutes ses dents",
+       "sorridere a trentadue denti"
+      ]
+     ]
+    },
+    {
+     "t": "italiano",
+     "md": "*Fatigué* = stanco (non «faticoso», che è *fatigant*). *Ennuyé* può voler dire annoiato ma anche **infastidito, in imbarazzo**."
+    },
+    {
+     "t": "testo",
+     "md": "**Linguaggio SMS**: *cc* = coucou, *cv* = ça va, *mdr* = mort de rire, *dsl* = désolé, *jsp* = je sais pas, *jtm* = je t'aime, *trql* = tranquille."
+    }
+   ],
+   "vedi": [
+    "espressioni-avoir",
+    "pronominali"
+   ]
+  },
+  {
+   "id": "meteo",
+   "titolo": "Parlare del tempo e delle stagioni",
+   "sommario": "il fait beau/froid; il pleut, il neige; il y a du vent; au printemps, en été.",
+   "livello": "A1",
+   "blocchi": [
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "Francese",
+      "Italiano"
+     ],
+     "righe": [
+      [
+       "il fait beau / chaud / froid",
+       "fa bello / caldo / freddo"
+      ],
+      [
+       "il pleut / il neige",
+       "piove / nevica"
+      ],
+      [
+       "il y a du soleil / du vent / du brouillard",
+       "c'è il sole / vento / nebbia"
+      ],
+      [
+       "il y a de l'orage",
+       "c'è un temporale"
+      ],
+      [
+       "le ciel est nuageux / ensoleillé",
+       "il cielo è nuvoloso / soleggiato"
+      ]
+     ]
+    },
+    {
+     "t": "italiano",
+     "md": "*Il fait froid* = *fa freddo*: stesso verbo dell'italiano. Ma il francese vuole sempre il soggetto impersonale **il**: *il pleut* (piove).\n\nCon *il y a* si usa il **partitivo**: *il y a **du** vent* (c'è vento)."
+    },
+    {
+     "t": "testo",
+     "md": "**Stagioni**: **au** printemps, **en** été, **en** automne, **en** hiver. *Au* davanti a consonante, *en* davanti a vocale."
+    }
+   ],
+   "vedi": [
+    "sensi",
+    "partitivi"
+   ]
+  },
+  {
+   "id": "sensi",
+   "titolo": "I cinque sensi: sentir, entendre, écouter",
+   "sommario": "entendre = udire; sentir = odorare/percepire; écouter = ascoltare; voir/regarder.",
+   "livello": "A2",
+   "blocchi": [
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "Senso",
+      "Verbi",
+      "Parole"
+     ],
+     "righe": [
+      [
+       "l'ouïe (udito)",
+       "entendre, écouter",
+       "le bruit, la voix, le son"
+      ],
+      [
+       "la vue (vista)",
+       "voir, regarder, observer, apercevoir",
+       "la couleur, la forme, sombre, clair"
+      ],
+      [
+       "le toucher (tatto)",
+       "toucher",
+       "la peau, lisse, tiède, froid"
+      ],
+      [
+       "le goût (gusto)",
+       "goûter, déguster",
+       "sucré, salé, amer, fade, piquant"
+      ],
+      [
+       "l'odorat (olfatto)",
+       "sentir, puer",
+       "le parfum, l'odeur"
+      ]
+     ]
+    },
+    {
+     "t": "italiano",
+     "md": "L'italiano **sentire** copre udito e olfatto; il francese li separa:\n- *j'**entends** la musique* = sento la musica\n- *je **sens** le parfum* = sento il profumo\n- *ça **sent** bon* = ha un buon odore · *ça **pue*** = puzza\n\n*Entendre* non vuol dire «intendere» (= *comprendre, avoir l'intention*)."
+    }
+   ],
+   "vedi": [
+    "falsi-amici"
+   ]
+  },
+  {
+   "id": "jouer-a-de",
+   "titolo": "Jouer à / jouer de",
+   "sommario": "jouer à + gioco o sport (giocare); jouer de + strumento (suonare).",
+   "livello": "A1",
+   "blocchi": [
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "Costruzione",
+      "Esempio",
+      "Italiano"
+     ],
+     "righe": [
+      [
+       "jouer à + gioco/sport",
+       "jouer au football, aux jeux vidéo, à la balle",
+       "giocare a calcio, ai videogiochi, a palla"
+      ],
+      [
+       "jouer de + strumento",
+       "jouer du piano, de la guitare, des maracas",
+       "suonare il pianoforte, la chitarra, le maracas"
+      ]
+     ]
+    },
+    {
+     "t": "testo",
+     "md": "Preposizioni articolate: **à + le = au**, **à + les = aux**; **de + le = du**, **de + les = des**."
+    },
+    {
+     "t": "italiano",
+     "md": "L'italiano usa due verbi diversi (*giocare* / *suonare*); il francese usa sempre **jouer**, cambiando la preposizione."
+    }
+   ],
+   "vedi": []
+  },
+  {
+   "id": "diritti",
+   "titolo": "Parlare di diritti e libertà",
+   "livello": "A2-B1",
+   "sommario": "Le parole dei diritti fondamentali e i verbi con preposizione: dépendre de, nuire à, s'intéresser à, abuser de, bénéficier de, échapper à.",
+   "blocchi": [
+    {
+     "t": "testo",
+     "md": "Per parlare di un diritto: *la liberté d'expression, d'opinion, de religion*; *le droit au logement, au travail*; *les droits des femmes, des enfants, des migrants, des personnes handicapées*.\n\nPer argomentare: *Je voudrais parler de…*; *Il est fondamental de* + infinito; *On n'en parle pas souvent parce que…*; *Il faut / il faudrait* + infinito."
+    },
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "Francese",
+      "Italiano",
+      "Esempio"
+     ],
+     "righe": [
+      [
+       "dépendre **de**",
+       "dipendere **da**",
+       "*Ça dépend de toi.*"
+      ],
+      [
+       "nuire **à**",
+       "nuocere **a**",
+       "*Cette loi nuit aux migrants.*"
+      ],
+      [
+       "bénéficier **de**",
+       "beneficiare **di**",
+       "*Bénéficier de la liberté d'expression.*"
+      ],
+      [
+       "s'intéresser **à**",
+       "interessarsi **di / a**",
+       "*Je m'intéresse à la politique.*"
+      ],
+      [
+       "abuser **de**",
+       "abusare **di**",
+       "*Abuser de son pouvoir.*"
+      ],
+      [
+       "s'assurer **de**",
+       "assicurarsi **di**",
+       "*S'assurer du respect des droits.*"
+      ],
+      [
+       "échapper **à**",
+       "sfuggire **a**",
+       "*Échapper à la censure.*"
+      ],
+      [
+       "fuir (+ COD)",
+       "fuggire **da**",
+       "*Fuir la guerre.*"
+      ],
+      [
+       "interdire / autoriser qc **à** qn",
+       "vietare / permettere qc **a** qn",
+       "*On interdit aux enfants de travailler.*"
+      ]
+     ]
+    },
+    {
+     "t": "italiano",
+     "md": "Quasi tutti i verbi hanno la stessa preposizione dell'italiano. Le differenze da ricordare: *dépendre **de*** = dipendere **da**; *fuir la guerre* senza preposizione = fuggire **dalla** guerra.\n\nCon *à* e *de* le preposizioni si contraggono con l'articolo: *nuire **aux** migrants, s'assurer **du** respect*.\n\nIl pronome cambia con la preposizione: *de* + cosa → **en** (*on en parle*); *à* + cosa → **y** (*je m'y intéresse*); *à* + persona → **lui / leur** (*ça leur nuit*)."
+    },
+    {
+     "t": "esempi",
+     "voci": [
+      {
+       "fr": "Tout individu a droit à la liberté d'opinion et d'expression.",
+       "it": "Ogni individuo ha diritto alla libertà di opinione e di espressione."
+      },
+      {
+       "fr": "Il est fondamental de protéger ce droit.",
+       "it": "È fondamentale proteggere questo diritto."
+      },
+      {
+       "fr": "On n'en parle pas souvent parce que c'est un sujet délicat.",
+       "it": "Non se ne parla spesso perché è un argomento delicato."
+      }
+     ]
+    }
+   ],
+   "vedi": [
+    "y-en",
+    "coi",
+    "preposizioni-articolate"
+   ]
+  },
+  {
+   "id": "regole-obbligo",
+   "titolo": "Regole: obbligo, permesso e consiglio",
+   "sommario": "Il est obligatoire/permis/interdit DE + infinito; il faut e il vaut mieux SENZA de; il condizionale rende il consiglio più gentile.",
+   "livello": "B1",
+   "blocchi": [
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "Francese",
+      "Italiano",
+      "Costruzione"
+     ],
+     "righe": [
+      [
+       "il est obligatoire de",
+       "è obbligatorio",
+       "**de** + infinito"
+      ],
+      [
+       "il est permis de",
+       "è permesso",
+       "**de** + infinito"
+      ],
+      [
+       "il est interdit de",
+       "è vietato",
+       "**de** + infinito"
+      ],
+      [
+       "il est (serait) nécessaire de",
+       "è (sarebbe) necessario",
+       "**de** + infinito"
+      ],
+      [
+       "il est (serait) préférable de",
+       "è (sarebbe) preferibile",
+       "**de** + infinito"
+      ],
+      [
+       "il est (serait) dommage de",
+       "è (sarebbe) un peccato",
+       "**de** + infinito"
+      ],
+      [
+       "il faut (faudrait)",
+       "bisogna (bisognerebbe)",
+       "infinito senza preposizione"
+      ],
+      [
+       "il vaut (vaudrait) mieux",
+       "è (sarebbe) meglio",
+       "infinito senza preposizione"
+      ],
+      [
+       "tu dois / tu peux",
+       "devi / puoi",
+       "infinito senza preposizione"
+      ]
+     ]
+    },
+    {
+     "t": "testo",
+     "md": "Con il **condizionale** la regola diventa un consiglio gentile: *il faudrait*, *il vaudrait mieux*, *il serait préférable de*.\n\n**Negazione dell'infinito**: *ne pas* va tutto **davanti** all'infinito: *il vaut mieux **ne pas** arriver en retard*."
+    },
+    {
+     "t": "esempi",
+     "voci": [
+      {
+       "fr": "Il est obligatoire de réserver le terrain.",
+       "it": "È obbligatorio prenotare il campo."
+      },
+      {
+       "fr": "Il vaudrait mieux arriver dix minutes en avance.",
+       "it": "Sarebbe meglio arrivare dieci minuti prima."
+      },
+      {
+       "fr": "Il ne faut pas fumer dans le club.",
+       "it": "Non si deve fumare nel club."
+      },
+      {
+       "fr": "Il n'est pas nécessaire d'apporter des balles.",
+       "it": "Non c'è bisogno di portare le palline."
+      }
+     ]
+    },
+    {
+     "t": "italiano",
+     "md": "- Dopo **il est + aggettivo** il francese vuole **de**, l'italiano no: *il est obligatoire **de** se présenter* = è obbligatorio presentarsi. Davanti a vocale: *d'* (*il est permis d'inviter*).\n- *il faut* e *il vaut mieux* invece vanno **senza** preposizione, come «bisogna» e «è meglio».\n- La negazione con l'infinito si comporta come in italiano: «è meglio **non** arrivare» = *il vaut mieux **ne pas** arriver*."
+    },
+    {
+     "t": "attenzione",
+     "md": "*Il ne faut pas* esprime un **divieto** («non si deve»), non «non è necessario». Per dire «non c'è bisogno» si usa *il n'est pas nécessaire de* (o, nel parlato, *pas besoin de*)."
+    }
+   ],
+   "vedi": [
+    "semi-ausiliari",
+    "condizionale",
+    "negazione"
+   ]
+  },
+  {
+   "id": "fatti-di-cronaca",
+   "titolo": "Raccontare un fatto di cronaca",
+   "sommario": "Le parole del furto e della denuncia, e lo schema di un articolo: dove, quando, cosa, chi ha chiamato, danno.",
+   "livello": "B1",
+   "blocchi": [
+    {
+     "t": "testo",
+     "md": "Un **fait divers** è una notizia di cronaca: furti, incidenti, fatti strani (*insolites*). L'articolo segue quasi sempre lo stesso schema:\n\n- **dove e quando**: *à Mauléon, dans la nuit de mercredi à jeudi*\n- **cosa è successo**: *un cambriolage, un vol avec effraction*\n- **cosa è stato rubato**: *ils ont dérobé 700 fromages*\n- **chi ha avvisato le forze dell'ordine**: *un voisin a alerté les gendarmes*\n- **la denuncia e il danno**: *la victime a déposé plainte ; le préjudice est estimé à 4 000 euros*\n\nI fatti si raccontano al **passé composé**, lo sfondo e le descrizioni all'**imparfait**; il danno si dà spesso con il **passivo** (*est estimé à*)."
+    },
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "Francese",
+      "Italiano"
+     ],
+     "righe": [
+      [
+       "un cambriolage",
+       "un furto in casa o in negozio"
+      ],
+      [
+       "un vol avec effraction",
+       "un furto con scasso"
+      ],
+      [
+       "voler / dérober",
+       "rubare / sottrarre"
+      ],
+      [
+       "la gendarmerie, les gendarmes",
+       "≈ i Carabinieri"
+      ],
+      [
+       "déposer (porter) plainte",
+       "sporgere denuncia"
+      ],
+      [
+       "un préjudice",
+       "un danno"
+      ],
+      [
+       "les dégâts",
+       "i danni materiali"
+      ],
+      [
+       "aux dires de",
+       "a detta di"
+      ]
+     ]
+    },
+    {
+     "t": "esempi",
+     "voci": [
+      {
+       "fr": "Le cambriolage a eu lieu dans la nuit de samedi à dimanche.",
+       "it": "Il furto è avvenuto nella notte tra sabato e domenica."
+      },
+      {
+       "fr": "Les voleurs sont entrés par effraction.",
+       "it": "I ladri sono entrati forzando porte o finestre."
+      },
+      {
+       "fr": "Le commerçant a déposé plainte à la gendarmerie.",
+       "it": "Il commerciante ha sporto denuncia in gendarmeria."
+      },
+      {
+       "fr": "Le préjudice est estimé à 2 000 euros.",
+       "it": "Il danno è stimato in 2.000 euro."
+      }
+     ]
+    },
+    {
+     "t": "italiano",
+     "md": "- *la gendarmerie* è un corpo **militare**, come i nostri Carabinieri.\n- *déposer plainte* = **sporgere denuncia**: *plainte* non c'entra con «piangere».\n- *un préjudice* = **un danno**. Il «pregiudizio» italiano è *un préjugé*.\n- *dans la nuit de lundi à mardi*: in francese **de... à**, in italiano «tra... e».\n- *estimé **à** 4 000 euros*: in italiano diciamo «stimato **in**»."
+    },
+    {
+     "t": "attenzione",
+     "md": "*voler* vuol dire sia **rubare** sia **volare**, e *un vol* sia **furto** sia **volo**. Decide il contesto: *un vol de bijoux* (furto di gioielli), *un vol pour Paris* (volo per Parigi)."
+    }
+   ],
+   "vedi": [
+    "imparfait-vs-pc",
+    "forma-passiva",
+    "falsi-amici"
+   ]
+  },
+  {
+   "id": "infrazioni-strada",
+   "titolo": "La strada: guida e infrazioni",
+   "sommario": "I verbi della guida e le infrazioni più comuni al codice della strada.",
+   "livello": "B1",
+   "blocchi": [
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "Guidare",
+      "Italiano"
+     ],
+     "righe": [
+      [
+       "conduire",
+       "guidare"
+      ],
+      [
+       "démarrer",
+       "mettere in moto, partire"
+      ],
+      [
+       "accélérer",
+       "accelerare"
+      ],
+      [
+       "freiner",
+       "frenare"
+      ],
+      [
+       "dépasser",
+       "sorpassare"
+      ],
+      [
+       "stationner / se garer",
+       "sostare / parcheggiare"
+      ]
+     ]
+    },
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "Infrazione",
+      "Italiano"
+     ],
+     "righe": [
+      [
+       "commettre une infraction",
+       "commettere un'infrazione"
+      ],
+      [
+       "griller un feu (rouge)",
+       "passare col rosso"
+      ],
+      [
+       "un excès de vitesse",
+       "un eccesso di velocità"
+      ],
+      [
+       "ne pas mettre le clignotant",
+       "non mettere la freccia"
+      ],
+      [
+       "conduire sans permis",
+       "guidare senza patente"
+      ],
+      [
+       "traverser quand le bonhomme est rouge",
+       "attraversare con l'omino rosso"
+      ],
+      [
+       "ne pas payer le péage",
+       "non pagare il pedaggio"
+      ]
+     ]
+    },
+    {
+     "t": "italiano",
+     "md": "- *le passage piéton* è **singolare**, «le strisce pedonali» sono plurali.\n- *le permis* (da solo) = **la patente**; il «permesso» di fare qualcosa è *la permission*.\n- *commettre* si coniuga come *mettre*: *j'ai **commis** une infraction* = ho commesso un'infrazione.\n- *le feu* = il **semaforo** (e anche il fuoco): *le feu est rouge* = il semaforo è rosso."
+    },
+    {
+     "t": "esempi",
+     "voci": [
+      {
+       "fr": "Il a grillé un feu rouge.",
+       "it": "È passato col rosso."
+      },
+      {
+       "fr": "Avant de tourner, il faut mettre le clignotant.",
+       "it": "Prima di girare bisogna mettere la freccia."
+      }
+     ]
+    }
+   ],
+   "vedi": [
+    "regole-obbligo"
+   ]
+  }
+ ],
+ "esercizi": [
+  {
+   "tipo": "completa",
+   "tag": [
+    "contrari-prefissi"
+   ],
+   "testo": "Il n'est pas honnête, il est ___.",
+   "risposte": [
+    "malhonnête"
+   ],
+   "aiuto": "Prefisso mal-.",
+   "spiegazione": "Italiano *disonesto* = francese *malhonnête*.",
+   "id": "L0-11",
+   "lezione": "L0"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "contrari-prefissi"
+   ],
+   "testo": "Elle n'est pas patiente, elle est ___.",
+   "risposte": [
+    "impatiente"
+   ],
+   "aiuto": "Prefisso im- e accordo al femminile.",
+   "id": "L0-12",
+   "lezione": "L0"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "contrari-prefissi"
+   ],
+   "testo": "Il arrive toujours en retard : il est…",
+   "opzioni": [
+    "ponctuel",
+    "retardataire",
+    "expérimenté"
+   ],
+   "risposte": [
+    "retardataire"
+   ],
+   "id": "L0-13",
+   "lezione": "L0"
+  },
+  {
+   "tipo": "abbina",
+   "tag": [
+    "contrari-prefissi"
+   ],
+   "consegna": "Abbina ogni parola alla traduzione.",
+   "coppie": [
+    [
+     "paresseux",
+     "pigro"
+    ],
+    [
+     "ponctuel",
+     "puntuale"
+    ],
+    [
+     "maladroit",
+     "maldestro"
+    ],
+    [
+     "généreux",
+     "generoso"
+    ],
+    [
+     "réservé",
+     "riservato"
+    ]
+   ],
+   "id": "L0-14",
+   "lezione": "L0"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "espressioni-avoir"
+   ],
+   "testo": "J'ai ___ des araignées.",
+   "risposte": [
+    "peur"
+   ],
+   "aiuto": "avoir … de",
+   "it": "Ho paura dei ragni.",
+   "id": "L2-01",
+   "lezione": "L2"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "espressioni-avoir"
+   ],
+   "testo": "Il a ___ de sa réaction.",
+   "risposte": [
+    "honte"
+   ],
+   "aiuto": "In italiano: si vergogna.",
+   "it": "Si vergogna della sua reazione.",
+   "id": "L2-02",
+   "lezione": "L2"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "espressioni-avoir"
+   ],
+   "testo": "Ho mal di testa.",
+   "opzioni": [
+    "J'ai mal à la tête.",
+    "J'ai mal de tête.",
+    "Je suis mal à la tête."
+   ],
+   "risposte": [
+    "J'ai mal à la tête."
+   ],
+   "spiegazione": "In francese: *avoir mal **à***.",
+   "id": "L2-03",
+   "lezione": "L2"
+  },
+  {
+   "tipo": "traduci",
+   "tag": [
+    "espressioni-avoir"
+   ],
+   "testo": "Ho trent'anni.",
+   "risposte": [
+    "J'ai trente ans."
+   ],
+   "spiegazione": "L'età si esprime con *avoir*, come in italiano.",
+   "id": "L2-04",
+   "lezione": "L2"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "emozioni"
+   ],
+   "testo": "Quand il a appris la nouvelle, il a fondu en ___.",
+   "risposte": [
+    "larmes"
+   ],
+   "spiegazione": "*fondre en larmes* = scoppiare in lacrime.",
+   "id": "L2-05",
+   "lezione": "L2"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "emozioni"
+   ],
+   "testo": "« Je ne sais plus où me mettre » significa…",
+   "opzioni": [
+    "sono molto imbarazzato",
+    "mi sono perso",
+    "sono stanchissimo"
+   ],
+   "risposte": [
+    "sono molto imbarazzato"
+   ],
+   "id": "L2-06",
+   "lezione": "L2"
+  },
+  {
+   "tipo": "abbina",
+   "tag": [
+    "emozioni"
+   ],
+   "consegna": "Abbina ogni parola alla traduzione.",
+   "coppie": [
+    [
+     "la colère",
+     "la rabbia"
+    ],
+    [
+     "la honte",
+     "la vergogna"
+    ],
+    [
+     "la peur",
+     "la paura"
+    ],
+    [
+     "le dégoût",
+     "il disgusto"
+    ],
+    [
+     "la joie",
+     "la gioia"
+    ]
+   ],
+   "id": "L2-07",
+   "lezione": "L2"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "emozioni",
+    "pronominali"
+   ],
+   "testo": "Ce film est trop long, je m'___ (s'ennuyer).",
+   "risposte": [
+    "ennuie"
+   ],
+   "aiuto": "-uyer: y diventa i davanti a desinenza muta.",
+   "it": "Questo film è troppo lungo, mi annoio.",
+   "id": "L2-08",
+   "lezione": "L2"
+  },
+  {
+   "tipo": "traduci",
+   "tag": [
+    "emozioni",
+    "passe-compose"
+   ],
+   "testo": "Mi sono arrabbiato.",
+   "risposte": [
+    "Je me suis énervé.",
+    "Je me suis énervée.",
+    "Je me suis mis en colère.",
+    "Je me suis mise en colère."
+   ],
+   "id": "L2-09",
+   "lezione": "L2"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "emozioni"
+   ],
+   "testo": "« Mdr » negli SMS significa…",
+   "opzioni": [
+    "mort de rire",
+    "merci de rien",
+    "mardi"
+   ],
+   "risposte": [
+    "mort de rire"
+   ],
+   "id": "L2-10",
+   "lezione": "L2"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "emozioni"
+   ],
+   "testo": "« Je suis fatigué » significa…",
+   "opzioni": [
+    "sono stanco",
+    "è faticoso",
+    "sono affaticante"
+   ],
+   "risposte": [
+    "sono stanco"
+   ],
+   "spiegazione": "Falso amico: *fatigué* = stanco; *faticoso* = *fatigant*.",
+   "id": "L2-11",
+   "lezione": "L2"
+  },
+  {
+   "tipo": "ascolta",
+   "tag": [
+    "emozioni"
+   ],
+   "testo": "Elle avait peur, mais elle n'a pas pleuré.",
+   "risposte": [
+    "Elle avait peur, mais elle n'a pas pleuré."
+   ],
+   "it": "Aveva paura, ma non ha pianto.",
+   "id": "L2-12",
+   "lezione": "L2"
+  },
+  {
+   "tipo": "scrivi",
+   "tag": [
+    "emozioni",
+    "espressioni-avoir"
+   ],
+   "consegna": "Come reagiresti in queste situazioni? Scegline due e descrivi le tue emozioni.",
+   "spunti": [
+    "Qualcuno ti passa davanti in una fila di quaranta minuti.",
+    "C'è un enorme ragno sul soffitto.",
+    "Devi fare un discorso davanti a cinquecento persone.",
+    "Usa almeno un'espressione figurata."
+   ],
+   "id": "L2-13",
+   "lezione": "L2"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "meteo"
+   ],
+   "testo": "Aujourd'hui, il ___ beau.",
+   "risposte": [
+    "fait"
+   ],
+   "aiuto": "Come in italiano: fa bello.",
+   "it": "Oggi fa bello.",
+   "id": "L8-01",
+   "lezione": "L8"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "meteo",
+    "partitivi"
+   ],
+   "testo": "Il y a ___ brouillard à Dijon.",
+   "risposte": [
+    "du"
+   ],
+   "aiuto": "Partitivo maschile.",
+   "it": "C'è nebbia a Digione.",
+   "id": "L8-02",
+   "lezione": "L8"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "meteo"
+   ],
+   "testo": "Piove.",
+   "opzioni": [
+    "Il pleut.",
+    "Pleut.",
+    "Il fait pluie."
+   ],
+   "risposte": [
+    "Il pleut."
+   ],
+   "spiegazione": "Serve sempre il soggetto impersonale *il*.",
+   "id": "L8-03",
+   "lezione": "L8"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "meteo"
+   ],
+   "testo": "___ hiver, il neige souvent.",
+   "risposte": [
+    "En"
+   ],
+   "aiuto": "Davanti a vocale.",
+   "it": "D'inverno nevica spesso.",
+   "id": "L8-04",
+   "lezione": "L8"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "meteo"
+   ],
+   "testo": "___ printemps, les arbres fleurissent.",
+   "risposte": [
+    "Au"
+   ],
+   "aiuto": "Davanti a consonante.",
+   "it": "In primavera gli alberi fioriscono.",
+   "id": "L8-05",
+   "lezione": "L8"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "sensi"
+   ],
+   "testo": "Sento la musica.",
+   "opzioni": [
+    "J'entends la musique.",
+    "Je sens la musique."
+   ],
+   "risposte": [
+    "J'entends la musique."
+   ],
+   "spiegazione": "Per l'udito: *entendre*.",
+   "id": "L8-06",
+   "lezione": "L8"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "sensi"
+   ],
+   "testo": "Questo formaggio puzza!",
+   "opzioni": [
+    "Ce fromage pue !",
+    "Ce fromage sent bon !",
+    "Ce fromage entend !"
+   ],
+   "risposte": [
+    "Ce fromage pue !"
+   ],
+   "id": "L8-07",
+   "lezione": "L8"
+  },
+  {
+   "tipo": "abbina",
+   "tag": [
+    "sensi"
+   ],
+   "consegna": "Abbina ogni parola alla traduzione.",
+   "coppie": [
+    [
+     "l'ouïe",
+     "l'udito"
+    ],
+    [
+     "la vue",
+     "la vista"
+    ],
+    [
+     "le toucher",
+     "il tatto"
+    ],
+    [
+     "le goût",
+     "il gusto"
+    ],
+    [
+     "l'odorat",
+     "l'olfatto"
+    ]
+   ],
+   "id": "L8-08",
+   "lezione": "L8"
+  },
+  {
+   "tipo": "traduci",
+   "tag": [
+    "meteo"
+   ],
+   "testo": "Il cielo è nuvoloso e fa freddo.",
+   "risposte": [
+    "Le ciel est nuageux et il fait froid."
+   ],
+   "id": "L8-09",
+   "lezione": "L8"
+  },
+  {
+   "tipo": "abbina",
+   "tag": [
+    "sensi"
+   ],
+   "consegna": "Abbina ogni parola alla traduzione.",
+   "coppie": [
+    [
+     "sucré",
+     "dolce"
+    ],
+    [
+     "salé",
+     "salato"
+    ],
+    [
+     "amer",
+     "amaro"
+    ],
+    [
+     "fade",
+     "insipido"
+    ],
+    [
+     "piquant",
+     "piccante"
+    ]
+   ],
+   "id": "L8-10",
+   "lezione": "L8"
+  },
+  {
+   "tipo": "ascolta",
+   "tag": [
+    "meteo"
+   ],
+   "testo": "En automne, il pleut souvent et il y a du vent.",
+   "risposte": [
+    "En automne, il pleut souvent et il y a du vent."
+   ],
+   "it": "In autunno piove spesso e c'è vento.",
+   "id": "L8-11",
+   "lezione": "L8"
+  },
+  {
+   "tipo": "scrivi",
+   "tag": [
+    "sensi",
+    "meteo"
+   ],
+   "consegna": "Descrivi un paesaggio che ami usando i cinque sensi.",
+   "spunti": [
+    "Que vois-tu ? Qu'entends-tu ? Que sens-tu ? Que touches-tu ?",
+    "Indica la stagione e il tempo che fa.",
+    "Usa almeno cinque aggettivi dei sensi."
+   ],
+   "id": "L8-12",
+   "lezione": "L8"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "jouer-a-de"
+   ],
+   "testo": "Il joue ___ piano.",
+   "risposte": [
+    "du"
+   ],
+   "aiuto": "Strumento → de + le.",
+   "it": "Suona il pianoforte.",
+   "id": "SP-01",
+   "lezione": "SP"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "jouer-a-de"
+   ],
+   "testo": "Tu joues ___ balle ?",
+   "risposte": [
+    "à la"
+   ],
+   "it": "Giochi a palla?",
+   "id": "SP-02",
+   "lezione": "SP"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "jouer-a-de"
+   ],
+   "testo": "Il joue ___ jeux vidéo.",
+   "risposte": [
+    "aux"
+   ],
+   "aiuto": "à + les.",
+   "it": "Gioca ai videogiochi.",
+   "id": "SP-03",
+   "lezione": "SP"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "jouer-a-de"
+   ],
+   "testo": "Elle joue ___ guitare.",
+   "risposte": [
+    "de la"
+   ],
+   "it": "Suona la chitarra.",
+   "id": "SP-04",
+   "lezione": "SP"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "jouer-a-de"
+   ],
+   "testo": "Nous jouons ___ football.",
+   "risposte": [
+    "au"
+   ],
+   "aiuto": "à + le.",
+   "it": "Giochiamo a calcio.",
+   "id": "SP-05",
+   "lezione": "SP"
+  },
+  {
+   "tipo": "abbina",
+   "tag": [
+    "jouer-a-de"
+   ],
+   "consegna": "Ripasso lessico: abbina.",
+   "coppie": [
+    [
+     "le drapeau",
+     "la bandiera"
+    ],
+    [
+     "la ceinture",
+     "la cintura"
+    ],
+    [
+     "l'écharpe",
+     "la sciarpa"
+    ],
+    [
+     "la nappe",
+     "la tovaglia"
+    ],
+    [
+     "le buisson",
+     "il cespuglio"
+    ]
+   ],
+   "id": "SP-11",
+   "lezione": "SP"
+  },
+  {
+   "tipo": "abbina",
+   "tag": [
+    "fatti-di-cronaca"
+   ],
+   "consegna": "Abbina ogni parola alla traduzione.",
+   "coppie": [
+    [
+     "un fait divers",
+     "un fatto di cronaca"
+    ],
+    [
+     "un cambriolage",
+     "un furto in casa o in negozio"
+    ],
+    [
+     "une effraction",
+     "uno scasso"
+    ],
+    [
+     "déposer plainte",
+     "sporgere denuncia"
+    ],
+    [
+     "un préjudice",
+     "un danno"
+    ],
+    [
+     "la gendarmerie",
+     "≈ i Carabinieri"
+    ]
+   ],
+   "id": "B1L2-01",
+   "lezione": "B1L2"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "fatti-di-cronaca"
+   ],
+   "testo": "Les voleurs sont entrés par ___ : ils ont forcé la fenêtre.",
+   "opzioni": [
+    "effraction",
+    "préjudice",
+    "plainte"
+   ],
+   "risposte": [
+    "effraction"
+   ],
+   "it": "I ladri sono entrati con lo scasso: hanno forzato la finestra.",
+   "id": "B1L2-02",
+   "lezione": "B1L2"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "fatti-di-cronaca"
+   ],
+   "testo": "La victime a ___ plainte à la gendarmerie. (sporgere)",
+   "risposte": [
+    "déposé",
+    "porté"
+   ],
+   "spiegazione": "Si dice *déposer plainte* o *porter plainte*.",
+   "it": "La vittima ha sporto denuncia in gendarmeria.",
+   "id": "B1L2-03",
+   "lezione": "B1L2"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "fatti-di-cronaca",
+    "falsi-amici"
+   ],
+   "testo": "Come si dice «un pregiudizio» (un'idea preconcetta)?",
+   "opzioni": [
+    "un préjugé",
+    "un préjudice",
+    "une plainte"
+   ],
+   "risposte": [
+    "un préjugé"
+   ],
+   "spiegazione": "Falso amico: *un préjudice* = un **danno**; il pregiudizio è *un préjugé*.",
+   "id": "B1L2-04",
+   "lezione": "B1L2"
+  },
+  {
+   "tipo": "traduci",
+   "tag": [
+    "fatti-di-cronaca",
+    "forma-passiva"
+   ],
+   "testo": "Il danno è stimato in 3.000 euro.",
+   "risposte": [
+    "Le préjudice est estimé à 3 000 euros.",
+    "Le préjudice est estimé à 3000 euros.",
+    "Les dégâts sont estimés à 3 000 euros.",
+    "Les dégâts sont estimés à 3000 euros."
+   ],
+   "spiegazione": "In italiano «stimato **in**», in francese *estimé **à***.",
+   "id": "B1L2-05",
+   "lezione": "B1L2"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "fatti-di-cronaca"
+   ],
+   "testo": "Les cambrioleurs ont ___ des bijoux. (sinonimo formale di volé)",
+   "risposte": [
+    "dérobé"
+   ],
+   "it": "Gli scassinatori hanno sottratto dei gioielli.",
+   "id": "B1L2-06",
+   "lezione": "B1L2"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "fatti-di-cronaca"
+   ],
+   "testo": "En rentrant, il a découvert un ___ : la porte était forcée et la télé avait disparu.",
+   "opzioni": [
+    "cambriolage",
+    "fait divers",
+    "préjugé"
+   ],
+   "risposte": [
+    "cambriolage"
+   ],
+   "it": "Rientrando, ha scoperto un furto: la porta era forzata e la TV era sparita.",
+   "id": "B1L2-07",
+   "lezione": "B1L2"
+  },
+  {
+   "tipo": "errore",
+   "tag": [
+    "fatti-di-cronaca"
+   ],
+   "testo": "Quale frase è corretta?",
+   "opzioni": [
+    "Le vol a eu lieu dans la nuit de lundi à mardi.",
+    "Le vol a eu lieu dans la nuit de lundi et mardi.",
+    "Le vol a eu lieu dans la nuit à lundi de mardi."
+   ],
+   "risposte": [
+    "Le vol a eu lieu dans la nuit de lundi à mardi."
+   ],
+   "spiegazione": "«Nella notte tra lunedì e martedì» = *dans la nuit **de** lundi **à** mardi*.",
+   "it": "Il furto è avvenuto nella notte tra lunedì e martedì.",
+   "id": "B1L2-08",
+   "lezione": "B1L2"
+  },
+  {
+   "tipo": "ordina",
+   "tag": [
+    "fatti-di-cronaca"
+   ],
+   "risposte": [
+    "Un voisin a alerté les gendarmes vers cinq heures."
+   ],
+   "it": "Un vicino ha avvisato i gendarmi verso le cinque.",
+   "id": "B1L2-09",
+   "lezione": "B1L2"
+  },
+  {
+   "tipo": "traduci",
+   "tag": [
+    "fatti-di-cronaca",
+    "passe-compose"
+   ],
+   "testo": "Il ladro è rimasto incastrato nella vetrina.",
+   "risposte": [
+    "Le voleur est resté coincé dans la vitrine.",
+    "Le cambrioleur est resté coincé dans la vitrine."
+   ],
+   "spiegazione": "*rester* vuole **être** al passé composé, come «restare» in italiano.",
+   "id": "B1L2-10",
+   "lezione": "B1L2"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "fatti-di-cronaca"
+   ],
+   "testo": "___ des voisins, le cambriolage a été très rapide.",
+   "opzioni": [
+    "Aux dires",
+    "Aux paroles",
+    "Aux mots"
+   ],
+   "risposte": [
+    "Aux dires"
+   ],
+   "it": "A detta dei vicini, il furto è stato rapidissimo.",
+   "id": "B1L2-11",
+   "lezione": "B1L2"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "fatti-di-cronaca",
+    "semi-ausiliari"
+   ],
+   "testo": "Les pompiers ont dû ___ l'homme coincé. (liberare)",
+   "risposte": [
+    "dégager"
+   ],
+   "it": "I vigili del fuoco hanno dovuto liberare l'uomo incastrato.",
+   "id": "B1L2-12",
+   "lezione": "B1L2"
+  },
+  {
+   "tipo": "abbina",
+   "tag": [
+    "fatti-di-cronaca"
+   ],
+   "consegna": "Abbina le parole del registro familiare e dell'articolo.",
+   "coppie": [
+    [
+     "rigoler",
+     "ridere, scherzare"
+    ],
+    [
+     "une plaisanterie",
+     "uno scherzo"
+    ],
+    [
+     "un rigolo",
+     "un buontempone"
+    ],
+    [
+     "le butin",
+     "il bottino"
+    ],
+    [
+     "écouler",
+     "smerciare"
+    ]
+   ],
+   "id": "B1L2-13",
+   "lezione": "B1L2"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "regole-obbligo"
+   ],
+   "testo": "Il est obligatoire ___ porter un casque.",
+   "risposte": [
+    "de"
+   ],
+   "aiuto": "In italiano non c'è nessuna preposizione, in francese sì.",
+   "spiegazione": "Dopo *il est* + aggettivo serve **de**: *il est obligatoire **de** porter*.",
+   "it": "È obbligatorio portare il casco.",
+   "id": "B1L2-24",
+   "lezione": "B1L2"
+  },
+  {
+   "tipo": "errore",
+   "tag": [
+    "regole-obbligo"
+   ],
+   "testo": "Quale frase è corretta?",
+   "opzioni": [
+    "Il faut payer le péage.",
+    "Il faut de payer le péage.",
+    "Il faut à payer le péage."
+   ],
+   "risposte": [
+    "Il faut payer le péage."
+   ],
+   "spiegazione": "*il faut* vuole l'infinito **senza** preposizione, come «bisogna pagare».",
+   "it": "Bisogna pagare il pedaggio.",
+   "id": "B1L2-25",
+   "lezione": "B1L2"
+  },
+  {
+   "tipo": "errore",
+   "tag": [
+    "regole-obbligo"
+   ],
+   "testo": "Quale frase è corretta?",
+   "opzioni": [
+    "Il est interdit de stationner ici.",
+    "Il est interdit stationner ici.",
+    "Il est interdit à stationner ici."
+   ],
+   "risposte": [
+    "Il est interdit de stationner ici."
+   ],
+   "spiegazione": "*il est interdit **de*** + infinito.",
+   "it": "È vietato sostare qui.",
+   "id": "B1L2-26",
+   "lezione": "B1L2"
+  },
+  {
+   "tipo": "trasforma",
+   "tag": [
+    "regole-obbligo",
+    "condizionale"
+   ],
+   "consegna": "Rendi la frase più gentile con il condizionale.",
+   "testo": "Il faut réserver le terrain.",
+   "risposte": [
+    "Il faudrait réserver le terrain."
+   ],
+   "it": "Bisognerebbe prenotare il campo.",
+   "id": "B1L2-27",
+   "lezione": "B1L2"
+  },
+  {
+   "tipo": "trasforma",
+   "tag": [
+    "regole-obbligo",
+    "condizionale"
+   ],
+   "consegna": "Rendi la frase più gentile con il condizionale.",
+   "testo": "Il vaut mieux venir tôt.",
+   "risposte": [
+    "Il vaudrait mieux venir tôt."
+   ],
+   "it": "Sarebbe meglio venire presto.",
+   "id": "B1L2-28",
+   "lezione": "B1L2"
+  },
+  {
+   "tipo": "trasforma",
+   "tag": [
+    "regole-obbligo",
+    "negazione"
+   ],
+   "consegna": "Metti l'infinito alla forma negativa.",
+   "testo": "Il est préférable de laisser ton sac ici.",
+   "risposte": [
+    "Il est préférable de ne pas laisser ton sac ici."
+   ],
+   "spiegazione": "Con l'infinito *ne pas* va tutto davanti al verbo.",
+   "it": "È preferibile non lasciare la borsa qui.",
+   "id": "B1L2-29",
+   "lezione": "B1L2"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "regole-obbligo"
+   ],
+   "testo": "«Non c'è bisogno di portare le palline.»",
+   "opzioni": [
+    "Il n'est pas nécessaire d'apporter des balles.",
+    "Il ne faut pas apporter de balles."
+   ],
+   "risposte": [
+    "Il n'est pas nécessaire d'apporter des balles."
+   ],
+   "spiegazione": "*Il ne faut pas* è un divieto («non si deve»); «non c'è bisogno» = *il n'est pas nécessaire de*.",
+   "id": "B1L2-30",
+   "lezione": "B1L2"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "regole-obbligo"
+   ],
+   "testo": "«Non si deve fumare nel club.»",
+   "opzioni": [
+    "Il ne faut pas fumer dans le club.",
+    "Il n'est pas nécessaire de fumer dans le club."
+   ],
+   "risposte": [
+    "Il ne faut pas fumer dans le club."
+   ],
+   "spiegazione": "Divieto = *il ne faut pas*.",
+   "id": "B1L2-31",
+   "lezione": "B1L2"
+  },
+  {
+   "tipo": "traduci",
+   "tag": [
+    "regole-obbligo",
+    "negazione"
+   ],
+   "testo": "È meglio non parcheggiare qui.",
+   "risposte": [
+    "Il vaut mieux ne pas stationner ici.",
+    "Il vaut mieux ne pas se garer ici.",
+    "Il est préférable de ne pas stationner ici.",
+    "Il est préférable de ne pas se garer ici.",
+    "Mieux vaut ne pas stationner ici.",
+    "Mieux vaut ne pas se garer ici."
+   ],
+   "id": "B1L2-32",
+   "lezione": "B1L2"
+  },
+  {
+   "tipo": "traduci",
+   "tag": [
+    "regole-obbligo",
+    "condizionale"
+   ],
+   "testo": "Sarebbe un peccato non venire al torneo.",
+   "risposte": [
+    "Il serait dommage de ne pas venir au tournoi.",
+    "Ce serait dommage de ne pas venir au tournoi."
+   ],
+   "id": "B1L2-33",
+   "lezione": "B1L2"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "regole-obbligo",
+    "semi-ausiliari"
+   ],
+   "testo": "Tu ___ (devoir) présenter ta carte à l'entrée.",
+   "risposte": [
+    "dois"
+   ],
+   "it": "Devi mostrare la tessera all'ingresso.",
+   "id": "B1L2-34",
+   "lezione": "B1L2"
+  },
+  {
+   "tipo": "ordina",
+   "tag": [
+    "regole-obbligo"
+   ],
+   "risposte": [
+    "Il est permis d'inviter un ami le samedi."
+   ],
+   "it": "È permesso invitare un amico il sabato.",
+   "id": "B1L2-35",
+   "lezione": "B1L2"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "regole-obbligo",
+    "condizionale"
+   ],
+   "testo": "En cas d'absence, il ___ (falloir, condizionale) prévenir le professeur.",
+   "risposte": [
+    "faudrait"
+   ],
+   "it": "In caso di assenza, bisognerebbe avvisare l'insegnante.",
+   "id": "B1L2-36",
+   "lezione": "B1L2"
+  },
+  {
+   "tipo": "abbina",
+   "tag": [
+    "infrazioni-strada"
+   ],
+   "consegna": "Abbina i verbi della guida.",
+   "coppie": [
+    [
+     "freiner",
+     "frenare"
+    ],
+    [
+     "dépasser",
+     "sorpassare"
+    ],
+    [
+     "démarrer",
+     "mettere in moto"
+    ],
+    [
+     "accélérer",
+     "accelerare"
+    ],
+    [
+     "stationner",
+     "sostare"
+    ]
+   ],
+   "id": "B1L2-37",
+   "lezione": "B1L2"
+  },
+  {
+   "tipo": "abbina",
+   "tag": [
+    "infrazioni-strada"
+   ],
+   "consegna": "Abbina le parole del codice della strada.",
+   "coppie": [
+    [
+     "griller un feu",
+     "passare col rosso"
+    ],
+    [
+     "un excès de vitesse",
+     "un eccesso di velocità"
+    ],
+    [
+     "le clignotant",
+     "la freccia"
+    ],
+    [
+     "le péage",
+     "il pedaggio"
+    ],
+    [
+     "le passage piéton",
+     "le strisce pedonali"
+    ]
+   ],
+   "id": "B1L2-38",
+   "lezione": "B1L2"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "infrazioni-strada"
+   ],
+   "testo": "Il a ___ un feu rouge devant les gendarmes. (passare col rosso)",
+   "risposte": [
+    "grillé"
+   ],
+   "it": "È passato col rosso davanti ai gendarmi.",
+   "id": "B1L2-39",
+   "lezione": "B1L2"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "infrazioni-strada",
+    "participi"
+   ],
+   "testo": "J'ai ___ (commettre) une infraction au code de la route.",
+   "risposte": [
+    "commis"
+   ],
+   "spiegazione": "*commettre* si coniuga come *mettre*: participio *commis* (come *mis*).",
+   "it": "Ho commesso un'infrazione al codice della strada.",
+   "id": "B1L2-40",
+   "lezione": "B1L2"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "infrazioni-strada",
+    "regole-obbligo"
+   ],
+   "testo": "Avant de tourner, il faut mettre le ___.",
+   "opzioni": [
+    "clignotant",
+    "péage",
+    "permis"
+   ],
+   "risposte": [
+    "clignotant"
+   ],
+   "it": "Prima di girare bisogna mettere la freccia.",
+   "id": "B1L2-41",
+   "lezione": "B1L2"
+  },
+  {
+   "tipo": "traduci",
+   "tag": [
+    "infrazioni-strada"
+   ],
+   "testo": "Ha guidato senza patente.",
+   "risposte": [
+    "Il a conduit sans permis.",
+    "Elle a conduit sans permis.",
+    "Il a conduit sans permis de conduire.",
+    "Elle a conduit sans permis de conduire."
+   ],
+   "id": "B1L2-42",
+   "lezione": "B1L2"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "infrazioni-strada"
+   ],
+   "testo": "Les piétons doivent traverser sur le passage ___.",
+   "risposte": [
+    "piéton",
+    "piétons",
+    "pour piétons"
+   ],
+   "spiegazione": "In francese è singolare: *le passage piéton* = le strisce pedonali.",
+   "it": "I pedoni devono attraversare sulle strisce pedonali.",
+   "id": "B1L2-43",
+   "lezione": "B1L2"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "infrazioni-strada",
+    "falsi-amici"
+   ],
+   "testo": "Come si dice «la patente» (di guida)?",
+   "opzioni": [
+    "le permis de conduire",
+    "la permission de conduire",
+    "la patente"
+   ],
+   "risposte": [
+    "le permis de conduire"
+   ],
+   "spiegazione": "*le permis* = la patente; *la permission* = il permesso.",
+   "id": "B1L2-44",
+   "lezione": "B1L2"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "infrazioni-strada",
+    "imparfait"
+   ],
+   "testo": "Il roulait trop vite : c'est un excès de ___.",
+   "risposte": [
+    "vitesse"
+   ],
+   "it": "Andava troppo veloce: è un eccesso di velocità.",
+   "id": "B1L2-45",
+   "lezione": "B1L2"
+  },
+  {
+   "tipo": "traduci",
+   "tag": [
+    "infrazioni-strada",
+    "regole-obbligo"
+   ],
+   "testo": "Non bisogna sorpassare a destra.",
+   "risposte": [
+    "Il ne faut pas dépasser à droite.",
+    "On ne doit pas dépasser à droite."
+   ],
+   "id": "B1L2-46",
+   "lezione": "B1L2"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "emozioni",
+    "participi"
+   ],
+   "testo": "Quand elle a découvert le cambriolage, elle a ___ en larmes. (fondre)",
+   "risposte": [
+    "fondu"
+   ],
+   "it": "Quando ha scoperto il furto, è scoppiata in lacrime.",
+   "id": "B1L2-51",
+   "lezione": "B1L2"
+  },
+  {
+   "tipo": "ascolta",
+   "tag": [
+    "fatti-di-cronaca"
+   ],
+   "testo": "Les cambrioleurs sont entrés par effraction dans la nuit de lundi à mardi.",
+   "risposte": [
+    "Les cambrioleurs sont entrés par effraction dans la nuit de lundi à mardi."
+   ],
+   "it": "Gli scassinatori sono entrati forzando l'ingresso nella notte tra lunedì e martedì.",
+   "id": "B1L2-53",
+   "lezione": "B1L2"
+  },
+  {
+   "tipo": "ascolta",
+   "tag": [
+    "regole-obbligo",
+    "infrazioni-strada"
+   ],
+   "testo": "Il vaut mieux ne pas griller les feux rouges.",
+   "risposte": [
+    "Il vaut mieux ne pas griller les feux rouges."
+   ],
+   "it": "È meglio non passare col rosso.",
+   "id": "B1L2-54",
+   "lezione": "B1L2"
+  },
+  {
+   "tipo": "scrivi",
+   "tag": [
+    "fatti-di-cronaca",
+    "forma-passiva"
+   ],
+   "consegna": "Inventa un fatto di cronaca insolito usando, in quest'ordine: un fait divers, un cambriolage, une effraction, voler/dérober, la gendarmerie, déposer plainte, un préjudice.",
+   "spunti": [
+    "Con ogni parola rispondi a una domanda: in quale città o regione? in quale edificio? da dove sono entrati i ladri? che cosa è stato rubato? chi ha chiamato la gendarmerie? perché la vittima sporge denuncia? a quanto è stimato il danno?",
+    "Racconta i fatti al passé composé e lo sfondo all'imparfait.",
+    "Usa almeno una frase al passivo (*le préjudice est estimé à…*).",
+    "Inventa un dettaglio strano, come nei due articoli della lezione."
+   ],
+   "id": "B1L2-55",
+   "lezione": "B1L2"
+  },
+  {
+   "tipo": "scrivi",
+   "tag": [
+    "regole-obbligo"
+   ],
+   "consegna": "Spiega le regole della tua scuola, del tuo club sportivo o del tuo club del tempo libero a un nuovo arrivato.",
+   "spunti": [
+    "Usa le costruzioni della lezione + infinito: il est obligatoire de, il faut/faudrait, il est permis de, il vaut/vaudrait mieux, il est/serait nécessaire de, il est/serait préférable de, il est/serait dommage de, tu dois, tu peux.",
+    "Scrivi almeno una frase negativa (*il vaut mieux ne pas…*, *il ne faut pas…*).",
+    "Usa il condizionale per i consigli gentili."
+   ],
+   "id": "B1L2-56",
+   "lezione": "B1L2"
+  },
+  {
+   "tipo": "scrivi",
+   "tag": [
+    "regole-obbligo",
+    "infrazioni-strada"
+   ],
+   "consegna": "Rispondi alle domande di conversazione della lezione.",
+   "spunti": [
+    "Existe-t-il une règle dans ton pays que tu trouves absurde ?",
+    "Quelles sont les règles de savoir-vivre et de politesse les plus importantes selon toi ?",
+    "As-tu déjà commis une infraction au code de la route ? Raconte (au passé composé et à l'imparfait)."
+   ],
+   "id": "B1L2-57",
+   "lezione": "B1L2"
+  },
+  {
+   "id": "L11-19",
+   "tipo": "abbina",
+   "tag": [
+    "diritti"
+   ],
+   "consegna": "Abbina le parole alla traduzione.",
+   "coppie": [
+    [
+     "la liberté d'expression",
+     "la libertà di espressione"
+    ],
+    [
+     "le droit au logement",
+     "il diritto alla casa"
+    ],
+    [
+     "les sans-abri",
+     "i senzatetto"
+    ],
+    [
+     "un titre de séjour",
+     "un permesso di soggiorno"
+    ],
+    [
+     "l'autocensure",
+     "l'autocensura"
+    ],
+    [
+     "un fauteuil roulant",
+     "una sedia a rotelle"
+    ]
+   ],
+   "lezione": "L11"
+  },
+  {
+   "id": "L11-20",
+   "tipo": "completa",
+   "tag": [
+    "diritti"
+   ],
+   "testo": "Tout dépend ___ toi.",
+   "risposte": [
+    "de"
+   ],
+   "spiegazione": "*Dipendere da* = *dépendre **de***.",
+   "lezione": "L11",
+   "it": "Tutto dipende da te."
+  },
+  {
+   "id": "L11-21",
+   "tipo": "completa",
+   "tag": [
+    "diritti"
+   ],
+   "testo": "Je m'intéresse ___ politique.",
+   "risposte": [
+    "à la"
+   ],
+   "lezione": "L11",
+   "it": "Mi interesso di politica."
+  },
+  {
+   "id": "L11-22",
+   "tipo": "completa",
+   "tag": [
+    "diritti"
+   ],
+   "testo": "Il abuse ___ son pouvoir.",
+   "risposte": [
+    "de"
+   ],
+   "lezione": "L11",
+   "it": "Abusa del suo potere."
+  },
+  {
+   "id": "L11-23",
+   "tipo": "completa",
+   "tag": [
+    "diritti"
+   ],
+   "testo": "Cette mesure nuit ___ personnes handicapées.",
+   "risposte": [
+    "aux"
+   ],
+   "aiuto": "*nuire à* + *les personnes*",
+   "lezione": "L11",
+   "it": "Questa misura nuoce alle persone disabili."
+  },
+  {
+   "id": "L11-24",
+   "tipo": "traduci",
+   "tag": [
+    "diritti"
+   ],
+   "testo": "È fondamentale proteggere questo diritto.",
+   "risposte": [
+    "Il est fondamental de protéger ce droit."
+   ],
+   "lezione": "L11"
+  },
+  {
+   "id": "L11-25",
+   "tipo": "ascolta",
+   "tag": [
+    "diritti"
+   ],
+   "testo": "Tout individu a droit à la liberté d'opinion et d'expression.",
+   "risposte": [
+    "Tout individu a droit à la liberté d'opinion et d'expression."
+   ],
+   "it": "Ogni individuo ha diritto alla libertà di opinione e di espressione.",
+   "lezione": "L11"
+  },
+  {
+   "id": "L11-26",
+   "tipo": "scrivi",
+   "tag": [
+    "diritti",
+    "pronomi-tonici"
+   ],
+   "consegna": "Parla di un diritto o di una libertà fondamentale che è importante per te.",
+   "spunti": [
+    "Je voudrais parler de… (definisci il diritto)",
+    "Pourquoi est-ce important ? Il est fondamental de…",
+    "Est-ce un sujet délicat ? On (n')en parle (pas) souvent parce que…",
+    "Comment protéger ce droit ? Il faut / il faudrait…",
+    "Usa almeno due verbi con preposizione: dépendre de, nuire à, s'intéresser à, abuser de…"
+   ],
+   "lezione": "L11"
+  }
+ ]
+}

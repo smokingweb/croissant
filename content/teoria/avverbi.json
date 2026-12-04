@@ -1,0 +1,996 @@
+{
+ "id": "avverbi",
+ "titolo": "Avverbi, quantità e confronti",
+ "descrizione": "Tempo, modo, luogo, quantità, comparativi.",
+ "schede": [
+  {
+   "id": "avverbi-tempo",
+   "titolo": "Avverbi ed espressioni di tempo",
+   "sommario": "il y a = fa; depuis = da; dans = tra; désormais = d'ora in poi.",
+   "livello": "A2",
+   "blocchi": [
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "Passato",
+      "Presente",
+      "Futuro",
+      "Frequenza"
+     ],
+     "righe": [
+      [
+       "hier, avant-hier",
+       "aujourd'hui",
+       "demain, après-demain",
+       "toujours"
+      ],
+      [
+       "la semaine dernière",
+       "maintenant",
+       "la semaine prochaine",
+       "souvent"
+      ],
+      [
+       "il y a trois jours",
+       "en ce moment",
+       "dans trois jours",
+       "parfois"
+      ],
+      [
+       "récemment, avant",
+       "désormais",
+       "bientôt, ensuite, d'ici trois jours",
+       "jamais"
+      ]
+     ]
+    },
+    {
+     "t": "italiano",
+     "md": "Le tre espressioni che confondono di più gli italiani:\n- **il y a** trois jours = tre giorni **fa**\n- **depuis** trois jours = **da** tre giorni (azione che continua)\n- **dans** trois jours = **tra** tre giorni\n\n*Toujours* vale «sempre» ma anche «ancora»: *il est toujours là* = è ancora lì."
+    },
+    {
+     "t": "esempi",
+     "voci": [
+      {
+       "fr": "Je suis arrivé il y a deux jours.",
+       "it": "Sono arrivato due giorni fa."
+      },
+      {
+       "fr": "J'habite ici depuis cinq ans.",
+       "it": "Abito qui da cinque anni."
+      },
+      {
+       "fr": "Le film commence dans dix minutes.",
+       "it": "Il film comincia tra dieci minuti."
+      }
+     ]
+    }
+   ],
+   "vedi": [
+    "negazione"
+   ]
+  },
+  {
+   "id": "avverbi-maniera",
+   "titolo": "Avverbi di modo: lentement, bien, vite",
+   "livello": "A2",
+   "sommario": "Femminile dell'aggettivo + -ment (lente → lentement); -ant → -amment, -ent → -emment; irregolari bien, mal, vite.",
+   "blocchi": [
+    {
+     "t": "testo",
+     "md": "Rispondono a *comment ?* (come?). Molti si formano dal **femminile** dell'aggettivo + **-ment**:"
+    },
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "Aggettivo",
+      "Avverbio",
+      "Italiano"
+     ],
+     "righe": [
+      [
+       "lent / lente",
+       "lentement",
+       "lentamente"
+      ],
+      [
+       "heureux / heureuse",
+       "heureusement",
+       "fortunatamente, per fortuna"
+      ],
+      [
+       "doux / douce",
+       "doucement",
+       "dolcemente, piano"
+      ],
+      [
+       "personnel / personnelle",
+       "personnellement",
+       "personalmente"
+      ],
+      [
+       "sûr / sûre",
+       "sûrement",
+       "sicuramente"
+      ]
+     ]
+    },
+    {
+     "t": "testo",
+     "md": "**Casi particolari**:\n- se l'aggettivo finisce per vocale si parte dal **maschile**: *vrai → vraiment, poli → poliment, absolu → absolument*;\n- *-ant* → **-amment**: *courant → couramment*; *-ent* → **-emment**: *évident → évidemment, récent → récemment* (entrambi si pronunciano «-amàn»);\n- irregolari: *gentil → gentiment, bref → brièvement*."
+    },
+    {
+     "t": "testo",
+     "md": "**Avverbi senza -ment**, molto frequenti: *bien* (bene), *mal* (male), *vite* (in fretta), *ensemble* (insieme), *plutôt* (piuttosto), *assez* (abbastanza), *très* (molto), *peut-être* (forse)."
+    },
+    {
+     "t": "italiano",
+     "md": "Il meccanismo è quello dell'italiano: **femminile + -mente** (*lenta → lentamente*) = **femminile + -ment** (*lente → lentement*).\n\n*Bien* e *mal* sono avverbi: *il parle bien* (parla bene). Gli aggettivi corrispondenti sono *bon* e *mauvais*: *un bon livre*. Errore tipico: ~~il parle bon~~."
+    },
+    {
+     "t": "attenzione",
+     "md": "Nei tempi composti gli avverbi brevi vanno **tra ausiliare e participio**: *j'ai bien dormi, il a vite compris* (ho dormito bene, ha capito subito)."
+    },
+    {
+     "t": "esempi",
+     "voci": [
+      {
+       "fr": "Tu te prépares trop lentement, dépêche-toi !",
+       "it": "Ti prepari troppo lentamente, sbrigati!"
+      },
+      {
+       "fr": "Heureusement, rien de grave.",
+       "it": "Per fortuna, niente di grave."
+      },
+      {
+       "fr": "Il parle couramment le français.",
+       "it": "Parla correntemente il francese."
+      },
+      {
+       "fr": "J'ai bien dormi.",
+       "it": "Ho dormito bene."
+      }
+     ]
+    }
+   ],
+   "vedi": [
+    "avverbi-tempo",
+    "femminile-aggettivi"
+   ]
+  },
+  {
+   "id": "avverbi-luogo",
+   "titolo": "Avverbi di luogo: ici, ailleurs, partout",
+   "livello": "A2",
+   "sommario": "ici, là, là-bas, ailleurs, partout, dehors, dedans, loin (de), près (de). Si usano da soli; con un nome serve de.",
+   "blocchi": [
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "Francese",
+      "Italiano",
+      "Esempio"
+     ],
+     "righe": [
+      [
+       "ici",
+       "qui",
+       "*Reste ici !*"
+      ],
+      [
+       "là",
+       "lì, là (nel parlato anche «qui»)",
+       "*Je suis là.*"
+      ],
+      [
+       "là-bas",
+       "laggiù, là",
+       "*Tu vois la maison là-bas ?*"
+      ],
+      [
+       "ailleurs",
+       "altrove, da un'altra parte",
+       "*On ne trouve pas ça ailleurs.*"
+      ],
+      [
+       "partout",
+       "dappertutto",
+       "*Il y a du sable partout.*"
+      ],
+      [
+       "dehors",
+       "fuori",
+       "*Il veut me jeter dehors.*"
+      ],
+      [
+       "dedans",
+       "dentro",
+       "*Il y a du thé dedans.*"
+      ],
+      [
+       "loin",
+       "lontano",
+       "*C'est loin ?*"
+      ],
+      [
+       "près",
+       "vicino",
+       "*J'habite tout près.*"
+      ],
+      [
+       "nulle part",
+       "da nessuna parte",
+       "*Je ne le trouve nulle part.*"
+      ]
+     ]
+    },
+    {
+     "t": "testo",
+     "md": "Questi avverbi si usano **da soli**. Per indicare un punto di riferimento serve una preposizione: *loin **de** la gare, près **de** la boulangerie*; al posto di *dehors / dedans* + nome si usa *en dehors de* / *dans* (*dans la boîte*)."
+    },
+    {
+     "t": "italiano",
+     "md": "Attenzione alle preposizioni: *vicino **a*** = *près **de***; *lontano **da*** = *loin **de***. Errore tipico: ~~près à la gare~~.\n\n*Là* nel parlato vale spesso «qui»: *Je suis là* = sono qui, ci sono.\n\n*Dedans* e *dehors* non reggono un nome: «dentro la scatola» = *dans la boîte*, non ~~dedans la boîte~~."
+    },
+    {
+     "t": "esempi",
+     "voci": [
+      {
+       "fr": "Vous ne retrouverez pas ces produits ailleurs.",
+       "it": "Non ritroverete questi prodotti altrove."
+      },
+      {
+       "fr": "Il veut me jeter dehors.",
+       "it": "Vuole buttarmi fuori."
+      },
+      {
+       "fr": "Habiter tout près du lieu de travail est un avantage.",
+       "it": "Abitare vicinissimo al posto di lavoro è un vantaggio."
+      },
+      {
+       "fr": "On trouve des boulangeries partout.",
+       "it": "Si trovano panetterie dappertutto."
+      }
+     ]
+    }
+   ],
+   "vedi": [
+    "preposizioni-luoghi",
+    "avverbi-tempo"
+   ]
+  },
+  {
+   "id": "quantita",
+   "titolo": "Avverbi di quantità",
+   "sommario": "beaucoup de / peu de / trop de / assez de + nome senza articolo; très + aggettivo.",
+   "livello": "A2",
+   "blocchi": [
+    {
+     "t": "testo",
+     "md": "- **beaucoup de, un peu de, trop de, assez de, autant de** + nome (senza articolo): *beaucoup de clients*\n- **très, peu, trop, assez** + aggettivo: *très blanc*\n- **presque, à peu près, près de, environ** per stimare: *près de 12 millions*\n- **tout, toute, tous, toutes** si accordano: *tous les abricots*"
+    },
+    {
+     "t": "italiano",
+     "md": "In italiano *molto* è un aggettivo che si accorda (*molti clienti*); in francese **beaucoup de** è invariabile e vuole *de* senza articolo: *beaucoup **de** clients*.\n\nErrore classico: *molto* + aggettivo = **très** (*très bon*); *molto* con un verbo = **beaucoup** (*j'aime beaucoup*). Non si dice *très aime*."
+    },
+    {
+     "t": "esempi",
+     "voci": [
+      {
+       "fr": "On a beaucoup de clients sensibles au gluten.",
+       "it": "Abbiamo molti clienti sensibili al glutine."
+      },
+      {
+       "fr": "Tu écoutes quoi ? Un peu de tout.",
+       "it": "Cosa ascolti? Un po' di tutto."
+      }
+     ]
+    }
+   ],
+   "vedi": [
+    "comparativi",
+    "partitivi"
+   ]
+  },
+  {
+   "id": "comparativi",
+   "titolo": "Comparativi e superlativi",
+   "sommario": "plus/moins/aussi + agg. + que; plus de/autant de + nome + que; meilleur, mieux, pire.",
+   "livello": "A2",
+   "blocchi": [
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "",
+      "Con aggettivo",
+      "Con nome"
+     ],
+     "righe": [
+      [
+       "superiorità",
+       "plus grand que",
+       "plus de travail que"
+      ],
+      [
+       "inferiorità",
+       "moins simple que",
+       "moins de travail que"
+      ],
+      [
+       "uguaglianza",
+       "aussi talentueux que",
+       "autant d'argent que"
+      ]
+     ]
+    },
+    {
+     "t": "testo",
+     "md": "**Forme speciali**: bon → **meilleur** (migliore); bien → **mieux** (meglio); mauvais → **pire** (peggiore). Superlativo: *le plus / le moins* + aggettivo: *le meilleur de tous*."
+    },
+    {
+     "t": "italiano",
+     "md": "Il secondo termine si introduce con **que**, mai con *de*: *più alto **di** Marco* = *plus grand **que** Marc*.\n\n*Meilleur / mieux* funzionano esattamente come *migliore / meglio*.\n\nNel superlativo invece si usa *de*, come in italiano: *le plus beau **du** monde* = il più bello **del** mondo."
+    },
+    {
+     "t": "esempi",
+     "voci": [
+      {
+       "fr": "La pratique est moins simple que la théorie.",
+       "it": "La pratica è meno semplice della teoria."
+      },
+      {
+       "fr": "Vous économisez mieux que votre neveu.",
+       "it": "Risparmiate meglio di vostro nipote."
+      }
+     ]
+    }
+   ],
+   "vedi": [
+    "quantita"
+   ]
+  }
+ ],
+ "esercizi": [
+  {
+   "tipo": "completa",
+   "tag": [
+    "avverbi-tempo"
+   ],
+   "testo": "Je suis arrivé ___ trois jours. (fa)",
+   "risposte": [
+    "il y a"
+   ],
+   "spiegazione": "*il y a* + durata = «fa».",
+   "it": "Sono arrivato tre giorni fa.",
+   "id": "L5-11",
+   "lezione": "L5"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "avverbi-tempo"
+   ],
+   "testo": "J'habite ici ___ deux ans. (da)",
+   "risposte": [
+    "depuis"
+   ],
+   "it": "Abito qui da due anni.",
+   "id": "L5-12",
+   "lezione": "L5"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "avverbi-tempo"
+   ],
+   "testo": "Le train part ___ dix minutes. (tra)",
+   "risposte": [
+    "dans"
+   ],
+   "it": "Il treno parte tra dieci minuti.",
+   "id": "L5-13",
+   "lezione": "L5"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "avverbi-tempo"
+   ],
+   "testo": "d'ora in poi",
+   "opzioni": [
+    "désormais",
+    "autrefois",
+    "parfois"
+   ],
+   "risposte": [
+    "désormais"
+   ],
+   "id": "L5-14",
+   "lezione": "L5"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "avverbi-tempo"
+   ],
+   "testo": "l'altro ieri",
+   "opzioni": [
+    "avant-hier",
+    "après-demain",
+    "hier soir"
+   ],
+   "risposte": [
+    "avant-hier"
+   ],
+   "id": "L5-15",
+   "lezione": "L5"
+  },
+  {
+   "tipo": "traduci",
+   "tag": [
+    "avverbi-tempo"
+   ],
+   "testo": "Ci vediamo tra tre giorni.",
+   "risposte": [
+    "On se voit dans trois jours.",
+    "Nous nous voyons dans trois jours.",
+    "À dans trois jours."
+   ],
+   "id": "L5-16",
+   "lezione": "L5"
+  },
+  {
+   "tipo": "abbina",
+   "tag": [
+    "avverbi-tempo"
+   ],
+   "consegna": "Abbina ogni parola alla traduzione.",
+   "coppie": [
+    [
+     "souvent",
+     "spesso"
+    ],
+    [
+     "parfois",
+     "a volte"
+    ],
+    [
+     "bientôt",
+     "presto"
+    ],
+    [
+     "ensuite",
+     "poi"
+    ],
+    [
+     "récemment",
+     "recentemente"
+    ]
+   ],
+   "id": "L5-17",
+   "lezione": "L5"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "quantita"
+   ],
+   "testo": "Il y a beaucoup ___ clients.",
+   "risposte": [
+    "de"
+   ],
+   "spiegazione": "*beaucoup de* + nome senza articolo.",
+   "it": "Ci sono molti clienti.",
+   "id": "L6-01",
+   "lezione": "L6"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "quantita"
+   ],
+   "testo": "Ce pain est ___ bon.",
+   "opzioni": [
+    "très",
+    "beaucoup"
+   ],
+   "risposte": [
+    "très"
+   ],
+   "spiegazione": "*très* + aggettivo.",
+   "id": "L6-02",
+   "lezione": "L6"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "quantita"
+   ],
+   "testo": "J'aime ___ la musique.",
+   "opzioni": [
+    "très",
+    "beaucoup"
+   ],
+   "risposte": [
+    "beaucoup"
+   ],
+   "spiegazione": "Con un verbo si usa *beaucoup*.",
+   "id": "L6-03",
+   "lezione": "L6"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "quantita"
+   ],
+   "testo": "Il a mangé ___ les abricots. (tutti)",
+   "risposte": [
+    "tous"
+   ],
+   "it": "Ha mangiato tutte le albicocche.",
+   "id": "L6-04",
+   "lezione": "L6"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "quantita"
+   ],
+   "testo": "___ la journée, j'ai travaillé. (tutta)",
+   "risposte": [
+    "Toute"
+   ],
+   "it": "Ho lavorato tutta la giornata.",
+   "id": "L6-05",
+   "lezione": "L6"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "quantita"
+   ],
+   "testo": "Les boulangeries accueillent ___ 12 millions de clients par jour. (circa)",
+   "risposte": [
+    "près de",
+    "environ",
+    "à peu près"
+   ],
+   "it": "Le panetterie accolgono circa 12 milioni di clienti al giorno.",
+   "id": "L6-06",
+   "lezione": "L6"
+  },
+  {
+   "tipo": "traduci",
+   "tag": [
+    "quantita"
+   ],
+   "testo": "Ho troppo lavoro.",
+   "risposte": [
+    "J'ai trop de travail."
+   ],
+   "id": "L6-07",
+   "lezione": "L6"
+  },
+  {
+   "tipo": "traduci",
+   "tag": [
+    "quantita"
+   ],
+   "testo": "Ho molti amici.",
+   "risposte": [
+    "J'ai beaucoup d'amis."
+   ],
+   "id": "L6-08",
+   "lezione": "L6"
+  },
+  {
+   "tipo": "traduci",
+   "tag": [
+    "comparativi"
+   ],
+   "testo": "Marco è più alto di Luca.",
+   "risposte": [
+    "Marco est plus grand que Luca.",
+    "Marc est plus grand que Luc."
+   ],
+   "spiegazione": "Il secondo termine vuole *que*.",
+   "id": "L6-09",
+   "lezione": "L6"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "comparativi"
+   ],
+   "testo": "La pratique est moins simple ___ la théorie.",
+   "risposte": [
+    "que"
+   ],
+   "id": "L6-10",
+   "lezione": "L6"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "comparativi"
+   ],
+   "testo": "Questo vino è migliore.",
+   "opzioni": [
+    "Ce vin est meilleur.",
+    "Ce vin est mieux."
+   ],
+   "risposte": [
+    "Ce vin est meilleur."
+   ],
+   "spiegazione": "Aggettivo → *meilleur* (migliore).",
+   "id": "L6-11",
+   "lezione": "L6"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "comparativi"
+   ],
+   "testo": "Lei canta meglio di me.",
+   "opzioni": [
+    "Elle chante mieux que moi.",
+    "Elle chante meilleur que moi."
+   ],
+   "risposte": [
+    "Elle chante mieux que moi."
+   ],
+   "spiegazione": "Avverbio → *mieux* (meglio).",
+   "id": "L6-12",
+   "lezione": "L6"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "comparativi"
+   ],
+   "testo": "Nous avons ___ d'argent que nos amis. (tanto quanto)",
+   "risposte": [
+    "autant"
+   ],
+   "aiuto": "Con un nome: autant de.",
+   "id": "L6-13",
+   "lezione": "L6"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "comparativi"
+   ],
+   "testo": "Cet hiver est ___ que l'année dernière. (peggiore)",
+   "risposte": [
+    "pire"
+   ],
+   "id": "L6-14",
+   "lezione": "L6"
+  },
+  {
+   "tipo": "traduci",
+   "tag": [
+    "comparativi"
+   ],
+   "testo": "È il ristorante migliore della città.",
+   "risposte": [
+    "C'est le meilleur restaurant de la ville."
+   ],
+   "id": "L6-15",
+   "lezione": "L6"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "comparativi"
+   ],
+   "testo": "Elle est aussi talentueuse ___ sa sœur.",
+   "risposte": [
+    "que"
+   ],
+   "id": "L6-16",
+   "lezione": "L6"
+  },
+  {
+   "tipo": "ascolta",
+   "tag": [
+    "comparativi"
+   ],
+   "testo": "La baguette de tradition a plus de goût que la baguette blanche.",
+   "risposte": [
+    "La baguette de tradition a plus de goût que la baguette blanche."
+   ],
+   "it": "La baguette tradizionale ha più gusto della baguette bianca.",
+   "id": "L6-17",
+   "lezione": "L6"
+  },
+  {
+   "tipo": "scrivi",
+   "tag": [
+    "comparativi",
+    "quantita"
+   ],
+   "consegna": "Quali valori sono più importanti per te?",
+   "spunti": [
+    "Confronta due coppie: la tradition ou le progrès, la patience ou la curiosité…",
+    "Modello: Je pense que… est plus utile que…",
+    "Qual è il valore più importante? E il meno importante?"
+   ],
+   "id": "L6-18",
+   "lezione": "L6"
+  },
+  {
+   "id": "L10-01",
+   "tipo": "completa",
+   "tag": [
+    "avverbi-maniera"
+   ],
+   "testo": "Il marche ___ (lent).",
+   "risposte": [
+    "lentement"
+   ],
+   "lezione": "L10",
+   "it": "Cammina lentamente."
+  },
+  {
+   "id": "L10-02",
+   "tipo": "completa",
+   "tag": [
+    "avverbi-maniera"
+   ],
+   "testo": "___ (heureux), il n'y a pas de blessés.",
+   "risposte": [
+    "Heureusement"
+   ],
+   "lezione": "L10",
+   "it": "Per fortuna non ci sono feriti."
+  },
+  {
+   "id": "L10-03",
+   "tipo": "completa",
+   "tag": [
+    "avverbi-maniera"
+   ],
+   "testo": "Elle parle ___ (doux) au bébé.",
+   "risposte": [
+    "doucement"
+   ],
+   "lezione": "L10",
+   "it": "Parla dolcemente al bambino."
+  },
+  {
+   "id": "L10-04",
+   "tipo": "completa",
+   "tag": [
+    "avverbi-maniera"
+   ],
+   "testo": "Il parle ___ (courant) espagnol.",
+   "risposte": [
+    "couramment"
+   ],
+   "aiuto": "-ant → -amment",
+   "lezione": "L10",
+   "it": "Parla correntemente spagnolo."
+  },
+  {
+   "id": "L10-05",
+   "tipo": "completa",
+   "tag": [
+    "avverbi-maniera"
+   ],
+   "testo": "___ (évident), c'est une blague !",
+   "risposte": [
+    "Évidemment"
+   ],
+   "aiuto": "-ent → -emment",
+   "lezione": "L10",
+   "it": "Ovviamente è uno scherzo!"
+  },
+  {
+   "id": "L10-06",
+   "tipo": "completa",
+   "tag": [
+    "avverbi-maniera"
+   ],
+   "testo": "C'est ___ (vrai) incroyable.",
+   "risposte": [
+    "vraiment"
+   ],
+   "aiuto": "Aggettivo che finisce per vocale: si parte dal maschile.",
+   "lezione": "L10",
+   "it": "È davvero incredibile."
+  },
+  {
+   "id": "L10-07",
+   "tipo": "scelta",
+   "tag": [
+    "avverbi-maniera"
+   ],
+   "testo": "Il chante très ___.",
+   "opzioni": [
+    "bien",
+    "bon",
+    "bonne"
+   ],
+   "risposte": [
+    "bien"
+   ],
+   "spiegazione": "Con un verbo serve l'avverbio **bien**; *bon* è aggettivo (*un bon chanteur*).",
+   "lezione": "L10",
+   "it": "Canta molto bene."
+  },
+  {
+   "id": "L10-08",
+   "tipo": "trasforma",
+   "tag": [
+    "avverbi-maniera"
+   ],
+   "consegna": "Metti l'avverbio tra parentesi al posto giusto.",
+   "testo": "J'ai dormi. (bien)",
+   "risposte": [
+    "J'ai bien dormi."
+   ],
+   "spiegazione": "Avverbio breve: tra ausiliare e participio.",
+   "lezione": "L10",
+   "it": "Ho dormito bene."
+  },
+  {
+   "id": "L10-09",
+   "tipo": "traduci",
+   "tag": [
+    "avverbi-maniera"
+   ],
+   "testo": "Parla troppo velocemente.",
+   "risposte": [
+    "Il parle trop vite.",
+    "Elle parle trop vite.",
+    "Il parle trop rapidement.",
+    "Elle parle trop rapidement."
+   ],
+   "lezione": "L10"
+  },
+  {
+   "id": "L10-10",
+   "tipo": "completa",
+   "tag": [
+    "avverbi-luogo"
+   ],
+   "testo": "J'habite tout ___ de la gare.",
+   "risposte": [
+    "près"
+   ],
+   "lezione": "L10",
+   "it": "Abito vicinissimo alla stazione."
+  },
+  {
+   "id": "L10-11",
+   "tipo": "completa",
+   "tag": [
+    "avverbi-luogo"
+   ],
+   "testo": "Il fait beau : les enfants jouent ___.",
+   "risposte": [
+    "dehors"
+   ],
+   "aiuto": "fuori",
+   "lezione": "L10",
+   "it": "Fa bel tempo: i bambini giocano fuori."
+  },
+  {
+   "id": "L10-12",
+   "tipo": "scelta",
+   "tag": [
+    "avverbi-luogo"
+   ],
+   "testo": "La boulangerie est ___ de chez moi : cinq minutes à pied.",
+   "opzioni": [
+    "près",
+    "dedans",
+    "ailleurs"
+   ],
+   "risposte": [
+    "près"
+   ],
+   "lezione": "L10",
+   "it": "La panetteria è vicino a casa mia: cinque minuti a piedi."
+  },
+  {
+   "id": "L10-13",
+   "tipo": "completa",
+   "tag": [
+    "avverbi-luogo"
+   ],
+   "testo": "J'ai cherché mes clés ___ : dans la cuisine, dans la chambre, au salon.",
+   "risposte": [
+    "partout"
+   ],
+   "lezione": "L10",
+   "it": "Ho cercato le chiavi dappertutto: in cucina, in camera, in salotto."
+  },
+  {
+   "id": "L10-14",
+   "tipo": "completa",
+   "tag": [
+    "avverbi-luogo"
+   ],
+   "testo": "Ce restaurant est fermé, allons manger ___.",
+   "risposte": [
+    "ailleurs"
+   ],
+   "lezione": "L10",
+   "it": "Questo ristorante è chiuso, andiamo a mangiare altrove."
+  },
+  {
+   "id": "L10-15",
+   "tipo": "errore",
+   "tag": [
+    "avverbi-luogo"
+   ],
+   "testo": "Quale frase è corretta?",
+   "opzioni": [
+    "J'habite loin de Paris.",
+    "J'habite loin à Paris.",
+    "J'habite loin Paris."
+   ],
+   "risposte": [
+    "J'habite loin de Paris."
+   ],
+   "spiegazione": "*Lontano da* = *loin **de***.",
+   "lezione": "L10"
+  },
+  {
+   "id": "L10-16",
+   "tipo": "traduci",
+   "tag": [
+    "avverbi-luogo"
+   ],
+   "testo": "Il gatto è fuori.",
+   "risposte": [
+    "Le chat est dehors."
+   ],
+   "lezione": "L10"
+  },
+  {
+   "id": "L10-17",
+   "tipo": "traduci",
+   "tag": [
+    "avverbi-luogo"
+   ],
+   "testo": "Abito vicino alla panetteria.",
+   "risposte": [
+    "J'habite près de la boulangerie."
+   ],
+   "lezione": "L10"
+  },
+  {
+   "id": "L10-18",
+   "tipo": "ascolta",
+   "tag": [
+    "avverbi-maniera"
+   ],
+   "testo": "Aujourd'hui, il pleut : je marche lentement jusqu'à la boulangerie.",
+   "risposte": [
+    "Aujourd'hui, il pleut : je marche lentement jusqu'à la boulangerie."
+   ],
+   "it": "Oggi piove: cammino lentamente fino alla panetteria.",
+   "lezione": "L10"
+  },
+  {
+   "id": "L10-19",
+   "tipo": "scrivi",
+   "tag": [
+    "avverbi-maniera",
+    "avverbi-luogo"
+   ],
+   "consegna": "Descrivi la copertina di un libro che conosci e immagina la trama, usando almeno tre avverbi (di tempo, di modo o di luogo).",
+   "spunti": [
+    "Che cosa vedi sulla copertina?",
+    "Dove e quando si svolge la storia?",
+    "Come si comporta il personaggio principale?",
+    "Usa per esempio: lentement, soudain, ailleurs, partout, heureusement"
+   ],
+   "lezione": "L10"
+  }
+ ]
+}

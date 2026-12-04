@@ -1,18 +1,8 @@
 {
- "id": "INT-suoni",
- "titolo": "Integrazione: pronuncia per italiani",
- "tipo": "integrazione",
- "livello": "A1-A2",
- "fonte": "Fonetica del francese",
- "data": "2026-12-03",
- "temi": [
-  "u/ou",
-  "nasali",
-  "s/z",
-  "e muta"
- ],
- "descrizione": "",
- "teoria": [
+ "id": "pronuncia",
+ "titolo": "Pronuncia",
+ "descrizione": "I suoni difficili per un italiano.",
+ "schede": [
   {
    "id": "pronuncia",
    "titolo": "Pronuncia: i suoni difficili per un italiano",
@@ -297,7 +287,5 @@
    "it": "Hai visto tutti per strada?",
    "id": "INT-suoni-13"
   }
- ],
- "lessico": [],
- "ordine": 13
+ ]
 }

@@ -13,7 +13,8 @@ export function h(html) {
 
 // Markdown minimo: **grassetto**, *corsivo francese*, ~~barrato~~, elenchi "- ", paragrafi.
 function inline(s) {
-  return esc(s)
+  // tipografia francese: lo spazio prima di ? ! : ; non va a capo
+  return esc(String(s ?? "").replace(/ ([?!:;])/g, "\u00a0$1"))
     .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
     .replace(/~~(.+?)~~/g, "<s>$1</s>")
     .replace(/\*(.+?)\*/g, '<em lang="fr">$1</em>');

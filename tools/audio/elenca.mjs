@@ -9,9 +9,10 @@ import { testiDaLeggere } from "../../js/testi.js";
 const root = join(dirname(fileURLToPath(import.meta.url)), "..", "..", "content");
 const J = (p) => JSON.parse(readFileSync(join(root, p), "utf8"));
 const idx = J("indice.json");
-const moduli = idx.moduli.map((m) => J(m.file));
+const aree = idx.aree.map((a) => J(a.file));
+const voci = J(idx.lessico).voci;
 const verbi = J(idx.verbi).verbi;
-const testi = testiDaLeggere(moduli, verbi);
+const testi = testiDaLeggere(aree, voci, verbi);
 const hashes = new Set(testi.map((x) => x.h));
 if (hashes.size !== testi.length) { console.error("Impronte duplicate: serve un'impronta più lunga"); process.exit(1); }
 process.stdout.write(JSON.stringify(testi));

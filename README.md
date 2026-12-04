@@ -18,12 +18,9 @@ Indirizzo dell'app: **https://smokingweb.github.io/croissant/**
 - **Computer (Chrome/Edge)**: icona di installazione nella barra degli indirizzi.
 
 ### Aggiornare i contenuti
-Quando Claude ti consegna un modulo nuovo (es. `L10.json`) e l'`indice.json` aggiornato:
-1. nel repository apri la cartella `content/moduli` → «Add file» → «Upload files» e carica `L10.json`;
-2. nella cartella `content` carica il nuovo `indice.json` (sostituisce il vecchio);
-3. se ti ha dato anche `verbi.json`, caricalo in `content`.
+Di solito è Claude a pubblicare direttamente su `main` (vedi `docs/LINEE-GUIDA.md`). Se invece ti consegna dei file da caricare a mano, ognuno va nella sua cartella dentro `content/` (`teoria/`, `lezioni/`, oppure direttamente `content/` per `indice.json`, `lessico.json` e `verbi.json`): «Add file» → «Upload files».
 
-L'app scarica i contenuti nuovi alla prima apertura con connessione e ti mostra «Novità» nella schermata Oggi.
+L'app scarica i contenuti nuovi alla prima apertura con connessione e mostra le lezioni nuove nella schermata Oggi.
 
 ## Progressi e dispositivi
 I progressi restano sul dispositivo. Per passare a un altro dispositivo: Progressi → Impostazioni e backup → «Esporta i progressi», poi «Importa i progressi…» sull'altro.
@@ -34,5 +31,5 @@ Vedi `docs/LINEE-GUIDA.md`. Prima di pubblicare: `node tools/valida.mjs`.
 ## Struttura
 - `index.html`, `css/app.css`: interfaccia (stile Apple HIG)
 - `js/`: motore (ripasso FSRS, player degli esercizi, schermate, ricerca)
-- `content/`: tutti i contenuti in JSON
+- `content/`: tutti i contenuti in JSON — `teoria/` (grammatica per argomento, con esercizi), `lezioni/` (percorsi delle lezioni), `lessico.json`, `verbi.json`
 - `sw.js`, `manifest.webmanifest`, `icons/`: funzionamento offline e installazione

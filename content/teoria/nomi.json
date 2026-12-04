@@ -1,0 +1,826 @@
+{
+ "id": "nomi",
+ "titolo": "Articoli, nomi e aggettivi",
+ "descrizione": "Articoli, possessivi, femminile e plurale, preposizioni.",
+ "schede": [
+  {
+   "id": "femminile-aggettivi",
+   "titolo": "Femminile e plurale degli aggettivi",
+   "livello": "A1-A2",
+   "sommario": "Di regola +e (grand → grande); -eux → -euse, -if → -ive, -er → -ère, -el → -elle, -en → -enne. Plurale +s.",
+   "blocchi": [
+    {
+     "t": "testo",
+     "md": "**Regola generale**: si aggiunge **-e** al maschile: *content → contente, grand → grande*. Se il maschile finisce già in *-e* non cambia: *triste, malade, sympathique*."
+    },
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "Maschile",
+      "Femminile",
+      "Esempio"
+     ],
+     "righe": [
+      [
+       "-eux",
+       "-euse",
+       "paresseux → paresseuse"
+      ],
+      [
+       "-if",
+       "-ive",
+       "pensif → pensive"
+      ],
+      [
+       "-er",
+       "-ère",
+       "cher → chère"
+      ],
+      [
+       "-el",
+       "-elle",
+       "ponctuel → ponctuelle"
+      ],
+      [
+       "-en",
+       "-enne",
+       "italien → italienne"
+      ],
+      [
+       "-on",
+       "-onne",
+       "bon → bonne"
+      ],
+      [
+       "-et",
+       "-ette",
+       "muet → muette"
+      ],
+      [
+       "-eur",
+       "-euse",
+       "menteur → menteuse"
+      ],
+      [
+       "-c",
+       "-che / -que",
+       "blanc → blanche · public → publique"
+      ]
+     ]
+    },
+    {
+     "t": "testo",
+     "md": "**Irregolari** frequenti: *beau → belle, nouveau → nouvelle, vieux → vieille, doux → douce, long → longue, frais → fraîche, gentil → gentille*.\n\n**Plurale**: si aggiunge **-s** (*contents, contentes*). Non cambiano gli aggettivi in *-s* o *-x* (*heureux*); *-eau → -eaux* (*beaux*), *-al → -aux* (*normaux*)."
+    },
+    {
+     "t": "italiano",
+     "md": "In italiano maschile e femminile si distinguono quasi sempre dalla **vocale finale**, che si sente (*contento / contenta*). In francese la differenza spesso è **solo scritta** (*fatigué / fatiguée* suonano uguali), oppure si sente perché al femminile si pronuncia la consonante finale: *grand / grande*, *content / contente*.\n\nL'aggettivo si accorda con il genere **francese** del nome, che a volte è diverso dall'italiano: *la mer est froide* = il mare è freddo."
+    },
+    {
+     "t": "esempi",
+     "voci": [
+      {
+       "fr": "Il est paresseux, elle est paresseuse.",
+       "it": "Lui è pigro, lei è pigra."
+      },
+      {
+       "fr": "Un vieux livre, une vieille maison.",
+       "it": "Un vecchio libro, una vecchia casa."
+      },
+      {
+       "fr": "La mer est froide.",
+       "it": "Il mare è freddo."
+      }
+     ]
+    }
+   ],
+   "vedi": [
+    "contrari-prefissi"
+   ]
+  },
+  {
+   "id": "preposizioni-articolate",
+   "titolo": "Preposizioni articolate: au, aux, du, des",
+   "livello": "A1-A2",
+   "sommario": "à + le = au, à + les = aux; de + le = du, de + les = des. À la, à l', de la, de l' non cambiano.",
+   "blocchi": [
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "",
+      "le",
+      "la",
+      "l'",
+      "les"
+     ],
+     "righe": [
+      [
+       "à",
+       "au",
+       "à la",
+       "à l'",
+       "aux"
+      ],
+      [
+       "de",
+       "du",
+       "de la",
+       "de l'",
+       "des"
+      ]
+     ]
+    },
+    {
+     "t": "testo",
+     "md": "Esempi: *jouer **au** foot, **aux** jeux vidéo, **à la** balle*; *jusqu'**au** soir*; *le livre **du** professeur*; *jouer **du** piano*; *je parle **aux** élèves*."
+    },
+    {
+     "t": "italiano",
+     "md": "L'italiano contrae tutte le preposizioni semplici con tutti gli articoli (*al, allo, alla, ai, agli, alle, del, dello…*). Il francese contrae **solo à e de**, e **solo con le e les**: *à la, à l', de la, de l'* restano separati.\n\n*Du* e *des* hanno due valori: preposizione articolata (*le livre du professeur* = il libro del professore) e partitivo (*du pain* = del pane)."
+    },
+    {
+     "t": "attenzione",
+     "md": "Con i pronomi complemento *le, les* non si contrae: *je commence à le faire* (non ~~au faire~~)."
+    },
+    {
+     "t": "esempi",
+     "voci": [
+      {
+       "fr": "Je vais au cinéma.",
+       "it": "Vado al cinema."
+      },
+      {
+       "fr": "Il joue aux jeux vidéo jusqu'au soir.",
+       "it": "Gioca ai videogiochi fino a sera."
+      },
+      {
+       "fr": "C'est la voiture du voisin.",
+       "it": "È la macchina del vicino."
+      },
+      {
+       "fr": "Je parle aux élèves.",
+       "it": "Parlo agli studenti."
+      }
+     ]
+    }
+   ],
+   "vedi": [
+    "partitivi",
+    "jouer-a-de",
+    "preposizioni-luoghi"
+   ]
+  },
+  {
+   "id": "partitivi",
+   "titolo": "Articoli partitivi: du, de la, de l', des",
+   "sommario": "Obbligatori davanti a quantità non precisate; diventano de dopo negazione e quantità.",
+   "livello": "A1",
+   "blocchi": [
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "",
+      "Partitivo",
+      "Esempio"
+     ],
+     "righe": [
+      [
+       "maschile",
+       "du",
+       "du pain, du fromage"
+      ],
+      [
+       "femminile",
+       "de la",
+       "de la viande, de la crème"
+      ],
+      [
+       "davanti a vocale",
+       "de l'",
+       "de l'eau, de l'avoine"
+      ],
+      [
+       "plurale",
+       "des",
+       "des pâtes, des œufs"
+      ]
+     ]
+    },
+    {
+     "t": "testo",
+     "md": "- Dopo una **negazione** → **de / d'**: *je ne mange pas **de** viande*\n- Dopo una **quantità** → **de**: *beaucoup **de** pain, un kilo **de** pommes*\n- Con i verbi di **gusto** (aimer, adorer, détester, préférer) → articolo determinativo: *j'aime **le** fromage*"
+    },
+    {
+     "t": "italiano",
+     "md": "In italiano il partitivo è facoltativo (*mangio pane* / *mangio del pane*). In francese è **obbligatorio**: il nome non resta mai «nudo». *Mangio pane* = *je mange **du** pain*."
+    },
+    {
+     "t": "esempi",
+     "voci": [
+      {
+       "fr": "Je mange du pain le matin.",
+       "it": "La mattina mangio pane."
+      },
+      {
+       "fr": "Il n'y a plus de lait.",
+       "it": "Non c'è più latte."
+      }
+     ]
+    }
+   ],
+   "vedi": [
+    "negazione",
+    "quantita",
+    "meteo"
+   ]
+  },
+  {
+   "id": "possessivi",
+   "titolo": "Aggettivi possessivi",
+   "sommario": "mon/ma/mes, ton/ta/tes, son/sa/ses, notre/nos, votre/vos, leur/leurs; mai l'articolo.",
+   "livello": "A1",
+   "blocchi": [
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "",
+      "Maschile",
+      "Femminile",
+      "Plurale"
+     ],
+     "righe": [
+      [
+       "io",
+       "mon",
+       "ma",
+       "mes"
+      ],
+      [
+       "tu",
+       "ton",
+       "ta",
+       "tes"
+      ],
+      [
+       "lui / lei",
+       "son",
+       "sa",
+       "ses"
+      ],
+      [
+       "noi",
+       "notre",
+       "notre",
+       "nos"
+      ],
+      [
+       "voi",
+       "votre",
+       "votre",
+       "vos"
+      ],
+      [
+       "loro",
+       "leur",
+       "leur",
+       "leurs"
+      ]
+     ]
+    },
+    {
+     "t": "italiano",
+     "md": "- **Niente articolo**: *il mio libro* = *mon livre*.\n- *son / sa* si accorda con la cosa posseduta, non con chi possiede: *son fils* = suo figlio (di lui **o** di lei).\n- Davanti a vocale il femminile diventa *mon, ton, son*: *mon amie*.\n- *mes parents* = i miei **genitori**."
+    },
+    {
+     "t": "esempi",
+     "voci": [
+      {
+       "fr": "Marie parle avec son fils.",
+       "it": "Marie parla con suo figlio."
+      },
+      {
+       "fr": "Paolo et sa fille",
+       "it": "Paolo e sua figlia"
+      }
+     ]
+    }
+   ],
+   "vedi": [
+    "falsi-amici"
+   ]
+  },
+  {
+   "id": "preposizioni-luoghi",
+   "titolo": "À, en, au, aux con città e paesi",
+   "sommario": "à + città; en + paese femminile; au + maschile; aux + plurale. Provenienza: de, du, des.",
+   "livello": "A1",
+   "blocchi": [
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "Luogo",
+      "Andare / essere",
+      "Venire da"
+     ],
+     "righe": [
+      [
+       "città",
+       "à Paris",
+       "de Paris"
+      ],
+      [
+       "paese femminile (spesso in -e)",
+       "en France, en Italie",
+       "de France, d'Italie"
+      ],
+      [
+       "paese maschile",
+       "au Portugal, au Japon, au Canada",
+       "du Portugal, du Japon"
+      ],
+      [
+       "paese plurale",
+       "aux États-Unis",
+       "des États-Unis"
+      ]
+     ]
+    },
+    {
+     "t": "italiano",
+     "md": "Dove l'italiano dice sempre «in» (*in Francia, in Portogallo*), il francese distingue: *en France* ma *au Portugal*. Per le città: *à Paris* = a Parigi, come in italiano."
+    }
+   ],
+   "vedi": []
+  }
+ ],
+ "esercizi": [
+  {
+   "tipo": "completa",
+   "tag": [
+    "possessivi"
+   ],
+   "testo": "Paolo est avec ___ fille. (sua)",
+   "risposte": [
+    "sa"
+   ],
+   "id": "SP-06",
+   "lezione": "SP"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "possessivi"
+   ],
+   "testo": "Marie parle avec ___ fils. (suo)",
+   "risposte": [
+    "son"
+   ],
+   "aiuto": "Si accorda con *fils*, non con Marie.",
+   "id": "SP-07",
+   "lezione": "SP"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "possessivi"
+   ],
+   "testo": "C'est ___ amie Julie. (mia)",
+   "risposte": [
+    "mon"
+   ],
+   "aiuto": "Femminile davanti a vocale.",
+   "it": "È la mia amica Julie.",
+   "id": "SP-08",
+   "lezione": "SP"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "possessivi"
+   ],
+   "testo": "Les enfants aiment ___ parents. (loro)",
+   "risposte": [
+    "leurs"
+   ],
+   "it": "I bambini amano i loro genitori.",
+   "id": "SP-09",
+   "lezione": "SP"
+  },
+  {
+   "tipo": "traduci",
+   "tag": [
+    "possessivi"
+   ],
+   "testo": "Il mio libro è sul tavolo.",
+   "risposte": [
+    "Mon livre est sur la table."
+   ],
+   "spiegazione": "Niente articolo davanti al possessivo.",
+   "id": "SP-10",
+   "lezione": "SP"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "partitivi"
+   ],
+   "testo": "Je mange ___ pain.",
+   "risposte": [
+    "du"
+   ],
+   "id": "INT-articoli-01"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "partitivi"
+   ],
+   "testo": "Elle boit ___ eau.",
+   "risposte": [
+    "de l'"
+   ],
+   "id": "INT-articoli-02"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "partitivi"
+   ],
+   "testo": "Il y a ___ tomates dans le frigo.",
+   "risposte": [
+    "des"
+   ],
+   "id": "INT-articoli-03"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "partitivi",
+    "negazione"
+   ],
+   "testo": "Je ne mange pas ___ viande.",
+   "risposte": [
+    "de"
+   ],
+   "aiuto": "Dopo la negazione.",
+   "id": "INT-articoli-04"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "partitivi"
+   ],
+   "testo": "J'aime ___ fromage.",
+   "risposte": [
+    "le"
+   ],
+   "aiuto": "Verbo di gusto.",
+   "spiegazione": "Con *aimer* si usa l'articolo determinativo.",
+   "id": "INT-articoli-05"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "partitivi"
+   ],
+   "testo": "Compro frutta.",
+   "opzioni": [
+    "J'achète des fruits.",
+    "J'achète fruits.",
+    "J'achète de fruits."
+   ],
+   "risposte": [
+    "J'achète des fruits."
+   ],
+   "id": "INT-articoli-06"
+  },
+  {
+   "tipo": "traduci",
+   "tag": [
+    "partitivi"
+   ],
+   "testo": "Vuoi del caffè?",
+   "risposte": [
+    "Tu veux du café ?",
+    "Veux-tu du café ?",
+    "Vous voulez du café ?",
+    "Voulez-vous du café ?"
+   ],
+   "id": "INT-articoli-07"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "partitivi",
+    "quantita"
+   ],
+   "testo": "Un kilo ___ pommes, s'il vous plaît.",
+   "risposte": [
+    "de"
+   ],
+   "id": "INT-articoli-08"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "preposizioni-luoghi"
+   ],
+   "testo": "J'habite ___ Rome.",
+   "risposte": [
+    "à"
+   ],
+   "id": "INT-luoghi-01"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "preposizioni-luoghi"
+   ],
+   "testo": "Il travaille ___ France.",
+   "risposte": [
+    "en"
+   ],
+   "id": "INT-luoghi-02"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "preposizioni-luoghi"
+   ],
+   "testo": "Nous allons ___ Portugal.",
+   "risposte": [
+    "au"
+   ],
+   "id": "INT-luoghi-03"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "preposizioni-luoghi"
+   ],
+   "testo": "Ils vivent ___ États-Unis.",
+   "risposte": [
+    "aux"
+   ],
+   "id": "INT-luoghi-04"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "preposizioni-luoghi"
+   ],
+   "testo": "Je viens ___ Italie.",
+   "risposte": [
+    "d'"
+   ],
+   "id": "INT-luoghi-05"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "preposizioni-luoghi"
+   ],
+   "testo": "Elle rentre ___ Japon.",
+   "risposte": [
+    "du"
+   ],
+   "id": "INT-luoghi-06"
+  },
+  {
+   "tipo": "traduci",
+   "tag": [
+    "preposizioni-luoghi"
+   ],
+   "testo": "Vado in Spagna e poi in Canada.",
+   "risposte": [
+    "Je vais en Espagne et ensuite au Canada.",
+    "Je vais en Espagne puis au Canada.",
+    "Je vais en Espagne et puis au Canada."
+   ],
+   "id": "INT-luoghi-07"
+  },
+  {
+   "id": "G-prepart-01",
+   "tipo": "completa",
+   "tag": [
+    "preposizioni-articolate"
+   ],
+   "testo": "Je vais ___ marché.",
+   "risposte": [
+    "au"
+   ],
+   "it": "Vado al mercato."
+  },
+  {
+   "id": "G-prepart-02",
+   "tipo": "completa",
+   "tag": [
+    "preposizioni-articolate"
+   ],
+   "testo": "Le professeur parle ___ élèves.",
+   "risposte": [
+    "aux"
+   ],
+   "it": "Il professore parla agli studenti."
+  },
+  {
+   "id": "G-prepart-03",
+   "tipo": "completa",
+   "tag": [
+    "preposizioni-articolate"
+   ],
+   "testo": "C'est le livre ___ professeur.",
+   "risposte": [
+    "du"
+   ],
+   "it": "È il libro del professore."
+  },
+  {
+   "id": "G-prepart-04",
+   "tipo": "completa",
+   "tag": [
+    "preposizioni-articolate"
+   ],
+   "testo": "Nous allons ___ plage.",
+   "risposte": [
+    "à la"
+   ],
+   "it": "Andiamo in spiaggia."
+  },
+  {
+   "id": "G-prepart-05",
+   "tipo": "completa",
+   "tag": [
+    "preposizioni-articolate"
+   ],
+   "testo": "Elle revient ___ école à cinq heures.",
+   "risposte": [
+    "de l'"
+   ],
+   "it": "Torna da scuola alle cinque."
+  },
+  {
+   "id": "G-prepart-06",
+   "tipo": "completa",
+   "tag": [
+    "preposizioni-articolate",
+    "jouer-a-de"
+   ],
+   "testo": "Il joue ___ guitare.",
+   "risposte": [
+    "de la"
+   ],
+   "aiuto": "Strumento: *jouer de*.",
+   "it": "Suona la chitarra."
+  },
+  {
+   "id": "G-prepart-07",
+   "tipo": "completa",
+   "tag": [
+    "preposizioni-articolate",
+    "jouer-a-de"
+   ],
+   "testo": "Les enfants jouent ___ jeux vidéo.",
+   "risposte": [
+    "aux"
+   ],
+   "it": "I bambini giocano ai videogiochi."
+  },
+  {
+   "id": "G-prepart-08",
+   "tipo": "traduci",
+   "tag": [
+    "preposizioni-articolate"
+   ],
+   "testo": "Il ristorante dell'hotel è chiuso.",
+   "risposte": [
+    "Le restaurant de l'hôtel est fermé."
+   ]
+  },
+  {
+   "id": "G-prepart-09",
+   "tipo": "traduci",
+   "tag": [
+    "preposizioni-articolate"
+   ],
+   "testo": "Parlo al direttore.",
+   "risposte": [
+    "Je parle au directeur."
+   ]
+  },
+  {
+   "id": "G-femm-01",
+   "tipo": "completa",
+   "tag": [
+    "femminile-aggettivi"
+   ],
+   "testo": "Mon frère est paresseux, ma sœur est ___.",
+   "risposte": [
+    "paresseuse"
+   ],
+   "it": "Mio fratello è pigro, mia sorella è pigra."
+  },
+  {
+   "id": "G-femm-02",
+   "tipo": "completa",
+   "tag": [
+    "femminile-aggettivi"
+   ],
+   "testo": "Il est pensif, elle est ___.",
+   "risposte": [
+    "pensive"
+   ],
+   "it": "Lui è pensieroso, lei è pensierosa."
+  },
+  {
+   "id": "G-femm-03",
+   "tipo": "completa",
+   "tag": [
+    "femminile-aggettivi"
+   ],
+   "testo": "Une femme ___ (ponctuel).",
+   "risposte": [
+    "ponctuelle"
+   ],
+   "it": "Una donna puntuale."
+  },
+  {
+   "id": "G-femm-04",
+   "tipo": "completa",
+   "tag": [
+    "femminile-aggettivi"
+   ],
+   "testo": "Une ___ (beau) journée.",
+   "risposte": [
+    "belle"
+   ],
+   "it": "Una bella giornata."
+  },
+  {
+   "id": "G-femm-05",
+   "tipo": "completa",
+   "tag": [
+    "femminile-aggettivi"
+   ],
+   "testo": "Une ___ (vieux) maison.",
+   "risposte": [
+    "vieille"
+   ],
+   "it": "Una vecchia casa."
+  },
+  {
+   "id": "G-femm-06",
+   "tipo": "completa",
+   "tag": [
+    "femminile-aggettivi"
+   ],
+   "testo": "Les pâtes sont ___ (italien).",
+   "risposte": [
+    "italiennes"
+   ],
+   "aiuto": "*les pâtes*: femminile plurale.",
+   "it": "La pasta è italiana."
+  },
+  {
+   "id": "G-femm-07",
+   "tipo": "completa",
+   "tag": [
+    "femminile-aggettivi"
+   ],
+   "testo": "La mer est ___ (froid).",
+   "risposte": [
+    "froide"
+   ],
+   "spiegazione": "*La mer* è femminile in francese (in italiano *il mare* è maschile).",
+   "it": "Il mare è freddo."
+  },
+  {
+   "id": "G-femm-08",
+   "tipo": "scelta",
+   "tag": [
+    "femminile-aggettivi"
+   ],
+   "testo": "Elle est très ___.",
+   "opzioni": [
+    "généreuse",
+    "généreux",
+    "généreuxe"
+   ],
+   "risposte": [
+    "généreuse"
+   ],
+   "it": "È molto generosa."
+  },
+  {
+   "id": "G-femm-09",
+   "tipo": "traduci",
+   "tag": [
+    "femminile-aggettivi"
+   ],
+   "testo": "Mia zia è gentile e generosa.",
+   "risposte": [
+    "Ma tante est gentille et généreuse."
+   ]
+  }
+ ]
+}

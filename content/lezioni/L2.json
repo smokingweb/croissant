@@ -1,0 +1,45 @@
+{
+ "id": "L2",
+ "titolo": "Le emozioni",
+ "livello": "A2",
+ "fonte": "A2L2 Paolo.pptx",
+ "data": "2026-10-20",
+ "temi": [
+  "emozioni",
+  "espressioni",
+  "linguaggio SMS"
+ ],
+ "descrizione": "",
+ "grammatica": {
+  "spiegata": [
+   "espressioni-avoir",
+   "emozioni"
+  ],
+  "usata": [
+   {
+    "id": "femminile-aggettivi",
+    "esempio": "pensif / pensive, amoureux / amoureuse"
+   },
+   {
+    "id": "forma-passiva",
+    "esempio": "il a été peint par Eugène Delacroix"
+   },
+   {
+    "id": "condizionale",
+    "esempio": "Quelle serait ta réaction si tu te retrouvais dans ces situations ?"
+   },
+   {
+    "id": "futur-proche-passe-recent",
+    "esempio": "tu viens de gagner à la loterie"
+   },
+   {
+    "id": "infinito-passato",
+    "esempio": "après avoir passé un rendez-vous important"
+   },
+   {
+    "id": "domande",
+    "esempio": "Quel Macron es-tu aujourd'hui ?"
+   }
+  ]
+ }
+}

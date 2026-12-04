@@ -1,0 +1,40 @@
+{
+ "id": "L3",
+ "titolo": "Il futuro e la tecnologia",
+ "livello": "A2",
+ "fonte": "A2L3 Paolo.pptx",
+ "data": "2026-10-20",
+ "temi": [
+  "futuro",
+  "tecnologia",
+  "telefono"
+ ],
+ "descrizione": "",
+ "grammatica": {
+  "spiegata": [
+   "futur-simple"
+  ],
+  "usata": [
+   {
+    "id": "condizionale",
+    "esempio": "pour exprimer un doute, on utilise le conditionnel"
+   },
+   {
+    "id": "negazione",
+    "esempio": "je ne mange plus de viande"
+   },
+   {
+    "id": "relativi-composti",
+    "esempio": "un téléphone… avec lequel vous pourrez appeler"
+   },
+   {
+    "id": "domande",
+    "esempio": "De quoi parlera-t-on ?"
+   },
+   {
+    "id": "futur-proche-passe-recent",
+    "esempio": "France Télécom va tester le produit"
+   }
+  ]
+ }
+}

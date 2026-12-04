@@ -1,7 +1,7 @@
 // Le schermate: Oggi, Teoria, Esercizi, Lessico, Progressi, Impostazioni, Ricerca.
 import { h, esc, md, mdInline, shuffle, today, relDays, plural, searchKey } from "./util.js";
 import { icon, sheet, segmented, toast, alertBox, copyText, ring } from "./ui.js";
-import { C, search, cardAvailable, theoryOpen, mastery } from "./content.js";
+import { C, search, cardAvailable, theoryOpen, needsReading, mastery, lessonLabel, dizionari, occorrenze } from "./content.js";
 import * as store from "./store.js";
 import * as speech from "./speech.js";
 import { startSession } from "./player.js";
@@ -11,8 +11,8 @@ const view = () => document.getElementById("view");
 const S = () => store.get();
 const audioBtn = (text, label = "Ascolta") => speech.supported() ? `<button class="icon-btn audio" data-say="${esc(text)}" aria-label="${label}">${icon("audio")}</button>` : "";
 import { cleanFr, subjForm } from "./testi.js";
-const modTitle = (id) => C.modules.find((m) => m.id === id)?.titolo || id;
-const modLabel = (id) => (id.startsWith("INT") ? "Integrazione" : id === "SP" ? "Parole sparse" : /^[A-C]\dL/.test(id) ? `${id.slice(0, 2)} · Lezione ${id.slice(3)}` : "Lezione " + id.slice(1));
+const lessonTitle = (id) => C.lessonById.get(id)?.titolo || "";
+const exSource = (e) => (e.lezione ? lessonTitle(e.lezione) : C.theory.get(e.tag[0])?.titolo || "");
 document.addEventListener("click", (e) => {
   const b = e.target.closest("[data-say]");
   if (b) { e.stopPropagation(); speech.speak(b.dataset.say); }
@@ -83,9 +83,9 @@ export function renderOggi() {
   const nToday = st.history[d] || 0, goal = st.settings.obiettivo;
   const streak = store.streakNow();
   const sess = Math.min(st.settings.sessione, due.length + fresh.length);
-  const newMods = C.modules.filter((m) => !st.seenModules.includes(m.id));
+  const newMods = C.lessons.filter((m) => !st.seenModules.includes(m.id));
   const firstRun = Object.keys(st.cards).length === 0;
-  const unread = [...C.theory.values()].filter((t) => t.moduloTipo === "integrazione" && !st.read[t.id]);
+  const unread = [...C.theory.values()].filter((t) => needsReading(t.id)).sort((a, b) => b.usataIn.length - a.usataIn.length);
   const weak = weakCards(50).length;
 
   body.append(h(`<section class="hero card">
@@ -98,20 +98,20 @@ export function renderOggi() {
   </section>`));
   body.querySelector(".start").onclick = startDaily;
 
-  if (firstRun) body.append(h(`<section class="card note-card">${icon("info")}<div><b>Benvenuto!</b><p>Ogni giorno l'app ti propone i ripassi in scadenza e qualche elemento nuovo, nell'ordine delle tue lezioni. Le schede di <b>Integrazione</b> entrano nel ripasso dopo che le hai lette nella sezione Teoria.</p></div></section>`));
+  if (firstRun) body.append(h(`<section class="card note-card">${icon("info")}<div><b>Benvenuto!</b><p>Ogni giorno l'app ti propone i ripassi in scadenza e qualche elemento nuovo, nell'ordine delle tue lezioni. Gli argomenti di grammatica non spiegati a lezione entrano nel ripasso dopo che hai letto la loro scheda.</p></div></section>`));
 
   if (newMods.length && !firstRun) {
-    const c = h(`<section class="card news"><h3>${icon("lampo")} Novità</h3><p>${plural(newMods.length, "modulo aggiunto", "moduli aggiunti")}: ${newMods.map((m) => `<b>${esc(m.titolo)}</b>`).join(", ")}.</p><button class="btn tinted">Vai alla teoria</button></section>`);
-    c.querySelector("button").onclick = () => { st.seenModules = C.modules.map((m) => m.id); store.save(); location.hash = "#teoria"; };
+    const c = h(`<section class="card news"><h3>${icon("lampo")} Novità</h3><p>${plural(newMods.length, "lezione aggiunta", "lezioni aggiunte")}: ${newMods.map((m) => `<b>${esc(m.titolo)}</b>`).join(", ")}.</p><button class="btn tinted">Apri la lezione</button></section>`);
+    c.querySelector("button").onclick = () => { st.seenModules = C.lessons.map((m) => m.id); store.save(); location.hash = "#lezione/" + newMods[0].id; };
     body.append(c);
-  } else if (firstRun) { st.seenModules = C.modules.map((m) => m.id); store.save(); }
+  } else if (firstRun) { st.seenModules = C.lessons.map((m) => m.id); store.save(); }
 
   if (unread.length) {
     const t = unread[0];
     const c = h(`<h2 class="sec">Da studiare</h2>`);
     const g = h(`<div class="group"><button class="cell tall"><span class="cell-icon tint-orange">${icon("teoria")}</span><span class="cell-main"><span>${esc(t.titolo)}</span><span class="cell-sub">${esc(t.sommario)}</span></span>${icon("chevron", "chev")}</button></div>`);
     g.querySelector(".cell").onclick = () => (location.hash = "#teoria/" + t.id);
-    body.append(c, g, h(`<p class="footnote pad-x">${plural(unread.length, "scheda di integrazione non ancora letta", "schede di integrazione non ancora lette")}.</p>`));
+    body.append(c, g, h(`<p class="footnote pad-x">${plural(unread.length, "scheda non ancora letta", "schede non ancora lette")}: i loro esercizi entrano nel ripasso dopo la lettura.</p>`));
   }
 
   body.append(h(`<h2 class="sec">Allenamento libero</h2>`));
@@ -135,38 +135,80 @@ export function quick(a) {
 function pickWriting() {
   const items = [...C.exercises.values()].filter((e) => e.tipo === "scrivi");
   const s = sheet({ title: "Scrittura", body: `<p class="footnote pad">Scegli una consegna. Alla fine potrai copiare il testo per farlo correggere da Claude.</p>
-    <div class="group inset">${items.map((e) => `<button class="cell tall" data-id="${esc(e.id)}"><span class="cell-main"><span>${esc(e.consegna)}</span><span class="cell-sub">${esc(modTitle(e.modulo))}</span></span>${icon("chevron", "chev")}</button>`).join("")}</div>` });
+    <div class="group inset">${items.map((e) => `<button class="cell tall" data-id="${esc(e.id)}"><span class="cell-main"><span>${esc(e.consegna)}</span><span class="cell-sub">${esc(exSource(e))}</span></span>${icon("chevron", "chev")}</button>`).join("")}</div>` });
   s.body.addEventListener("click", (e) => { const b = e.target.closest("[data-id]"); if (!b) return; s.close(); startSession([C.cardById.get("ex:" + b.dataset.id) || { id: "ex:" + b.dataset.id, kind: "ex", ref: b.dataset.id, tags: C.exercises.get(b.dataset.id).tag }], { title: "Scrittura", mode: "pratica" }); });
 }
 
 // ===================== TEORIA =====================
-let theoryFilter = "tutte", theoryQuery = "";
+let theoryMode = "argomenti", theoryQuery = "";
 export function renderTeoria() {
   const body = page("Teoria");
   const sb = searchBar("Cerca un argomento", theoryQuery, (q) => { theoryQuery = q; draw(); });
-  const seg = segmented([["tutte", "Tutte"], ["lezione", "Lezioni"], ["integrazione", "Integrazioni"]], theoryFilter, (v) => { theoryFilter = v; draw(); });
+  const seg = segmented([["argomenti", "Argomenti"], ["lezioni", "Lezioni"]], theoryMode, (v) => { theoryMode = v; draw(); });
   const list = h('<div class="theory-list"></div>');
   body.append(sb, h('<div class="seg-wrap"></div>'), list);
   body.querySelector(".seg-wrap").append(seg);
   function draw() {
     const k = searchKey(theoryQuery);
     let html = "";
-    for (const m of C.modules) {
-      if (theoryFilter !== "tutte" && m.tipo !== theoryFilter) continue;
-      const ts = m.teoria.filter((t) => !k || searchKey(t.titolo + " " + t.sommario).includes(k));
-      if (!ts.length) continue;
-      html += `<h2 class="sec mod"><small>${esc(modLabel(m.id))}</small>${esc(m.titolo)}</h2><div class="group">` + ts.map((t) => theoryCell(t)).join("") + "</div>";
+    if (theoryMode === "argomenti") {
+      for (const a of C.areas) {
+        const ts = a.schede.filter((t) => !k || searchKey(t.titolo + " " + t.sommario).includes(k));
+        if (!ts.length) continue;
+        html += `<h2 class="sec mod"><small>${esc(plural(a.schede.length, "scheda", "schede"))}</small>${esc(a.titolo)}</h2><div class="group">` + ts.map((t) => theoryCell(t)).join("") + "</div>";
+      }
+    } else {
+      const ls = C.lessons.filter((l) => !k || searchKey(l.titolo + " " + (l.temi || []).join(" ")).includes(k));
+      html = ls.length ? `<div class="group">${ls.map((l) => lessonCell(l)).join("")}</div><p class="footnote pad-x">Le lezioni sono percorsi: raccolgono la grammatica spiegata o usata in classe, gli esercizi e le parole nuove. Grammatica e lessico restano disponibili anche da soli.</p>` : "";
     }
-    list.innerHTML = html || `<p class="empty">Nessun argomento trovato.</p>`;
+    list.innerHTML = html || `<p class="empty">Nessun risultato.</p>`;
   }
-  list.addEventListener("click", (e) => { const b = e.target.closest("[data-th]"); if (b) location.hash = "#teoria/" + b.dataset.th; });
+  list.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-th]"); if (b) { location.hash = "#teoria/" + b.dataset.th; return; }
+    const l = e.target.closest("[data-lez]"); if (l) location.hash = "#lezione/" + l.dataset.lez;
+  });
   draw();
 }
-function theoryCell(t) {
+function lessonCell(l) {
+  const g = l.grammatica, n = [...C.exercises.values()].filter((e) => e.lezione === l.id).length;
+  const bits = [lessonLabel(l.id), plural(g.spiegata.length + (g.usata || []).length, "argomento", "argomenti"), plural(n, "esercizio", "esercizi")];
+  return `<button class="cell tall" data-lez="${esc(l.id)}"><span class="cell-main"><span>${esc(l.titolo)}</span><span class="cell-sub">${esc(bits.join(" · "))}</span></span>${icon("chevron", "chev")}</button>`;
+}
+function theoryCell(t, note = "") {
   const full = C.theory.get(t.id) || t;
   const m = mastery(t.id), read = S().read[t.id];
-  const right = full.moduloTipo === "integrazione" && !read ? '<span class="badge orange">Da leggere</span>' : m !== null ? `<span class="pct ${m < 50 ? "low" : m < 80 ? "mid" : "high"}">${m}%</span>` : read ? icon("ok", "read-ok") : "";
-  return `<button class="cell tall" data-th="${esc(t.id)}"><span class="cell-main"><span>${esc(t.titolo)}</span><span class="cell-sub">${esc(t.sommario)}</span></span>${right}${icon("chevron", "chev")}</button>`;
+  const right = needsReading(t.id) ? '<span class="badge orange">Da leggere</span>' : m !== null ? `<span class="pct ${m < 50 ? "low" : m < 80 ? "mid" : "high"}">${m}%</span>` : read ? icon("ok", "read-ok") : "";
+  return `<button class="cell tall" data-th="${esc(t.id)}"><span class="cell-main"><span>${esc(full.titolo)}</span><span class="cell-sub">${esc(note || full.sommario)}</span></span>${right}${icon("chevron", "chev")}</button>`;
+}
+
+// ===================== LEZIONE =====================
+export function renderLezione(id) {
+  const l = C.lessonById.get(id);
+  if (!l) { location.hash = "#teoria"; return; }
+  theoryMode = "lezioni";
+  const body = page(l.titolo, { back: { label: "Teoria", href: "#teoria" }, subtitle: esc([lessonLabel(l.id), l.livello].filter(Boolean).join(" · ")) });
+  const exs = [...C.exercises.values()].filter((e) => e.lezione === l.id && e.tipo !== "scrivi");
+  const words = C.vocab.filter((v) => v.lezione === l.id);
+  const g = l.grammatica;
+  const el = h(`<div>
+    ${l.descrizione ? `<p class="theory-sum">${esc(l.descrizione)}</p>` : ""}
+    <div class="theory-actions">
+      ${exs.length ? `<button class="btn primary wide ex">${icon("esercizi")}<span>Esercizi della lezione (${exs.length})</span></button>` : ""}
+      ${words.length ? `<button class="btn tinted wide words">${icon("lessico")}<span>Ripassa le parole (${words.length})</span></button>` : ""}
+    </div>
+    ${g.spiegata.length ? `<h2 class="sec">Grammatica spiegata a lezione</h2><div class="group">${g.spiegata.map((t) => C.theory.get(t)).filter(Boolean).map((t) => theoryCell(t)).join("")}</div>` : ""}
+    ${(g.usata || []).length ? `<h2 class="sec">Grammatica usata nei testi</h2><p class="footnote pad-x">Argomenti che compaiono nei testi della lezione senza essere spiegati.</p><div class="group">${g.usata.map((u) => typeof u === "string" ? { id: u } : u).filter((u) => C.theory.has(u.id)).map((u) => theoryCell(C.theory.get(u.id), u.esempio ? "«" + u.esempio + "»" : "")).join("")}</div>` : ""}
+    ${words.length ? `<h2 class="sec">Parole nuove</h2><div class="group">${words.map((v) => `<div class="cell lex" data-v="${esc(v.id)}" role="button" tabindex="0"><span class="cell-main"><span lang="fr">${esc(v.fr)}</span><span class="cell-sub">${esc(v.it)}</span></span>${audioBtn(cleanFr(v.fr))}</div>`).join("")}</div>` : ""}
+    ${l.fonte ? `<p class="footnote pad-x">Materiale: ${esc(l.fonte)}${l.data ? " · " + new Date(l.data).toLocaleDateString("it-IT") : ""}</p>` : ""}
+  </div>`);
+  body.append(el);
+  el.querySelector(".ex")?.addEventListener("click", () => startSession(shuffle(exs.map((x) => C.cardById.get("ex:" + x.id)).filter(Boolean)).slice(0, 15), { title: l.titolo, mode: "pratica" }));
+  el.querySelector(".words")?.addEventListener("click", () => startSession(shuffle(words.map((v) => C.cardById.get("lx:" + v.id)).filter(Boolean)).slice(0, 20), { title: "Parole · " + l.titolo, mode: "pratica" }));
+  el.addEventListener("click", (e) => {
+    if (e.target.closest("[data-say]")) return;
+    const b = e.target.closest("[data-th]"); if (b) { location.hash = "#teoria/" + b.dataset.th; return; }
+    const w = e.target.closest("[data-v]"); if (w) openWord(w.dataset.v);
+  });
 }
 
 function theoryContent(t, { quick = false } = {}) {
@@ -181,9 +223,11 @@ function theoryContent(t, { quick = false } = {}) {
     return "";
   }).join("");
   const tense = Object.entries(C.tenses).find(([, x]) => x.teoria === t.id);
-  const isInt = t.moduloTipo === "integrazione";
+  const isInt = needsReading(t.id);
+  const lez = [...t.spiegataIn.map((x) => [x, "spiegata"]), ...t.usataIn.filter((x) => !t.spiegataIn.includes(x)).map((x) => [x, "usata"])];
   const el = h(`<div class="theory">
-    <p class="theory-meta"><span class="pill">${esc(modLabel(t.modulo))}</span><span class="pill">${esc(t.livello || "")}</span>${mastery(t.id) !== null ? `<span class="pill">Padronanza ${mastery(t.id)}%</span>` : ""}</p>
+    <p class="theory-meta"><span class="pill">${esc(t.areaTitolo)}</span>${t.livello ? `<span class="pill">${esc(t.livello)}</span>` : ""}${mastery(t.id) !== null ? `<span class="pill">Padronanza ${mastery(t.id)}%</span>` : ""}</p>
+    ${lez.length ? `<p class="theory-meta lez">${lez.map(([x, k]) => `<a class="pill link" href="#lezione/${esc(x)}" title="${k === "spiegata" ? "Spiegata" : "Usata"} in questa lezione">${k === "spiegata" ? "Spiegata" : "Usata"}: ${esc(lessonLabel(x))}</a>`).join("")}</p>` : ""}
     ${quick ? `<h2 class="theory-title">${esc(t.titolo)}</h2>` : ""}
     <p class="theory-sum">${esc(t.sommario)}</p>
     ${blocks}
@@ -233,7 +277,7 @@ let exMode = "argomenti";
 export function renderEsercizi() {
   const body = page("Esercizi");
   const nEx = [...C.exercises.values()].length;
-  body.append(h(`<p class="subtitle-in">${plural(nEx, "esercizio", "esercizi")} in ${plural(C.modules.length, "modulo", "moduli")}, più ${plural(Object.keys(C.verbs).length, "verbo", "verbi")} da coniugare e ${plural(C.vocab.length, "parola", "parole")}.</p>`));
+  body.append(h(`<p class="subtitle-in">${plural(nEx, "esercizio", "esercizi")} su ${plural(C.theory.size, "argomento", "argomenti")}, più ${plural(Object.keys(C.verbs).length, "verbo", "verbi")} da coniugare e ${plural(C.vocab.length, "parola", "parole")}.</p>`));
   const tiles = h(`<div class="tiles">
     <button class="tile" data-a="mix"><span class="tile-ic tint-blue">${icon("lampo")}</span><b>Sessione mista</b><span>12 esercizi a caso</span></button>
     <button class="tile" data-a="weak"><span class="tile-ic tint-red">${icon("bandiera")}</span><b>Punti deboli</b><span>Dagli errori</span></button>
@@ -249,16 +293,16 @@ export function renderEsercizi() {
   function draw() {
     if (exMode === "argomenti") {
       let html = "";
-      for (const m of C.modules) {
-        const rows = m.teoria.filter((t) => (C.byTag.get(t.id) || []).length).map((t) => {
+      for (const m of C.areas) {
+        const rows = m.schede.filter((t) => (C.byTag.get(t.id) || []).length).map((t) => {
           const n = C.byTag.get(t.id).length, mm = mastery(t.id);
           return `<button class="cell" data-topic="${esc(t.id)}"><span class="cell-main"><span>${esc(t.titolo)}</span><span class="cell-sub">${plural(n, "esercizio", "esercizi")}${!theoryOpen(t.id) ? " · teoria da leggere" : ""}</span></span>${mm !== null ? `<span class="pct ${mm < 50 ? "low" : mm < 80 ? "mid" : "high"}">${mm}%</span>` : ""}<span class="cell-btn" data-th="${esc(t.id)}" role="button" aria-label="Teoria">${icon("teoria")}</span>${icon("play", "chev play")}</button>`;
         }).join("");
-        if (rows) html += `<h2 class="sec mod"><small>${esc(modLabel(m.id))}</small>${esc(m.titolo)}</h2><div class="group">${rows}</div>`;
+        if (rows) html += `<h2 class="sec mod">${esc(m.titolo)}</h2><div class="group">${rows}</div>`;
       }
       list.innerHTML = html;
     } else if (exMode === "lezioni") {
-      list.innerHTML = `<div class="group">${C.modules.map((m) => `<button class="cell" data-mod="${esc(m.id)}"><span class="cell-main"><span>${esc(m.titolo)}</span><span class="cell-sub">${esc(modLabel(m.id))} · ${plural(m.esercizi.length, "esercizio", "esercizi")}</span></span>${icon("play", "chev play")}</button>`).join("")}</div>`;
+      list.innerHTML = `<div class="group">${C.lessons.map((m) => [m, [...C.exercises.values()].filter((e) => e.lezione === m.id && e.tipo !== "scrivi").length]).filter(([, n]) => n).map(([m, n]) => `<button class="cell" data-mod="${esc(m.id)}"><span class="cell-main"><span>${esc(m.titolo)}</span><span class="cell-sub">${esc(lessonLabel(m.id))} · ${plural(n, "esercizio", "esercizi")}</span></span>${icon("play", "chev play")}</button>`).join("")}</div>`;
     } else {
       const types = {};
       for (const e of C.exercises.values()) types[e.tipo] = (types[e.tipo] || 0) + 1;
@@ -273,7 +317,7 @@ export function renderEsercizi() {
     if (th) { e.stopPropagation(); openTheory(th.dataset.th); return; }
     const b = e.target.closest(".cell"); if (!b) return;
     if (b.dataset.topic) practiceTopic(b.dataset.topic);
-    if (b.dataset.mod) { const m = C.modules.find((x) => x.id === b.dataset.mod); startSession(shuffle(m.esercizi.filter((x) => x.tipo !== "scrivi").map((x) => C.cardById.get("ex:" + x.id))).slice(0, 15), { title: m.titolo, mode: "pratica" }); }
+    if (b.dataset.mod) { const m = C.lessonById.get(b.dataset.mod); startSession(shuffle([...C.exercises.values()].filter((x) => x.lezione === m.id && x.tipo !== "scrivi").map((x) => C.cardById.get("ex:" + x.id)).filter(Boolean)).slice(0, 15), { title: m.titolo, mode: "pratica" }); }
     if (b.dataset.type) {
       const t = b.dataset.type;
       if (t === "scrivi") return pickWriting();
@@ -286,6 +330,12 @@ export function renderEsercizi() {
 
 // ===================== LESSICO =====================
 let lexMode = "parole", lexQuery = "", lexFilter = "tutte";
+function hardWords() {
+  const st = S(), n = new Map();
+  for (const e of st.errors) if (e.id?.startsWith("lx:")) n.set(e.id.slice(3), (n.get(e.id.slice(3)) || 0) + 1);
+  for (const [id, c] of Object.entries(st.cards)) if (id.startsWith("lx:") && (c.lapses || 0) > 0) n.set(id.slice(3), Math.max(n.get(id.slice(3)) || 0, c.lapses));
+  return n;
+}
 export function renderLessico() {
   const body = page("Lessico");
   const sb = searchBar("Cerca in francese o in italiano", lexQuery, (q) => { lexQuery = q; draw(); });
@@ -295,30 +345,49 @@ export function renderLessico() {
   const list = h('<div class="lex-list"></div>');
   body.append(sb, wrap, chips, list);
   function drawChips() {
+    const used = new Set(C.vocab.map((v) => v.tema));
     const opts = lexMode === "parole"
-      ? [["tutte", "Tutte"], ["stelle", "★ Preferite"], ...C.modules.filter((m) => m.lessico.length).map((m) => [m.id, m.id === "SP" ? "Sparse" : m.id]), ["A1", "A1"], ["A2", "A2"], ["B1", "B1"]]
+      ? [["tutte", "Tutte"], ["temi", "Per tema"], ["difficili", "Difficili"], ["stelle", "★ Preferite"], ...C.temi.filter((t) => used.has(t.id)).map((t) => ["t:" + t.id, t.titolo])]
       : [["tutte", "Tutti"], ["stelle", "★ Preferiti"], ["avoir", "con avoir"], ["être", "con être"]];
     if (!opts.some(([v]) => v === lexFilter)) lexFilter = "tutte";
     chips.innerHTML = opts.map(([v, l]) => `<button class="fchip" aria-pressed="${v === lexFilter}" data-f="${esc(v)}">${esc(l)}</button>`).join("");
   }
   chips.addEventListener("click", (e) => { const b = e.target.closest(".fchip"); if (!b) return; lexFilter = b.dataset.f; drawChips(); draw(); });
+  const row = (v, st, extra = "") => {
+    const s = stato(st.cards["lx:" + v.id]);
+    return `<div class="cell lex" data-v="${esc(v.id)}" role="button" tabindex="0"><span class="dot ${s.replace(/ /g, "-")}" title="${s}"></span><span class="cell-main"><span lang="fr">${esc(v.fr)}${st.stars[v.id] ? ' <span class="star-on">★</span>' : ""}</span><span class="cell-sub">${esc(v.it)}${extra}</span></span>${audioBtn(cleanFr(v.fr))}</div>`;
+  };
   function draw() {
     const k = searchKey(lexQuery), st = S();
     if (lexMode === "parole") {
       let items = C.vocab.filter((v) => !k || searchKey(v.fr + " " + v.it).includes(k));
-      if (lexFilter === "stelle") items = items.filter((v) => st.stars[v.id]);
-      else if (/^(A1|A2|B1)$/.test(lexFilter)) items = items.filter((v) => v.livello === lexFilter);
-      else if (lexFilter !== "tutte") items = items.filter((v) => v.modulo === lexFilter);
-      const sortKey = (v) => searchKey(v.fr.replace(/^(le |la |l'|les |un |une |des )/, ""));
+      const sortKey = (v) => searchKey(v.fr.replace(/^(le |la |l'|les |un |une |des |se |s')/, ""));
       items.sort((a, b) => sortKey(a).localeCompare(sortKey(b)));
-      let html = "", letter = "";
-      for (const v of items) {
-        const L = sortKey(v)[0]?.toUpperCase() || "#";
-        if (L !== letter) { if (letter) html += "</div>"; html += `<h2 class="sec letter">${L}</h2><div class="group">`; letter = L; }
-        const s = stato(st.cards["lx:" + v.id]);
-        html += `<div class="cell lex" data-v="${esc(v.id)}" role="button" tabindex="0"><span class="dot ${s.replace(/ /g, "-")}" title="${s}"></span><span class="cell-main"><span lang="fr">${esc(v.fr)}${st.stars[v.id] ? ' <span class="star-on">★</span>' : ""}</span><span class="cell-sub">${esc(v.it)}</span></span>${audioBtn(cleanFr(v.fr))}</div>`;
+      let html = "";
+      if (lexFilter === "difficili") {
+        const hw = hardWords();
+        items = items.filter((v) => hw.has(v.id)).sort((a, b) => hw.get(b.id) - hw.get(a.id));
+        html = items.length ? `<div class="group">${items.map((v) => row(v, st, ` · ${plural(hw.get(v.id), "errore", "errori")}`)).join("")}</div>`
+          : `<p class="empty">Ancora nessuna parola sbagliata. Qui compaiono le parole su cui sbagli nel ripasso.</p>`;
+        if (items.length) html += `<button class="btn tinted wide mt hard-go">${icon("lampo")}<span>Ripassa le parole difficili</span></button>`;
+      } else if (lexFilter === "temi") {
+        for (const t of C.temi) {
+          const ws = items.filter((v) => v.tema === t.id);
+          if (ws.length) html += `<h2 class="sec">${esc(t.titolo)} <small>${ws.length}</small></h2><div class="group">${ws.map((v) => row(v, st)).join("")}</div>`;
+        }
+      } else {
+        if (lexFilter === "stelle") items = items.filter((v) => st.stars[v.id]);
+        else if (lexFilter.startsWith("t:")) items = items.filter((v) => v.tema === lexFilter.slice(2));
+        let letter = "";
+        for (const v of items) {
+          const L = sortKey(v)[0]?.toUpperCase() || "#";
+          if (L !== letter) { if (letter) html += "</div>"; html += `<h2 class="sec letter">${L}</h2><div class="group">`; letter = L; }
+          html += row(v, st);
+        }
+        if (html) html += "</div>";
       }
-      list.innerHTML = (html ? html + "</div>" : `<p class="empty">Nessuna parola trovata.</p>`) + `<p class="footnote pad-x">${plural(items.length, "parola", "parole")} · il livello è una stima.</p>`;
+      list.innerHTML = (html || `<p class="empty">Nessuna parola trovata.</p>`) + `<p class="footnote pad-x">${plural(items.length, "parola", "parole")}.</p>`;
+      list.querySelector(".hard-go")?.addEventListener("click", () => startSession(items.slice(0, 20).map((v) => C.cardById.get("lx:" + v.id)).filter(Boolean), { title: "Parole difficili", mode: "pratica" }));
     } else {
       let items = Object.entries(C.verbs).filter(([inf, v]) => !k || searchKey(inf + " " + v.it + " " + Object.values(v.t).flat().map((x) => x.f).join(" ")).includes(k));
       if (lexFilter === "stelle") items = items.filter(([inf]) => st.stars["verbo:" + inf]);
@@ -337,28 +406,41 @@ export function renderLessico() {
   drawChips(); draw();
 }
 
+const CAT = { nome: "nome", verbo: "verbo", parola: "aggettivo o avverbio", espressione: "espressione" };
 export function openWord(id, onChange) {
   const v = C.vocabById.get(id); if (!v) return;
   const st = S(), card = st.cards["lx:" + id];
-  const verb = C.verbs[v.fr];
+  const verb = C.verbs[v.fr] || (v.cat === "verbo" ? C.verbs[v.fr.replace(/\s*\(.*?\)/, "")] : null);
+  const errs = st.errors.filter((e) => e.id === "lx:" + id).length;
+  const occ = occorrenze(v);
+  const dz = dizionari(v);
+  const gen = v.genere ? (v.genere === "m" ? "maschile" : "femminile") : "";
   const el = h(`<div class="word">
     <div class="word-head"><p class="word-fr" lang="fr">${esc(v.fr)}</p>${audioBtn(cleanFr(v.fr))}</div>
     <p class="word-it">${esc(v.it)}</p>
-    ${v.nota ? `<aside class="callout it"><p class="callout-h">Nota</p><p>${mdInline(v.nota)}</p></aside>` : ""}
+    <p class="word-cat">${esc([CAT[v.cat] || v.cat, gen].filter(Boolean).join(" · "))}</p>
+    ${v.nota ? `<aside class="callout it"><p class="callout-h">Per un italiano</p><p>${mdInline(v.nota)}</p></aside>` : ""}
+    ${occ.length ? `<h3 class="sec">Nelle frasi dell'app</h3><div class="examples">${occ.map((o) => `<div class="example"><p lang="fr">${esc(o.fr)} ${audioBtn(o.fr)}</p>${o.it ? `<p class="muted">${esc(o.it)}</p>` : ""}</div>`).join("")}</div>` : ""}
+    <h3 class="sec">Approfondisci nel dizionario</h3>
     <div class="group inset">
-      <div class="cell"><span class="cell-main">Categoria</span><span class="cell-detail">${esc(v.cat)}${v.genere ? " · " + (v.genere === "m" ? "maschile" : "femminile") : ""}</span></div>
-      <div class="cell"><span class="cell-main">Livello (stima)</span><span class="cell-detail">${esc(v.livello)}</span></div>
-      <div class="cell"><span class="cell-main">Modulo</span><span class="cell-detail">${esc(modTitle(v.modulo))}</span></div>
-      <div class="cell"><span class="cell-main">Ripasso</span><span class="cell-detail">${card ? `${stato(card)} · prossimo ${relDays(card.due)}` : "non ancora introdotta"}</span></div>
+      <a class="cell" href="${dz.traduzione}" target="_blank" rel="noopener"><span class="cell-icon tint-blue">${icon("libri")}</span><span class="cell-main"><span>Traduzione</span><span class="cell-sub">Larousse francese-italiano</span></span>${icon("chevron", "chev")}</a>
+      <a class="cell" href="${dz.definizione}" target="_blank" rel="noopener"><span class="cell-icon tint-indigo">${icon("libri")}</span><span class="cell-main"><span>Definizione in francese</span><span class="cell-sub">Larousse</span></span>${icon("chevron", "chev")}</a>
+    </div>
+    <h3 class="sec">Il tuo ripasso</h3>
+    <div class="group inset">
+      <div class="cell"><span class="cell-main">Stato</span><span class="cell-detail">${card ? `${stato(card)} · prossimo ${relDays(card.due)}` : "non ancora introdotta"}</span></div>
+      ${errs ? `<div class="cell"><span class="cell-main">Errori</span><span class="cell-detail">${errs}</span></div>` : ""}
     </div>
     <div class="theory-actions">
-      <button class="btn ${st.stars[id] ? "plain" : "tinted"} wide star">${icon("stella")}<span>${st.stars[id] ? "Togli dai preferiti" : "Aggiungi ai preferiti"}</span></button>
+      <button class="btn primary wide test">${icon("esercizi")}<span>Ripassa ora</span></button>
       ${verb ? `<button class="btn tinted wide conj">${icon("ricomincia")}<span>Coniugazione</span></button>` : ""}
-      <button class="btn plain wide test">${icon("esercizi")}<span>Mettimi alla prova</span></button>
-    </div></div>`);
-  const s = sheet({ title: "Parola", body: el });
+      <button class="btn ${st.stars[id] ? "plain" : "tinted"} wide star">${icon("stella")}<span>${st.stars[id] ? "Togli dai preferiti" : "Aggiungi ai preferiti"}</span></button>
+    </div>
+    <p class="footnote word-foot">${esc([v.lezione ? lessonLabel(v.lezione) + (lessonTitle(v.lezione) ? " · " + lessonTitle(v.lezione) : "") : "", C.temi.find((t) => t.id === v.tema)?.titolo, v.livello ? "livello " + v.livello + " (stima)" : ""].filter(Boolean).join(" · "))}</p>
+  </div>`);
+  const s = sheet({ title: "Parola", body: el, large: true });
   el.querySelector(".star").onclick = () => { if (st.stars[id]) delete st.stars[id]; else st.stars[id] = 1; store.save(); s.close(); onChange?.(); toast(st.stars[id] ? "Aggiunta ai preferiti" : "Tolta dai preferiti"); };
-  el.querySelector(".conj")?.addEventListener("click", () => { s.close(); setTimeout(() => openVerb(v.fr), 300); });
+  el.querySelector(".conj")?.addEventListener("click", () => { s.close(); setTimeout(() => openVerb(verb === C.verbs[v.fr] ? v.fr : v.fr.replace(/\s*\(.*?\)/, "")), 300); });
   el.querySelector(".test").onclick = () => { s.close(); startSession([C.cardById.get("lx:" + id)], { title: "Lessico", mode: "pratica" }); };
 }
 
@@ -443,7 +525,7 @@ export function renderProgressi() {
     <button class="cell" data-go="set"><span class="cell-icon tint-gray">${icon("impostazioni")}</span><span class="cell-main">Impostazioni e backup</span>${icon("chevron", "chev")}</button>
   </div>`);
   g2.addEventListener("click", (e) => { const b = e.target.closest("[data-go]"); if (!b) return; if (b.dataset.go === "flags") openFlags(); if (b.dataset.go === "res") openResources(); if (b.dataset.go === "set") location.hash = "#impostazioni"; });
-  body.append(g2, h(`<p class="footnote pad-x">Contenuti versione ${esc(C.versione)} · ${plural(C.modules.length, "modulo", "moduli")} · ${plural(C.theory.size, "scheda", "schede")} di teoria.</p>`));
+  body.append(g2, h(`<p class="footnote pad-x">Contenuti versione ${esc(C.versione)} · ${plural(C.lessons.length, "lezione", "lezioni")} · ${plural(C.theory.size, "scheda", "schede")} di teoria.</p>`));
 }
 
 function openFlags() {
@@ -560,18 +642,18 @@ function searchBar(ph, value, onInput) {
 export function openSearch() {
   const s = sheet({ title: "Cerca", large: true, body: `<div class="search-sheet"></div>` });
   const host = s.body.querySelector(".search-sheet");
-  const res = h('<div class="search-results"><p class="footnote pad">Cerca in teoria, lessico, verbi ed esercizi. Gli accenti non servono: «eleve» trova «élève».</p></div>');
+  const res = h('<div class="search-results"><p class="footnote pad">Cerca in teoria, lezioni, lessico, verbi ed esercizi. Gli accenti non servono: «eleve» trova «élève».</p></div>');
   const sb = searchBar("Teoria, parole, verbi…", "", (q) => draw(q));
   host.append(sb, res);
   setTimeout(() => sb.querySelector("input").focus(), 120);
-  const LBL = { teoria: "Teoria", lessico: "Lessico", verbo: "Verbi", esercizio: "Esercizi" };
+  const LBL = { teoria: "Teoria", lezione: "Lezioni", lessico: "Lessico", verbo: "Verbi", esercizio: "Esercizi" };
   function draw(q) {
     const r = search(q);
     if (!q.trim()) { res.innerHTML = '<p class="footnote pad">Cerca in teoria, lessico, verbi ed esercizi.</p>'; return; }
     if (!r.length) { res.innerHTML = `<p class="empty">Nessun risultato per «${esc(q)}».</p>`; return; }
     const groups = {};
     for (const x of r) (groups[x.tipo] ||= []).push(x);
-    res.innerHTML = ["teoria", "lessico", "verbo", "esercizio"].filter((k) => groups[k]).map((k) => `<h3 class="sec">${LBL[k]}</h3><div class="group inset">${groups[k].slice(0, k === "esercizio" ? 6 : 10).map((x) => `<button class="cell tall" data-t="${k}" data-id="${esc(x.id)}"><span class="cell-main"><span ${k !== "teoria" ? 'lang="fr"' : ""}>${esc(x.titolo)}</span><span class="cell-sub">${esc(k === "esercizio" ? modTitle(x.sotto) : x.sotto)}</span></span>${icon("chevron", "chev")}</button>`).join("")}</div>`).join("");
+    res.innerHTML = ["teoria", "lezione", "lessico", "verbo", "esercizio"].filter((k) => groups[k]).map((k) => `<h3 class="sec">${LBL[k]}</h3><div class="group inset">${groups[k].slice(0, k === "esercizio" ? 6 : 10).map((x) => `<button class="cell tall" data-t="${k}" data-id="${esc(x.id)}"><span class="cell-main"><span ${k !== "teoria" ? 'lang="fr"' : ""}>${esc(x.titolo)}</span><span class="cell-sub">${esc(x.sotto)}</span></span>${icon("chevron", "chev")}</button>`).join("")}</div>`).join("");
   }
   res.addEventListener("click", (e) => {
     const b = e.target.closest("[data-t]"); if (!b) return;
@@ -579,6 +661,7 @@ export function openSearch() {
     s.close();
     setTimeout(() => {
       if (t === "teoria") location.hash = "#teoria/" + id;
+      if (t === "lezione") location.hash = "#lezione/" + id;
       if (t === "lessico") openWord(id);
       if (t === "verbo") openVerb(id);
       if (t === "esercizio") startSession([C.cardById.get("ex:" + id) || { id: "ex:" + id, kind: "ex", ref: id, tags: C.exercises.get(id).tag }], { title: "Esercizio", mode: "pratica" });

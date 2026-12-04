@@ -1,0 +1,39 @@
+{
+ "id": "L1",
+ "titolo": "Imparfait e passé composé",
+ "livello": "A2",
+ "fonte": "A2L1 Paolo.pptx",
+ "data": "2026-10-12",
+ "temi": [
+  "passato",
+  "cartolina",
+  "participi"
+ ],
+ "descrizione": "",
+ "grammatica": {
+  "spiegata": [
+   "imparfait",
+   "passe-compose",
+   "participi",
+   "imparfait-vs-pc"
+  ],
+  "usata": [
+   {
+    "id": "gerondif",
+    "esempio": "Saïd est tombé en faisant l'idiot"
+   },
+   {
+    "id": "dimostrativi",
+    "esempio": "un diplôme était remis à ceux qui n'avaient plus de certitudes"
+   },
+   {
+    "id": "domande",
+    "esempio": "Sais-tu où est parti Djamel ?"
+   },
+   {
+    "id": "negazione",
+    "esempio": "Je n'étais pas très beau"
+   }
+  ]
+ }
+}

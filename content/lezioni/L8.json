@@ -1,0 +1,42 @@
+{
+ "id": "L8",
+ "titolo": "Meteo, stagioni e sensi",
+ "livello": "A2",
+ "fonte": "A2L8 Paolo.pptx",
+ "data": "2026-11-18",
+ "temi": [
+  "meteo",
+  "stagioni",
+  "cinque sensi",
+  "natura"
+ ],
+ "descrizione": "",
+ "grammatica": {
+  "spiegata": [
+   "meteo",
+   "sensi"
+  ],
+  "usata": [
+   {
+    "id": "partitivi",
+    "esempio": "Il y a de l'orage, du brouillard"
+   },
+   {
+    "id": "gerondif",
+    "esempio": "En étendant la couverture des zones Natura 2000"
+   },
+   {
+    "id": "forma-passiva",
+    "esempio": "Une attention particulière sera portée aux forêts"
+   },
+   {
+    "id": "relativi-composti",
+    "esempio": "les catégories de sens auxquels ils font référence"
+   },
+   {
+    "id": "domande",
+    "esempio": "Que vois-tu ? Qu'entends-tu ?"
+   }
+  ]
+ }
+}
