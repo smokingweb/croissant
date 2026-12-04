@@ -121,7 +121,7 @@ Campi comuni:
 | `ordina` | `risposte` (1 frase), `it` | Le parole si mescolano dividendo la frase sugli spazi. |
 | `abbina` | `coppie` (≥ 3), `consegna` | `[["francese", "italiano"], …]`. |
 | `ascolta` | `testo`, `risposte`, `it` | Dettato: l'app legge `testo` con una delle tre voci registrate (o con la voce del dispositivo). Correzione graduata: punteggiatura ignorata, «quasi giusto» con pochi errori. |
-| `suoni` | `opzioni` (2–3 parole), `significati` (uno per opzione), `spiegazione`, `it` | L'app ne pronuncia una a caso con voci diverse. `spiegazione`: come si distinguono i suoni, con il confronto con l'italiano. |
+| `suoni` | `opzioni` (2–3 parole), `significati` (uno per opzione), `spiegazione`, `it` | L'app ne pronuncia una a caso, sempre con la voce principale. `spiegazione`: come si distinguono i suoni, con il confronto con l'italiano. |
 | `scrivi` | `consegna`, `spunti` (elenco) | Scrittura libera: non è corretta dall'app ma copiata per Claude. Non entra nel ripasso. |
 
 Regole per `risposte`:
@@ -158,7 +158,7 @@ L'audio non si scrive a mano. A ogni modifica di `content/` su `main`, la proced
 2. genera con Piper solo gli MP3 mancanti in `audio/<voce>/<impronta>.mp3`, elimina quelli non più usati e aggiorna `audio/indice.json`;
 3. salva il risultato su `main` con un commit «Audio: aggiornato con Piper».
 
-Voci: **siwis** (principale, per tutto); **siwis, upmc-0 (donna), upmc-1 (uomo)** alternate per dettati (`ascolta`) e coppie di suoni (`suoni`). L'app usa l'MP3 quando esiste e la voce del dispositivo altrimenti.
+Voci: **siwis** (principale, per tutto, anche per le coppie di suoni `suoni`); **siwis, upmc-0 (donna), upmc-1 (uomo)** alternate solo nei dettati (`ascolta`). Le voci UPMC distinguono male alcune vocali nasali (*on / an*): per questo non si usano negli esercizi sui suoni. L'app usa l'MP3 quando esiste e la voce del dispositivo altrimenti.
 Conseguenze pratiche per chi scrive i contenuti:
 - dopo aver pubblicato una lezione, l'audio arriva da solo in pochi minuti; prima di modificare di nuovo il repository conviene aggiornare la copia locale (`git pull`), perché la procedura aggiunge un commit;
 - le frasi vengono lette così come sono scritte: punteggiatura e accenti corretti contano anche per la pronuncia;

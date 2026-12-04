@@ -20,7 +20,7 @@ export function audioHash(t) {
   return a.toString(16).padStart(8, "0") + b.toString(16).padStart(8, "0");
 }
 
-// Tutti i testi da registrare. multi = true: anche con le voci alternative (dettati, coppie di suoni).
+// Tutti i testi da registrare. multi = true: anche con le voci alternative (dettati).
 // aree: file di content/teoria (schede + esercizi); voci: content/lessico.json → voci.
 export function testiDaLeggere(aree, voci, verbi) {
   const out = new Map();
@@ -40,7 +40,7 @@ export function testiDaLeggere(aree, voci, verbi) {
       if (e.tipo === "ordina") add(e.risposte[0]);
       if (e.tipo === "abbina") for (const c of e.coppie) add(c[0]);
       if (e.tipo === "ascolta") add(e.testo, true);
-      if (e.tipo === "suoni") for (const o of e.opzioni) add(o, true);
+      if (e.tipo === "suoni") for (const o of e.opzioni) add(o);
     }
   }
   for (const [inf, v] of Object.entries(verbi || {})) {

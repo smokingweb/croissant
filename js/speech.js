@@ -32,8 +32,12 @@ export function randomVoice(text) {
   const vs = useRecorded() ? clips.get(audioHash(text)) : null;
   return vs ? vs[Math.floor(Math.random() * vs.length)] : null;
 }
+// Esito: "ok" (finito), "errore" (file non riproducibile → si può usare la voce del dispositivo),
+// "interrotto" (è partito un altro audio: nessun ripiego, altrimenti si sovrapporrebbero due voci).
+let playSeq = 0;
 function playClip(c, slow) {
   if (!player) player = new Audio();
+  const my = ++playSeq;
   const base = store.get().settings.velocita || 0.9;
   player.pause();
   player.src = c.url;
@@ -41,10 +45,15 @@ function playClip(c, slow) {
   // 0.9 è la velocità «normale» della sintesi: per i file registrati corrisponde a 1.
   player.playbackRate = slow ? 0.6 : Math.min(1.25, Math.max(0.7, base / 0.9));
   return new Promise((res) => {
-    const done = (ok) => { player.onended = player.onerror = null; res(ok); };
-    player.onended = () => done(true);
-    player.onerror = () => done(false);
-    player.play().catch(() => done(false));
+    let settled = false;
+    const done = (esito) => {
+      if (settled) return; settled = true;
+      if (my === playSeq) { player.onended = player.onerror = null; }
+      res(my === playSeq ? esito : "interrotto");
+    };
+    player.onended = () => done("ok");
+    player.onerror = () => done("errore");
+    player.play().catch((e) => done(e?.name === "AbortError" || my !== playSeq ? "interrotto" : "errore"));
   });
 }
 // Scarica tutti i file audio per l'uso offline. onProgress(fatti, totale).
@@ -135,15 +144,21 @@ function pick(random) {
 let keepAlive = null;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
+let speakSeqN = 0;
 export async function speak(text, { slow = false, random = false, voice = null } = {}) {
+  const my = ++speakSeqN;
   const c = clipFor(text, { random, voice });
   if (c) {
     synth?.cancel();
-    if (await playClip(c, slow)) return true;
+    const esito = await playClip(c, slow);
+    if (esito === "ok") return true;
+    if (esito === "interrotto" || my !== speakSeqN) return false;
   }
-  if (!synth) return false;
+  if (!synth || my !== speakSeqN) return false;
+  if (c) playSeq++; // il file è fallito: nessun altro audio registrato deve considerarsi «in corso»
   player?.pause();
   await ready();
+  if (my !== speakSeqN) return false;
   // Interrompere e ripartire subito fa tacere Chrome: interrompi solo se serve e lascia una breve pausa.
   if (synth.speaking || synth.pending) { synth.cancel(); await sleep(80); }
   if (synth.paused) synth.resume();
@@ -172,7 +187,7 @@ export async function speak(text, { slow = false, random = false, voice = null }
 export async function speakSeq(texts, { gap = 450, random = false } = {}) {
   for (const t of texts) { const ok = await speak(t, { random }); if (!ok) return; await sleep(gap); }
 }
-export const stop = () => { clearInterval(keepAlive); synth?.cancel(); player?.pause(); };
+export const stop = () => { speakSeqN++; playSeq++; clearInterval(keepAlive); synth?.cancel(); player?.pause(); };
 
 let lastNotice = 0;
 function notify() {

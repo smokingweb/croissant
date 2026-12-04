@@ -398,9 +398,10 @@ const RENDER = {
   suoni(ctx) {
     const { e } = ctx.item;
     const target = e.opzioni[Math.floor(Math.random() * e.opzioni.length)];
-    ctx.body.innerHTML = `<p class="ex-instr">Quale parola senti? Ogni volta può cambiare voce.</p>
+    ctx.body.innerHTML = `<p class="ex-instr">Quale parola senti?</p>
       <div class="listen"><button class="listen-btn big">${icon("orecchio")}<span>Riascolta</span></button><button class="listen-btn slow">${icon("audio")}<span>Lento</span></button></div>`;
-    const say = () => speech.speak(target, { random: true });
+    // sempre la voce principale: nelle coppie minime le voci alternative confondono alcune vocali nasali
+    const say = () => speech.speak(target);
     ctx.body.querySelector(".big").onclick = say;
     ctx.body.querySelector(".slow").onclick = () => speech.speak(target, { slow: true });
     setTimeout(say, 300);
