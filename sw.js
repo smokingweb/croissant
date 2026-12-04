@@ -1,6 +1,6 @@
 // Service worker: l'app funziona offline. Il guscio si serve dalla cache; i contenuti dalla rete quando possibile
-// (così i moduli nuovi arrivano subito) e dalla cache quando si è offline.
-const VERSION = "v12-2026-12-04";
+// (così le lezioni nuove arrivano subito) e dalla cache quando si è offline.
+const VERSION = "v13-2026-12-04";
 const SHELL = `shell-${VERSION}`;
 const CONTENT = "content";
 const SHELL_FILES = [
@@ -12,14 +12,16 @@ const SHELL_FILES = [
 self.addEventListener("install", (e) => {
   e.waitUntil((async () => {
     const c = await caches.open(SHELL);
-    await c.addAll(SHELL_FILES);
+    // cache: "reload" → sempre dalla rete, mai dalla cache HTTP del browser (eviterebbe file vecchi mescolati ai nuovi)
+    await c.addAll(SHELL_FILES.map((f) => new Request(f, { cache: "reload" })));
     // pre-carica anche i contenuti attuali
     try {
       const cc = await caches.open(CONTENT);
       const idx = await fetch("content/indice.json", { cache: "no-cache" });
       const data = await idx.clone().json();
       await cc.put("content/indice.json", idx);
-      await cc.addAll(["content/" + data.verbi, "content/" + data.risorse, ...data.moduli.map((m) => "content/" + m.file)]);
+      const files = [data.verbi, data.risorse, data.lessico, ...(data.aree || []).map((a) => a.file), ...(data.lezioni || []).map((l) => l.file)];
+      await cc.addAll(files.filter(Boolean).map((f) => new Request("content/" + f, { cache: "reload" })));
     } catch {}
     self.skipWaiting();
   })());

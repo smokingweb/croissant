@@ -76,7 +76,13 @@ async function boot() {
   window.addEventListener("voce-muta", () => toast("La voce non è partita: controlla il volume o scegli un'altra voce nelle Impostazioni"));
   route();
   if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
-    try { navigator.serviceWorker.register("sw.js").catch(() => {}); } catch {}
+    try {
+      // quando una versione nuova prende il controllo, ricarica una volta: così non restano in uso file vecchi
+      const had = !!navigator.serviceWorker.controller;
+      let reloaded = false;
+      navigator.serviceWorker.addEventListener("controllerchange", () => { if (had && !reloaded) { reloaded = true; location.reload(); } });
+      navigator.serviceWorker.register("sw.js").then((r) => r.update?.()).catch(() => {});
+    } catch {}
   }
   window.__app = { C, store };
 }
