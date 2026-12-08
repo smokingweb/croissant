@@ -50,12 +50,16 @@ def scarica(url, dest):
 
 
 # ---------------------------------------------------------------- Lexique
+TUTTE_LE_FORME = set()
+
+
 def leggi_lexique(path):
     lemmi = {}   # (lemma, cat) -> info
     with open(path, encoding="utf-8") as f:
         rd = csv.DictReader(f, delimiter="\t")
         rapporto.append("Lexique, colonne: " + ", ".join(rd.fieldnames[:40]))
         for r in rd:
+            TUTTE_LE_FORME.add(r["ortho"].lower())
             cg = (r.get("cgram") or "").split(":")[0]
             cat = CAT.get(cg)
             if not cat: continue
@@ -241,9 +245,9 @@ def main():
                       "Wiktionnaire tramite Wiktextract — Ylonen, LREC 2022, kaikki.org (contenuti Wiktionary, CC BY-SA)"],
             "campi": {"l": "lemma", "c": "categoria", "f": "frequenza per milione (media film/libri, Lexique)", "g": "genere (nomi)",
                       "forme": "forme flesse (chiave genere+numero)", "ipa": "pronuncia IPA (Wiktionnaire)", "it": "traduzioni italiane (Wiktionnaire)",
-                      "sin": "sinonimi del significato principale, registro neutro, frequenti (Wiktionnaire + Lexique)", "sin_reg": "sinonimi di registro marcato (familiare, letterario, regionale…)", "con": "contrari", "def": "prima definizione (Wiktionnaire)"}}
+                      "sin": "sinonimi del significato principale, registro neutro, frequenti (Wiktionnaire + Lexique)", "sin_reg": "sinonimi di registro marcato (familiare, letterario, regionale…)", "con": "contrari", "def": "prima definizione (Wiktionnaire)", "forme_tutte": "tutte le forme scritte di Lexique (per il controllo ortografico)"}}
     with open(os.path.join(OUT, "lessico-base.json"), "w", encoding="utf-8") as f:
-        json.dump({"meta": meta, "voci": voci, "espressioni": espr}, f, ensure_ascii=False, separators=(",", ":"))
+        json.dump({"meta": meta, "voci": voci, "espressioni": espr, "forme_tutte": sorted(TUTTE_LE_FORME)}, f, ensure_ascii=False, separators=(",", ":"))
     with open(os.path.join(OUT, "livelli-flelex.json"), "w", encoding="utf-8") as f:
         json.dump({"meta": {"generato": time.strftime("%Y-%m-%d"), "licenza": "CC BY-NC-SA 4.0",
                             "fonte": "FLELex — François, Gala, Watrin, Fairon, LREC 2014, UCLouvain CENTAL (copia FrancophonIA/FLELex su Hugging Face)"},

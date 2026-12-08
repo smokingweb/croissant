@@ -113,6 +113,35 @@ if (lessico) {
   }
 }
 
+// --- confronto con la banca lessicale (dati/, generata da tools/lessico/costruisci.py): solo avvisi ---
+const avvisiLessico = [];
+try {
+  const base = JSON.parse(readFileSync(join(root, "..", "dati", "lessico-base.json"), "utf8"));
+  const nomi = new Map(), conosciute = new Set(base.forme_tutte || []);
+  for (const v of base.voci) {
+    if (v.c === "nome" && v.g) nomi.set(v.l, v.g);
+    conosciute.add(v.l.toLowerCase());
+    for (const f of Object.values(v.forme || {})) conosciute.add(String(f).toLowerCase());
+  }
+  for (const v of lessico?.voci || []) {
+    const fr = v.fr.replace(/\s*\(.*?\)/g, "").split(" / ")[0].trim();
+    const m = /^(le|la|un|une)\s+(\S+)$/i.exec(fr) || /^l'(\S+)$/i.exec(fr);
+    const parola = m ? (m[2] || m[1]).toLowerCase() : null;
+    const genere = v.genere || (m && /^(le|un)$/i.test(m[1]) ? "m" : m && /^(la|une)$/i.test(m[1]) ? "f" : null);
+    if (v.cat === "nome" && parola && genere && nomi.has(parola)) {
+      const g = nomi.get(parola);
+      if (g.length === 1 && g !== genere) avvisiLessico.push(`lessico ${v.id}: genere «${genere}», ma Lexique dà «${g}» per ${parola}`);
+    }
+    // ortografia: ogni parola francese della voce deve esistere in Lexique (lemma o forma flessa)
+    if (conosciute.size > 50000) for (const w of fr.toLowerCase().replace(/’/g, "'").split(/[\s,.;:!?()«»]+/)) {
+      if (!w || conosciute.has(w)) continue;
+      const t = w.replace(/^(l|d|j|m|t|s|n|c|qu|jusqu|lorsqu|puisqu)'/, "").replace(/'$/, "");
+      if (t.length > 2 && !/\d/.test(t) && !conosciute.has(t)) avvisiLessico.push(`lessico ${v.id}: «${t}» non è in Lexique (refuso o parola rara?)`);
+    }
+  }
+} catch (e) { if (e.code !== "ENOENT") warn("banca lessicale non leggibile: " + e.message); }
+for (const a of avvisiLessico) warn(a);
+
 const verbi = load(indice.verbi);
 if (verbi) {
   for (const [k, t] of Object.entries(verbi.tempi)) if (!thIds.has(t.teoria)) err(`verbi.json: il tempo ${k} punta a scheda inesistente ${t.teoria}`);
