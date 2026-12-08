@@ -3,7 +3,7 @@
 Generato il 2026-12-08.
 
 - voci (lemmi): **16623**; espressioni con traduzione: **14644**
-- con traduzione italiana: 12006; con IPA: 16146; con sinonimi: 3037
+- con traduzione italiana: 12006; con IPA: 16146; con sinonimi: 2994
 - livelli FLELex: {'A1': 1196, 'A2': 647, 'B1': 1642, 'B2': 4789, 'C1': 2985, 'C2': 2122}
 
 ## Esempi
