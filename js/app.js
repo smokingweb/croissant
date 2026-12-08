@@ -67,6 +67,16 @@ async function boot() {
   document.body.classList.remove("booting");
   setHooks({ openTheory: (id) => V.openTheory(id), onEnd: () => route() });
   window.addEventListener("hashchange", route);
+  // Un solo gestore per tutta l'app: ogni elemento con data-th (scheda) o data-lez (lezione) porta lì,
+  // in qualunque pagina, anche quelle future. Dentro una finestra (sheet) decide la finestra stessa;
+  // chi vuole un comportamento diverso (es. aprire la teoria in una finestra) chiama e.preventDefault().
+  document.addEventListener("click", (e) => {
+    if (e.defaultPrevented || e.target.closest("[data-say]")) return;
+    const el = e.target.closest("[data-th], [data-lez]");
+    if (!el || el.closest(".sheet, .player")) return;
+    const hash = el.dataset.th ? "#teoria/" + el.dataset.th : "#lezione/" + el.dataset.lez;
+    if (location.hash !== hash) location.hash = hash;
+  });
   window.addEventListener("scroll", onScroll, { passive: true });
   matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change", V.applyTheme);
   document.addEventListener("keydown", (e) => {

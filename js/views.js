@@ -236,7 +236,7 @@ function theoryContent(t, { quick = false } = {}) {
       ${tense ? `<button class="btn tinted wide verbs">${icon("ricomincia")}<span>Allena le coniugazioni: ${esc(tense[1].nome)}</span></button>` : ""}
       <button class="btn ${st.read[t.id] ? "plain" : "tinted"} wide mark">${st.read[t.id] ? icon("ok") + "<span>Scheda letta</span>" : `<span>Segna come letta${isInt ? " e aggiungila al ripasso" : ""}</span>`}</button>
     </div>
-    ${t.vedi?.length ? `<h3 class="sec">Vedi anche</h3><div class="group">${t.vedi.map((v) => C.theory.get(v)).filter(Boolean).map((v) => theoryCell(v)).join("")}</div>` : ""}
+    ${t.collegate?.length ? `<h3 class="sec">Vedi anche</h3><div class="group">${t.collegate.map((v) => C.theory.get(v)).filter(Boolean).map((v) => theoryCell(v)).join("")}</div>` : ""}
   </div>`);
   el.querySelector(".practice")?.addEventListener("click", () => practiceTopic(t.id));
   el.querySelector(".verbs")?.addEventListener("click", () => startSession(shuffle(C.cards.filter((c) => c.kind === "cj" && c.tense === tense[0])).slice(0, 15), { title: tense[1].nome, mode: "pratica" }));
@@ -506,7 +506,7 @@ export function renderProgressi() {
   body.append(h(`<h2 class="sec">Padronanza per argomento</h2>`));
   if (topics.length) {
     const g = h(`<div class="group">${topics.map(([t, m]) => `<button class="cell" data-th="${esc(t.id)}"><span class="cell-main"><span>${esc(t.titolo)}</span><span class="mbar"><span class="${m < 50 ? "low" : m < 80 ? "mid" : "high"}" style="width:${m}%"></span></span></span><span class="pct ${m < 50 ? "low" : m < 80 ? "mid" : "high"}">${m}%</span>${icon("chevron", "chev")}</button>`).join("")}</div>`);
-    g.addEventListener("click", (e) => { const b = e.target.closest("[data-th]"); if (b) openTheory(b.dataset.th); });
+    g.addEventListener("click", (e) => { const b = e.target.closest("[data-th]"); if (b) { e.preventDefault(); openTheory(b.dataset.th); } });
     body.append(g);
   } else body.append(h(`<p class="empty">Compare dopo almeno 3 risposte per argomento.</p>`));
 

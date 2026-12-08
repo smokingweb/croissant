@@ -1,0 +1,26 @@
+# Controlli automatici a ogni pubblicazione: validatore dei contenuti e prova dell'app in un browser vero.
+# Se qualcosa non va, il commit risulta con una croce rossa su GitHub e il dettaglio è nel log.
+name: Controlli
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  controlli:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Validatore dei contenuti
+        run: node tools/valida.mjs
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Installa il browser di prova
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Prova dell'app (schede, collegamenti, lezioni, lessico)
+        run: python tools/prova_app.py

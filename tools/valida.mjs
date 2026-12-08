@@ -46,6 +46,13 @@ for (const a of indice.aree) {
   }
 }
 
+// --- collegamenti tra schede: ogni scheda deve avere almeno un collegamento (scritto o inverso) ---
+{
+  const links = new Map([...thIds.keys()].map((k) => [k, 0]));
+  for (const [, d] of aree) for (const t of d.schede || []) for (const v of t.vedi || []) { links.set(t.id, links.get(t.id) + 1); if (links.has(v)) links.set(v, links.get(v) + 1); }
+  for (const [k, n] of links) if (!n) warn(`scheda ${k}: nessun «vedi» e nessuna scheda rimanda qui (aggiungi almeno un collegamento)`);
+}
+
 // --- lezioni ---
 const lezIds = new Set();
 for (const l of indice.lezioni) {

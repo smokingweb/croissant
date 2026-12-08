@@ -81,7 +81,7 @@ Le schede sono in **ordine didattico** (non per lezione). Ogni esercizio sta nel
 - Ogni scheda deve avere **almeno un blocco `italiano`**.
 - Markdown ammesso: `**grassetto**`, `*corsivo*` (si usa per le parole francesi), `~~barrato~~`, elenchi con `- ` a inizio riga, paragrafi separati da una riga vuota.
 - Nelle tabelle, ogni riga deve avere lo stesso numero di celle delle intestazioni.
-- `vedi`: id di altre schede collegate (devono esistere).
+- `vedi`: id di altre schede collegate (devono esistere). Basta scrivere i rimandi principali: l'app aggiunge da sola in «Vedi anche» i rimandi inversi (le schede che rimandano a questa) e le schede che compaiono insieme negli stessi esercizi. Il validatore avvisa se una scheda non ha nessun collegamento.
 - Prima di creare una scheda, cerca se l'argomento esiste già (inventario o `teoria/*.json`). Se esiste, **aggiungi** blocchi o esempi a quella scheda invece di duplicarla.
 - Una scheda nuova va nell'area giusta, nella posizione didattica giusta.
 
@@ -181,7 +181,7 @@ Quando lo studente scrive «nuova lezione» o aggiunge un file `A2Lxx Paolo.pptx
 6. **Esercizi sul tema** della lezione (con `lezione`): frasi **originali** (non copiare testi o canzoni delle slide), almeno un dettato (`ascolta`), un esercizio `scrivi` se la lezione ha compiti scritti, e qualche esercizio che riusa lessico e grammatica delle lezioni precedenti.
 7. **Verbi**: aggiungi a `tools/genera_verbi.py` i verbi nuovi (con la lezione) e rigenera `verbi.json`.
 8. **Indice**: lezione nella posizione cronologica giusta, nuova `versione`.
-9. **Valida** con `node tools/valida.mjs` (deve dire `OK`), poi `python3 tools/inventario.py`.
+9. **Valida** con `node tools/valida.mjs` (deve dire `OK`) e, se possibile, prova l'app con `python3 tools/prova_app.py` (serve Playwright); poi `python3 tools/inventario.py`. Dopo la pubblicazione GitHub ripete entrambi i controlli (procedura **Controlli**): se il commit risulta con una croce rossa, leggere il log e correggere.
 10. **Audio**: automatico dopo la pubblicazione (vedi 2.5).
 11. **Pubblica** e aggiorna nel progetto `claude/app-inventario.md` (e queste linee guida, se cambiano).
 

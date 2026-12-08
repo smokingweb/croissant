@@ -56,6 +56,18 @@ function build(aree, lezioni, lessico, verbi, ris) {
       for (const tg of e.tag) { if (!C.byTag.has(tg)) C.byTag.set(tg, []); C.byTag.get(tg).push(e.id); }
     }
   }
+  // Schede collegate, calcolate in automatico: rimandi scritti («vedi»), rimandi inversi
+  // (chi rimanda a questa scheda) e schede che compaiono insieme negli stessi esercizi.
+  const back = new Map(), co = new Map();
+  for (const t of C.theory.values()) for (const v of t.vedi || []) { if (!back.has(v)) back.set(v, []); back.get(v).push(t.id); }
+  for (const e of C.exercises.values()) for (const a of e.tag) for (const b of e.tag) if (a !== b) {
+    if (!co.has(a)) co.set(a, new Map());
+    co.get(a).set(b, (co.get(a).get(b) || 0) + 1);
+  }
+  for (const t of C.theory.values()) {
+    const ids = [...(t.vedi || []), ...(back.get(t.id) || []), ...[...(co.get(t.id) || new Map())].sort((x, y) => y[1] - x[1]).map(([k]) => k)];
+    t.collegate = [...new Set(ids)].filter((x) => x !== t.id && C.theory.has(x)).slice(0, 8);
+  }
   C.temi = lessico.temi || [];
   for (const v of lessico.voci) { C.vocab.push(v); C.vocabById.set(v.id, v); }
   C.verbs = verbi.verbi || {};
