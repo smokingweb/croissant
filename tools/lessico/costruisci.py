@@ -67,8 +67,8 @@ def leggi_lexique(path):
             except ValueError:
                 fl = 0.0
             d["freq"] = max(d["freq"], round(fl / 2, 2))   # media film/libri, per milione di parole
-            if r.get("islem") == "1" and cat == "nome" and r.get("genre") in ("m", "f"):
-                d["genere"] = d["genere"] + r["genre"] if r["genre"] not in d["genere"] else d["genere"]
+            if cat == "nome" and r.get("genre") in ("m", "f") and r["genre"] not in d["genere"]:
+                d["genere"] += r["genre"]
             orto, gen, num = r["ortho"], r.get("genre") or "", r.get("nombre") or ""
             if cat in ("nome", "aggettivo") and orto != lem:
                 key = (gen + num) or "x"
@@ -121,6 +121,10 @@ POS_WIKT = {"noun": "nome", "verb": "verbo", "adj": "aggettivo", "adv": "avverbi
             "pron": "pronome", "intj": "interiezione", "phrase": "espressione", "name": None}
 
 
+MARCATI = r"famil|popul|argot|vulg|vieilli|vieux|désuet|archa|litt|rare|soutenu|poét|péjor|régional|belgique|québec|suisse|afrique|canada"
+campioni_sin = []
+
+
 def leggi_wikt(path, voluti):
     """voluti: insieme dei lemmi che ci interessano (per tenere il file piccolo)."""
     out = {}
@@ -140,13 +144,23 @@ def leggi_wikt(path, voluti):
             if cat is None: continue
             n += 1
             if esempio is None and w == "maison": esempio = {k: e[k] for k in list(e)[:12]}
-            d = out.setdefault((w, cat), {"ipa": "", "it": [], "sinonimi": [], "contrari": [], "senso": ""})
+            d = out.setdefault((w, cat), {"ipa": "", "it": [], "sinonimi": [], "sin_marcati": [], "contrari": [], "senso": ""})
+            if w in ("manger", "maison", "voler") and len(campioni_sin) < 3:
+                campioni_sin.append({"word": w, "synonyms": e.get("synonyms", [])[:6], "senses0": {k: v for k, v in (e.get("senses") or [{}])[0].items() if k in ("glosses", "tags", "raw_tags", "synonyms")}})
             for s in e.get("sounds", []):
                 if s.get("ipa") and not d["ipa"]: d["ipa"] = s["ipa"]
             for t in e.get("translations", []):
                 if t.get("lang_code") == "it" and t.get("word") and t["word"] not in d["it"]: d["it"].append(t["word"])
-            for s in e.get("synonyms", []):
-                if s.get("word") and s["word"] not in d["sinonimi"]: d["sinonimi"].append(s["word"])
+            # sinonimi del primo significato: nella lista generale (con sense_index 1 o senza indicazione)
+            # e dentro il primo senso; quelli marcati (familiare, argot, vieilli…) vanno a parte
+            primo = (e.get("senses") or [{}])[0]
+            cand = [x for x in e.get("synonyms", []) if str(x.get("sense_index", "1")).split(".")[0] in ("1", "")] + list(primo.get("synonyms", []))
+            for x in cand:
+                ww = x.get("word")
+                if not ww or ww == w: continue
+                marc = " ".join(x.get("tags", []) + x.get("raw_tags", [])).lower()
+                lista = d["sin_marcati"] if re.search(MARCATI, marc) else d["sinonimi"]
+                if ww not in lista: lista.append(ww)
             for s in e.get("antonyms", []):
                 if s.get("word") and s["word"] not in d["contrari"]: d["contrari"].append(s["word"])
             if not d["senso"]:
@@ -154,6 +168,7 @@ def leggi_wikt(path, voluti):
                     g = (s.get("glosses") or [""])[0]
                     if g: d["senso"] = g[:160]; break
     rapporto.append(f"Wiktionnaire: {n} voci francesi lette")
+    for c in campioni_sin: rapporto.append("Wiktionnaire, sinonimi grezzi: " + json.dumps(c, ensure_ascii=False)[:1500])
     if esempio: rapporto.append("Wiktionnaire, esempio di struttura (maison): " + json.dumps(esempio, ensure_ascii=False)[:1500])
     return out
 
@@ -204,14 +219,16 @@ def main():
     voci = []
     for (lem, cat), d in sorted(tenuti.items(), key=lambda kv: (kv[0][0], kv[0][1])):
         w = wk(lem, cat) or {}
-        sin = [s for s in w.get("sinonimi", []) if s != lem and freq_lemma.get(s, 0) >= 5][:4]
+        sin = [s for s in w.get("sinonimi", []) if s != lem and freq_lemma.get(s, 0) >= 5][:3]
+        fam = [s for s in w.get("sin_marcati", []) if s != lem and freq_lemma.get(s, 0) >= 2][:3]
         con = [s for s in w.get("contrari", []) if freq_lemma.get(s, 0) >= 5][:3]
         v = {"l": lem, "c": cat, "f": d["freq"]}
         if d["genere"]: v["g"] = d["genere"]
         if d["forme"]: v["forme"] = d["forme"]
         if w.get("ipa"): v["ipa"] = w["ipa"]
-        if w.get("it"): v["it"] = w["it"][:5]
+        if w.get("it"): v["it"] = w["it"][:4]
         if sin: v["sin"] = sin
+        if fam: v["sin_reg"] = fam
         if con: v["con"] = con
         if w.get("senso"): v["def"] = w["senso"]
         voci.append(v)
@@ -224,7 +241,7 @@ def main():
                       "Wiktionnaire tramite Wiktextract — Ylonen, LREC 2022, kaikki.org (contenuti Wiktionary, CC BY-SA)"],
             "campi": {"l": "lemma", "c": "categoria", "f": "frequenza per milione (media film/libri, Lexique)", "g": "genere (nomi)",
                       "forme": "forme flesse (chiave genere+numero)", "ipa": "pronuncia IPA (Wiktionnaire)", "it": "traduzioni italiane (Wiktionnaire)",
-                      "sin": "sinonimi frequenti (Wiktionnaire, filtrati con Lexique)", "con": "contrari", "def": "prima definizione (Wiktionnaire)"}}
+                      "sin": "sinonimi del significato principale, registro neutro, frequenti (Wiktionnaire + Lexique)", "sin_reg": "sinonimi di registro marcato (familiare, letterario, regionale…)", "con": "contrari", "def": "prima definizione (Wiktionnaire)"}}
     with open(os.path.join(OUT, "lessico-base.json"), "w", encoding="utf-8") as f:
         json.dump({"meta": meta, "voci": voci, "espressioni": espr}, f, ensure_ascii=False, separators=(",", ":"))
     with open(os.path.join(OUT, "livelli-flelex.json"), "w", encoding="utf-8") as f:
