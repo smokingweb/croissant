@@ -101,6 +101,19 @@ Le schede sono in **ordine didattico** (non per lezione). Ogni esercizio sta nel
 - Nella scheda della parola l'app mostra in automatico: le frasi dell'app che la contengono, il ripasso dello studente e due link fissi al **Larousse** (francese-italiano e francese). Non si scrivono definizioni o esempi in più nel lessico: per approfondire ci sono i dizionari.
 - Le parole del lessico diventano automaticamente carte di ripasso (italiano → francese).
 
+### 2.2.1 Banca lessicale (`dati/`)
+Una banca lessicale locale, ricavata da fonti aperte, serve a **consultare** e **controllare** le parole senza cercarle in internet:
+- `dati/lessico-base.json` (CC BY-SA 4.0): circa 16.600 lemmi frequenti e 14.600 espressioni con categoria, genere, forme, frequenza (Lexique 3.83), pronuncia IPA, traduzioni italiane, sinonimi e contrari (Wiktionnaire tramite Wiktextract), più l'elenco di tutte le forme scritte di Lexique;
+- `dati/livelli-flelex.json` (CC BY-NC-SA 4.0, file separato per la licenza): livello del Quadro europeo secondo FLELex. Indica in quale livello di manuale compare una parola, non quanto è utile: va usato come indizio, non come verità;
+- `dati/RAPPORTO.md`: numeri ed esempi dell'ultima costruzione.
+
+Uso:
+- prima di aggiungere parole al lessico: `python3 tools/lessico/cerca.py parola1 parola2…` (genere, forme, traduzioni, sinonimi, livello);
+- il validatore confronta in automatico il lessico dell'app con la banca: genere dei nomi diverso da Lexique, parole che Lexique non conosce (refuso o parola rara). Sono avvisi: vanno letti e decisi caso per caso;
+- i sinonimi vengono dal Wiktionnaire e sono filtrati (solo significato principale, registro neutro, frequenti), ma alcuni familiari non sono etichettati (es. *faucher* per *voler*): controllarli prima di usarli negli esercizi.
+
+La banca si ricostruisce da sola il primo del mese (procedura GitHub **Lessico**, script `tools/lessico/costruisci.py`), o a mano da GitHub → Actions → Lessico → Run workflow.
+
 ### 2.3 Esercizi
 Campi comuni:
 - `id`: per gli esercizi di una lezione `<id lezione>-<numero>` (es. `L10-07`); per quelli di sola grammatica `G-<argomento>-<numero>` (es. `G-gerondif-03`). Mai rinumerare o riusare un id (i progressi dello studente sono legati all'id). Gli id esistenti con prefisso `INT-…` restano così.
@@ -177,7 +190,7 @@ Quando lo studente scrive «nuova lezione» o aggiunge un file `A2Lxx Paolo.pptx
    - argomento nuovo → nuova scheda nell'area giusta, sempre con il blocco `italiano`, più 8–10 esercizi `G-…` o `Lxx-…`;
    - argomento solo usato e non ancora presente → crea comunque la scheda: lo studente la troverà «da leggere».
 4. **Lezione** `lezioni/Lxx.json`: metadati, `spiegata`, `usata` con un esempio breve per ciascuna.
-5. **Lessico**: tutte le parole nuove in `lessico.json`, con `tema`, `lezione` e, per le espressioni, `cerca`. Note solo dove servono a un italiano.
+5. **Lessico**: tutte le parole nuove in `lessico.json`, con `tema`, `lezione` e, per le espressioni, `cerca`. Note solo dove servono a un italiano. Consulta prima la banca lessicale (`tools/lessico/cerca.py`, vedi 2.2.1) per genere, forme e traduzioni.
 6. **Esercizi sul tema** della lezione (con `lezione`): frasi **originali** (non copiare testi o canzoni delle slide), almeno un dettato (`ascolta`), un esercizio `scrivi` se la lezione ha compiti scritti, e qualche esercizio che riusa lessico e grammatica delle lezioni precedenti.
 7. **Verbi**: aggiungi a `tools/genera_verbi.py` i verbi nuovi (con la lezione) e rigenera `verbi.json`.
 8. **Indice**: lezione nella posizione cronologica giusta, nuova `versione`.

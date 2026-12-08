@@ -120,7 +120,7 @@ try {
   const nomi = new Map(), conosciute = new Set(base.forme_tutte || []);
   for (const v of base.voci) {
     if (v.c === "nome" && v.g) nomi.set(v.l, v.g);
-    conosciute.add(v.l.toLowerCase());
+    conosciute.add(v.l.toLowerCase().replace(/œ/g, "oe"));
     for (const f of Object.values(v.forme || {})) conosciute.add(String(f).toLowerCase());
   }
   for (const v of lessico?.voci || []) {
@@ -133,7 +133,7 @@ try {
       if (g.length === 1 && g !== genere) avvisiLessico.push(`lessico ${v.id}: genere «${genere}», ma Lexique dà «${g}» per ${parola}`);
     }
     // ortografia: ogni parola francese della voce deve esistere in Lexique (lemma o forma flessa)
-    if (conosciute.size > 50000) for (const w of fr.toLowerCase().replace(/’/g, "'").split(/[\s,.;:!?()«»]+/)) {
+    if (conosciute.size > 50000) for (const w of fr.toLowerCase().replace(/’/g, "'").replace(/œ/g, "oe").replace(/æ/g, "ae").split(/[\s,.;:!?()«»]+/)) {
       if (!w || conosciute.has(w)) continue;
       const t = w.replace(/^(l|d|j|m|t|s|n|c|qu|jusqu|lorsqu|puisqu)'/, "").replace(/'$/, "");
       if (t.length > 2 && !/\d/.test(t) && !conosciute.has(t)) avvisiLessico.push(`lessico ${v.id}: «${t}» non è in Lexique (refuso o parola rara?)`);
