@@ -1,0 +1,32 @@
+# Banca lessicale: scarica le fonti aperte (Lexique, Wiktionnaire, FLELex), le filtra e salva in dati/.
+# Si lancia a mano («Run workflow»), quando cambia lo script, o da sola il primo giorno di ogni mese.
+name: Lessico
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["tools/lessico/costruisci.py", ".github/workflows/lessico.yml"]
+  schedule:
+    - cron: "17 4 1 * *"
+permissions:
+  contents: write
+jobs:
+  lessico:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Costruisci la banca lessicale
+        run: python tools/lessico/costruisci.py --cache /tmp/cache-lessico
+      - name: Salva il risultato
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dati
+          if git diff --cached --quiet; then echo "Nessuna modifica"; exit 0; fi
+          git commit -m "Lessico: banca lessicale aggiornata"
+          git pull --rebase origin main
+          git push origin HEAD:main
