@@ -121,7 +121,7 @@ POS_WIKT = {"noun": "nome", "verb": "verbo", "adj": "aggettivo", "adv": "avverbi
             "pron": "pronome", "intj": "interiezione", "phrase": "espressione", "name": None}
 
 
-MARCATI = r"famil|popul|argot|vulg|vieilli|vieux|désuet|archa|litt|rare|soutenu|poét|péjor|régional|belgique|québec|suisse|afrique|canada"
+MARCATI = r"famil|slang|vulgar|dated|archaic|literary|poetic|pejorative|informal|colloquial|regional|obsolete|popul|argot|vulg|vieilli|vieux|désuet|archa|litt|rare|soutenu|poét|péjor|régional|belgique|québec|suisse|afrique|canada"
 campioni_sin = []
 
 
