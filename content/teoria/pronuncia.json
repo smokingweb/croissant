@@ -61,6 +61,10 @@
     {
      "t": "italiano",
      "md": "- In italiano la *n* di *vento* si pronuncia; nelle vocali nasali francesi **non si sente**.\n- L'accento cade sempre sull'**ultima sillaba pronunciata**: *téléphone* → te-le-**fon**.\n- Le consonanti finali di solito sono mute (*petit, grand, vous*), ma possono legarsi alla parola dopo (**liaison**): *les amis* [lezami].\n- *gn* si pronuncia come in italiano: *montagne*."
+    },
+    {
+     "t": "testo",
+     "md": "**Virelangues** (scioglilingua) per allenare i suoni difficili:\n- *Un chasseur sachant chasser doit savoir chasser sans son chien.* → **ch** [ʃ] come «sc» di «scena», contro **s** [s] di «sole».\n- *Le poivre fait fièvre à la pauvre pieuvre.* → **oi** = [wa] (*poivre*), **au** = [o] (*pauvre*), **eu** = [œ] (*pieuvre*), **è** aperta (*fièvre*)."
     }
    ],
    "vedi": [
@@ -288,6 +292,68 @@
    ],
    "it": "Hai visto tutti per strada?",
    "id": "INT-suoni-13"
+  },
+  {
+   "tipo": "suoni",
+   "tag": [
+    "pronuncia"
+   ],
+   "opzioni": [
+    "pauvre",
+    "poivre"
+   ],
+   "significati": [
+    "povero",
+    "pepe"
+   ],
+   "spiegazione": "*au* si pronuncia **o** chiusa; *oi* si pronuncia **ua**: *pauvre* [povr], *poivre* [pwavr].",
+   "it": "pauvre = povero · poivre = pepe",
+   "id": "B1L4-21",
+   "lezione": "B1L4"
+  },
+  {
+   "tipo": "suoni",
+   "tag": [
+    "pronuncia"
+   ],
+   "opzioni": [
+    "sous",
+    "chou"
+   ],
+   "significati": [
+    "sotto",
+    "cavolo"
+   ],
+   "spiegazione": "*s* è la nostra **s** di «sole»; *ch* è il suono **sc** di «scena».",
+   "it": "sous = sotto · chou = cavolo",
+   "id": "B1L4-22",
+   "lezione": "B1L4"
+  },
+  {
+   "tipo": "ascolta",
+   "tag": [
+    "pronuncia"
+   ],
+   "testo": "Un chasseur sachant chasser doit savoir chasser sans son chien.",
+   "risposte": [
+    "Un chasseur sachant chasser doit savoir chasser sans son chien."
+   ],
+   "it": "Un cacciatore che sa cacciare deve saper cacciare senza il suo cane.",
+   "id": "B1L4-23",
+   "lezione": "B1L4"
+  },
+  {
+   "tipo": "ascolta",
+   "tag": [
+    "pronuncia"
+   ],
+   "testo": "Le poivre fait fièvre à la pauvre pieuvre.",
+   "risposte": [
+    "Le poivre fait fièvre à la pauvre pieuvre."
+   ],
+   "it": "Il pepe fa venire la febbre alla povera piovra.",
+   "id": "B1L4-24",
+   "lezione": "B1L4"
   }
  ]
 }

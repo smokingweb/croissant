@@ -1,6 +1,6 @@
 {
- "versione": "2026-12-04.1",
- "aggiornato": "2026-12-04",
+ "versione": "2026-12-22.1",
+ "aggiornato": "2026-12-22",
  "aree": [
   {
    "id": "verbi",
@@ -127,6 +127,20 @@
    "titolo": "Regole, infrazioni e fatti di cronaca",
    "livello": "B1",
    "data": "2026-12-03"
+  },
+  {
+   "id": "B1L3",
+   "file": "lezioni/B1L3.json",
+   "titolo": "Ripasso B1: aggettivi, preposizioni e contrari",
+   "livello": "B1",
+   "data": "2026-12-18"
+  },
+  {
+   "id": "B1L4",
+   "file": "lezioni/B1L4.json",
+   "titolo": "Consumare meglio: ambiente, registri e zero rifiuti",
+   "livello": "B1",
+   "data": "2026-12-18"
   }
  ],
  "lessico": "lessico.json",

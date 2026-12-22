@@ -100,6 +100,13 @@ V = {
  "se dépêcher": ("sbrigarsi", "être", "dépêché", None, None),
  "se débrouiller": ("cavarsela", "être", "débrouillé", None, None),
 
+ "deviner": ("indovinare", "avoir", "deviné", None, None),
+ "rendre": ("restituire, rendere", "avoir", "rendu", ["rends","rends","rend","rendons","rendez","rendent"], None),
+ "consommer": ("consumare", "avoir", "consommé", None, None),
+ "gaspiller": ("sprecare", "avoir", "gaspillé", None, None),
+ "réduire": ("ridurre", "avoir", "réduit", ["réduis","réduis","réduit","réduisons","réduisez","réduisent"], None),
+ "jeter": ("buttare, gettare", "avoir", "jeté", ["jette","jettes","jette","jetons","jetez","jettent"], "jetter"),
+ "nourrir": ("nutrire", "avoir", "nourri", ["nourris","nourris","nourrit","nourrissons","nourrissez","nourrissent"], None),
 }
 
 # lezione in cui il verbo compare (per l'ordine di introduzione)
@@ -111,6 +118,9 @@ LESSON.update({v: "L9" for v in ["pouvoir","vouloir","devoir","savoir"]})
 LESSON.update({v: "L8" for v in ["sentir","entendre","écouter"]})
 LESSON.update({v: "L11" for v in ["protéger","défendre","interdire","fuir","déranger","témoigner","se dépêcher","se débrouiller"]})
 LESSON.update({v: "B1L2" for v in ["voler","cambrioler","dérober","commettre","subir","freiner","accélérer","dépasser","démarrer","stationner"]})
+LESSON.update({v: "B1L3" for v in ["deviner","rendre"]})
+LESSON.update({v: "B1L4" for v in ["consommer","gaspiller","réduire","jeter"]})
+LESSON.update({v: "SP" for v in ["nourrir"]})
 
 # tempi da allenare per lezione (insegnati nelle lezioni)
 TENSES = {"pres": "presente", "imp": "imparfait", "pc": "passé composé", "fut": "futur simple", "cond": "conditionnel"}

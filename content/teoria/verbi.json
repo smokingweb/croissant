@@ -1293,6 +1293,10 @@
        "it": "Penso che venga."
       }
      ]
+    },
+    {
+     "t": "testo",
+     "md": "**Pour que** + congiuntivo = perché, affinché: *je parle lentement **pour que** tu **comprennes***. Al negativo: *pour qu'ils **ne sachent pas*** (perché non lo sappiano). Nel parlato si sente *pour ne pas qu'ils sachent*, che però non è standard."
     }
    ],
    "vedi": [
@@ -3342,6 +3346,85 @@
     "Je veux que tu viennes."
    ],
    "spiegazione": "*Vouloir que* vuole il congiuntivo: *que tu viennes*."
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "passe-compose",
+    "imparfait-vs-pc"
+   ],
+   "testo": "Hier, nous ___ (attendre) une heure au péage.",
+   "risposte": [
+    "avons attendu"
+   ],
+   "spiegazione": "Azione conclusa con una durata precisa: **passé composé**.",
+   "it": "Ieri abbiamo aspettato un'ora al casello.",
+   "id": "B1L3-29",
+   "lezione": "B1L3"
+  },
+  {
+   "tipo": "scrivi",
+   "tag": [
+    "futur-simple"
+   ],
+   "consegna": "Deux vérités, un mensonge: scrivi tre affermazioni su di te, una delle quali falsa.",
+   "spunti": [
+    "Un événement surprenant qui t'est arrivé (passé composé e imparfait).",
+    "Une de tes habitudes, quelque chose que tu fais souvent (présent).",
+    "Un de tes objectifs ou de tes rêves pour l'avenir (futur simple).",
+    "L'insegnante (o Claude) dovrà indovinare quale è falsa."
+   ],
+   "id": "B1L3-31",
+   "lezione": "B1L3"
+  },
+  {
+   "tipo": "traduci",
+   "tag": [
+    "semi-ausiliari"
+   ],
+   "testo": "Per poco non cadevo.",
+   "risposte": [
+    "J'ai failli tomber."
+   ],
+   "spiegazione": "***faillir*** + infinito = «per poco non…, stavo per…». Si usa quasi solo al passé composé: *j'ai failli rater le train*.",
+   "id": "SP-16",
+   "lezione": "SP"
+  },
+  {
+   "tipo": "trasforma",
+   "tag": [
+    "congiuntivo",
+    "registri"
+   ],
+   "consegna": "Riscrivi in registro standard.",
+   "testo": "Il a caché la lettre pour ne pas qu'ils sachent.",
+   "risposte": [
+    "Il a caché la lettre pour qu'ils ne sachent pas."
+   ],
+   "spiegazione": "*pour ne pas que* è parlato. Standard: ***pour que*** + congiuntivo, con *ne… pas* intorno al verbo.",
+   "it": "Ha nascosto la lettera perché non lo sapessero.",
+   "id": "SP-18",
+   "lezione": "SP"
+  },
+  {
+   "tipo": "traduci",
+   "tag": [
+    "futur-simple"
+   ],
+   "testo": "Sono sicuro che verrà.",
+   "risposte": [
+    "Je suis sûr qu'il viendra.",
+    "Je suis certain qu'il viendra.",
+    "Je suis sûr qu'elle viendra.",
+    "Je suis certain qu'elle viendra.",
+    "Je suis sûre qu'il viendra.",
+    "Je suis certaine qu'il viendra.",
+    "Je suis sûre qu'elle viendra.",
+    "Je suis certaine qu'elle viendra."
+   ],
+   "spiegazione": "*sûr* = *certain*. Attenzione all'accento: *sûr* (sicuro) ≠ *sur* (su).",
+   "id": "SP-22",
+   "lezione": "SP"
   }
  ]
 }

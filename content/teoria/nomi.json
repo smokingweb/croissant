@@ -99,6 +99,121 @@
    ]
   },
   {
+   "id": "posizione-aggettivi",
+   "titolo": "Posizione dell'aggettivo e contrari",
+   "livello": "B1",
+   "sommario": "Di regola l'aggettivo va dopo il nome (un repas chaud); alcuni aggettivi brevi e frequenti vanno prima (une vieille maison).",
+   "blocchi": [
+    {
+     "t": "testo",
+     "md": "**Regola generale**: l'aggettivo va **dopo** il nome: *un repas chaud, une amie proche, un personnage triste, une femme forte*.\n\nAlcuni aggettivi **brevi e molto frequenti** vanno invece **prima** del nome: *bon, mauvais, grand, petit, gros, jeune, vieux, beau, joli, nouveau, premier, dernier, vrai, faux*.\n\n- *une **vieille** maison, la **jeune** fille, une **mauvaise** réponse, un **faux** ami, le **premier** jour*"
+    },
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "Aggettivo",
+      "Contrario",
+      "Posizione"
+     ],
+     "righe": [
+      [
+       "bon / bonne",
+       "mauvais / mauvaise",
+       "prima"
+      ],
+      [
+       "grand / grande",
+       "petit / petite",
+       "prima"
+      ],
+      [
+       "gros / grosse",
+       "mince, maigre",
+       "gros prima, mince dopo"
+      ],
+      [
+       "jeune",
+       "vieux / vieille",
+       "prima"
+      ],
+      [
+       "vrai / vraie",
+       "faux / fausse",
+       "prima"
+      ],
+      [
+       "premier / première",
+       "dernier / dernière",
+       "prima"
+      ],
+      [
+       "propre",
+       "sale",
+       "dopo"
+      ],
+      [
+       "chaud / chaude",
+       "froid / froide",
+       "dopo"
+      ],
+      [
+       "fort / forte",
+       "faible",
+       "dopo"
+      ],
+      [
+       "gentil / gentille",
+       "méchant / méchante",
+       "dopo"
+      ],
+      [
+       "content / contente",
+       "triste",
+       "dopo"
+      ],
+      [
+       "proche",
+       "lointain / lointaine",
+       "dopo"
+      ]
+     ]
+    },
+    {
+     "t": "testo",
+     "md": "**Davanti a vocale**, al maschile singolare *beau, nouveau, vieux* diventano **bel, nouvel, vieil**: *un vieil ami, un nouvel appartement, un bel hôtel*."
+    },
+    {
+     "t": "italiano",
+     "md": "In italiano la posizione è più libera: «una casa vecchia» e «una vecchia casa» sono tutte e due normali. In francese la posizione è quasi fissa: ***une vieille maison***, mai ~~une maison vieille~~; ***un repas chaud***, mai ~~un chaud repas~~.\n\nCome in italiano, alcuni aggettivi **cambiano significato** secondo la posizione:\n- *un **grand** homme* = un grand'uomo (importante) · *un homme **grand*** = un uomo alto\n- *un **pauvre** homme* = un pover'uomo · *un homme **pauvre*** = un uomo povero\n- *mon **ancien** professeur* = il mio ex professore · *une maison **ancienne*** = una casa antica"
+    },
+    {
+     "t": "attenzione",
+     "md": "*prochain* e *dernier* vanno **dopo** il nome nelle espressioni di tempo riferite a oggi: *la semaine **prochaine***, *l'année **dernière***. Vanno **prima** quando indicano un ordine in una serie: *le **prochain** train, le **dernier** jour des vacances*."
+    },
+    {
+     "t": "esempi",
+     "voci": [
+      {
+       "fr": "J'habite dans une petite maison blanche.",
+       "it": "Abito in una piccola casa bianca."
+      },
+      {
+       "fr": "C'est une mauvaise nouvelle.",
+       "it": "È una brutta notizia."
+      },
+      {
+       "fr": "Il a un vieil ami à Lyon.",
+       "it": "Ha un vecchio amico a Lione."
+      }
+     ]
+    }
+   ],
+   "vedi": [
+    "femminile-aggettivi",
+    "contrari-prefissi"
+   ]
+  },
+  {
    "id": "preposizioni-articolate",
    "titolo": "Preposizioni articolate: au, aux, du, des",
    "livello": "A1-A2",
@@ -307,6 +422,67 @@
    ],
    "vedi": [
     "falsi-amici"
+   ]
+  },
+  {
+   "id": "tout",
+   "titolo": "Tout, toute, tous, toutes",
+   "livello": "B1",
+   "sommario": "Aggettivo (tout le temps, toute la journée), pronome (je sais tout, ils sont tous là) e avverbio (tout seul, toute timide).",
+   "blocchi": [
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "",
+      "Singolare",
+      "Plurale"
+     ],
+     "righe": [
+      [
+       "maschile",
+       "tout (le jour)",
+       "tous (les jours)"
+      ],
+      [
+       "femminile",
+       "toute (la journée)",
+       "toutes (les semaines)"
+      ]
+     ]
+    },
+    {
+     "t": "testo",
+     "md": "**Aggettivo**, davanti all'articolo: *tout le monde, toute la journée, tous les enfants, toutes les choses*.\n\n**Pronome**: *tout* = tutto (*je sais tout*); *tous / toutes* = tutti / tutte (*ils sont **tous** là*). Il pronome *tous* si pronuncia con la **s** finale [tus].\n\n**Avverbio** = «del tutto, completamente», davanti a un aggettivo: *tout seul, tout petit*. È invariabile, **tranne** davanti a un aggettivo femminile che comincia per consonante: *elle est **toute** timide, elles sont **toutes** seules*. Davanti a vocale resta *tout*: *elle est **tout** heureuse*."
+    },
+    {
+     "t": "testo",
+     "md": "**Posizione**: con un infinito o un tempo composto, il pronome *tout* va **prima** dell'infinito o del participio:\n- *Tu ne peux pas **tout** faire.*\n- *J'ai **tout** compris.*"
+    },
+    {
+     "t": "italiano",
+     "md": "L'avverbio funziona in modo simile all'italiano parlato: «è **tutta** timida», «sono **tutte** sole». Ma al maschile plurale il francese non cambia: *ils sont **tout** seuls* = sono tutti soli.\n\nLa posizione invece è diversa: in italiano «tutto» va **alla fine** («non puoi fare tutto», «ho capito tutto»), in francese **prima** del verbo all'infinito o del participio. Errore tipico: ~~tu ne peux pas faire tout~~."
+    },
+    {
+     "t": "esempi",
+     "voci": [
+      {
+       "fr": "Tu ne peux pas tout faire tout seul.",
+       "it": "Non puoi fare tutto da solo."
+      },
+      {
+       "fr": "Elle est toute timide.",
+       "it": "È tutta timida."
+      },
+      {
+       "fr": "Je travaille toute la journée.",
+       "it": "Lavoro tutto il giorno."
+      }
+     ]
+    }
+   ],
+   "vedi": [
+    "quantita",
+    "posizione-aggettivi"
    ]
   },
   {
@@ -824,6 +1000,390 @@
    "risposte": [
     "Ma tante est gentille et généreuse."
    ]
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "posizione-aggettivi"
+   ],
+   "testo": "«Una vecchia casa»",
+   "opzioni": [
+    "une vieille maison",
+    "une maison vieille",
+    "une vieux maison"
+   ],
+   "risposte": [
+    "une vieille maison"
+   ],
+   "spiegazione": "*vieux / vieille* va **prima** del nome e si accorda al femminile.",
+   "id": "B1L3-01",
+   "lezione": "B1L3"
+  },
+  {
+   "tipo": "errore",
+   "tag": [
+    "posizione-aggettivi"
+   ],
+   "testo": "Quale frase è corretta?",
+   "opzioni": [
+    "Je voudrais un repas chaud.",
+    "Je voudrais un chaud repas."
+   ],
+   "risposte": [
+    "Je voudrais un repas chaud."
+   ],
+   "spiegazione": "Di regola l'aggettivo va dopo il nome. *chaud* non è tra gli aggettivi brevi che vanno prima.",
+   "it": "Vorrei un pasto caldo.",
+   "id": "B1L3-02",
+   "lezione": "B1L3"
+  },
+  {
+   "tipo": "traduci",
+   "tag": [
+    "posizione-aggettivi"
+   ],
+   "testo": "È una brutta notizia.",
+   "risposte": [
+    "C'est une mauvaise nouvelle."
+   ],
+   "spiegazione": "*mauvais / mauvaise* va prima del nome.",
+   "id": "B1L3-03",
+   "lezione": "B1L3"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "posizione-aggettivi"
+   ],
+   "testo": "C'est la ___ fois que je viens à Paris. (prima)",
+   "risposte": [
+    "première"
+   ],
+   "it": "È la prima volta che vengo a Parigi.",
+   "id": "B1L3-04",
+   "lezione": "B1L3"
+  },
+  {
+   "tipo": "abbina",
+   "tag": [
+    "posizione-aggettivi"
+   ],
+   "consegna": "Abbina ogni aggettivo al suo contrario.",
+   "coppie": [
+    [
+     "mince",
+     "gros"
+    ],
+    [
+     "sale",
+     "propre"
+    ],
+    [
+     "faux",
+     "vrai"
+    ],
+    [
+     "faible",
+     "fort"
+    ],
+    [
+     "méchant",
+     "gentil"
+    ],
+    [
+     "lointain",
+     "proche"
+    ]
+   ],
+   "id": "B1L3-05",
+   "lezione": "B1L3"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "posizione-aggettivi"
+   ],
+   "testo": "Ce café n'est pas chaud, il est ___.",
+   "risposte": [
+    "froid"
+   ],
+   "it": "Questo caffè non è caldo, è freddo.",
+   "id": "B1L3-06",
+   "lezione": "B1L3"
+  },
+  {
+   "tipo": "traduci",
+   "tag": [
+    "posizione-aggettivi",
+    "falsi-amici"
+   ],
+   "testo": "«Libreria» è un falso amico.",
+   "risposte": [
+    "« Libreria » est un faux ami.",
+    "Libreria est un faux ami."
+   ],
+   "spiegazione": "*faux* va prima del nome: *un faux ami*.",
+   "id": "B1L3-07",
+   "lezione": "B1L3"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "posizione-aggettivi"
+   ],
+   "testo": "*C'est un grand homme* significa…",
+   "opzioni": [
+    "È un grand'uomo (importante).",
+    "È un uomo alto."
+   ],
+   "risposte": [
+    "È un grand'uomo (importante)."
+   ],
+   "spiegazione": "Come in italiano, prima del nome *grand* ha il senso figurato: *un homme grand* = un uomo alto.",
+   "id": "B1L3-08",
+   "lezione": "B1L3"
+  },
+  {
+   "tipo": "ordina",
+   "tag": [
+    "posizione-aggettivi"
+   ],
+   "risposte": [
+    "Elle habite dans une petite maison blanche."
+   ],
+   "it": "Abita in una piccola casa bianca.",
+   "id": "B1L3-09",
+   "lezione": "B1L3"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "posizione-aggettivi",
+    "femminile-aggettivi"
+   ],
+   "testo": "Je te présente un ___ ami de l'école. (vecchio)",
+   "risposte": [
+    "vieil"
+   ],
+   "spiegazione": "Davanti a vocale *vieux* diventa ***vieil***: *un vieil ami*.",
+   "it": "Ti presento un vecchio amico di scuola.",
+   "id": "B1L3-10",
+   "lezione": "B1L3"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "posizione-aggettivi"
+   ],
+   "testo": "Nous partons en vacances la semaine ___. (prossima)",
+   "risposte": [
+    "prochaine"
+   ],
+   "spiegazione": "Con le espressioni di tempo riferite a oggi *prochain* va **dopo** il nome.",
+   "it": "Partiamo in vacanza la settimana prossima.",
+   "id": "B1L3-11",
+   "lezione": "B1L3"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "preposizioni-luoghi"
+   ],
+   "testo": "Mon frère habite ___ Lisbonne.",
+   "opzioni": [
+    "à",
+    "en",
+    "dans"
+   ],
+   "risposte": [
+    "à"
+   ],
+   "it": "Mio fratello abita a Lisbona.",
+   "id": "B1L3-23",
+   "lezione": "B1L3"
+  },
+  {
+   "tipo": "scrivi",
+   "tag": [
+    "posizione-aggettivi"
+   ],
+   "consegna": "Presenta il tuo luogo preferito, la tua persona preferita o il tuo oggetto preferito.",
+   "spunti": [
+    "Usa almeno quattro aggettivi, facendo attenzione alla loro posizione (une vieille maison, un endroit calme).",
+    "Aggiungi un contrario (C'est un endroit proche, pas lointain).",
+    "Usa almeno due espressioni di luogo (près de, en haut de, derrière…)."
+   ],
+   "id": "B1L3-32",
+   "lezione": "B1L3"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "preposizioni-articolate"
+   ],
+   "testo": "Pendant les vacances, je prends soin ___ jardin de mes parents.",
+   "risposte": [
+    "du"
+   ],
+   "spiegazione": "*prendre soin **de*** + *le jardin* → ***du*** jardin (prendersi cura **del** giardino).",
+   "it": "Durante le vacanze mi prendo cura del giardino dei miei genitori.",
+   "id": "SP-19",
+   "lezione": "SP"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "possessivi"
+   ],
+   "testo": "Ma sœur a deux enfants : je suis l'oncle de mon ___ et de ma nièce.",
+   "risposte": [
+    "neveu"
+   ],
+   "spiegazione": "*le neveu* = il nipote (figlio di fratello o sorella); il nipote figlio di un figlio è *le petit-fils*.",
+   "it": "Mia sorella ha due figli: sono lo zio di mio nipote e di mia nipote.",
+   "id": "SP-21",
+   "lezione": "SP"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "tout"
+   ],
+   "testo": "Elle est ___ timide.",
+   "risposte": [
+    "toute"
+   ],
+   "spiegazione": "Davanti a un aggettivo femminile che comincia per consonante, l'avverbio *tout* si accorda: ***toute** timide*.",
+   "it": "È tutta timida.",
+   "id": "G-tout-01",
+   "lezione": "SP"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "tout"
+   ],
+   "testo": "Les enfants sont rentrés ___ seuls.",
+   "risposte": [
+    "tout"
+   ],
+   "spiegazione": "Al maschile l'avverbio *tout* è invariabile: *ils sont **tout** seuls*.",
+   "it": "I bambini sono tornati da soli.",
+   "id": "G-tout-02",
+   "lezione": "SP"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "tout"
+   ],
+   "testo": "J'ai ___ compris !",
+   "risposte": [
+    "tout"
+   ],
+   "spiegazione": "Il pronome *tout* va prima del participio: *j'ai **tout** compris*.",
+   "it": "Ho capito tutto!",
+   "id": "G-tout-03",
+   "lezione": "SP"
+  },
+  {
+   "tipo": "errore",
+   "tag": [
+    "tout"
+   ],
+   "testo": "Quale frase è corretta?",
+   "opzioni": [
+    "Tu ne peux pas tout faire.",
+    "Tu ne peux pas faire tout.",
+    "Tu ne peux pas faire toutes."
+   ],
+   "risposte": [
+    "Tu ne peux pas tout faire."
+   ],
+   "spiegazione": "In italiano «tutto» va alla fine; in francese va **prima** dell'infinito.",
+   "it": "Non puoi fare tutto.",
+   "id": "G-tout-04",
+   "lezione": "SP"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "tout"
+   ],
+   "testo": "___ les enfants aiment le chocolat.",
+   "opzioni": [
+    "Tous",
+    "Tout",
+    "Toutes"
+   ],
+   "risposte": [
+    "Tous"
+   ],
+   "it": "Tutti i bambini amano il cioccolato.",
+   "id": "G-tout-05",
+   "lezione": "SP"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "tout"
+   ],
+   "testo": "Je travaille ___ la journée.",
+   "opzioni": [
+    "toute",
+    "tout",
+    "toutes"
+   ],
+   "risposte": [
+    "toute"
+   ],
+   "it": "Lavoro tutto il giorno.",
+   "id": "G-tout-06",
+   "lezione": "SP"
+  },
+  {
+   "tipo": "traduci",
+   "tag": [
+    "tout"
+   ],
+   "testo": "Ha fatto tutto da sola.",
+   "risposte": [
+    "Elle a tout fait toute seule.",
+    "Elle a tout fait seule."
+   ],
+   "id": "G-tout-07",
+   "lezione": "SP"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "tout"
+   ],
+   "testo": "Elle est ___ heureuse de te voir.",
+   "opzioni": [
+    "tout",
+    "toute"
+   ],
+   "risposte": [
+    "tout"
+   ],
+   "spiegazione": "Davanti a vocale o *h* muta l'avverbio resta *tout*: *elle est **tout** heureuse*.",
+   "it": "È tutta felice di vederti.",
+   "id": "G-tout-08",
+   "lezione": "SP"
+  },
+  {
+   "tipo": "ascolta",
+   "tag": [
+    "tout"
+   ],
+   "testo": "Tu ne peux pas tout faire tout seul.",
+   "risposte": [
+    "Tu ne peux pas tout faire tout seul."
+   ],
+   "it": "Non puoi fare tutto da solo.",
+   "id": "G-tout-09",
+   "lezione": "SP"
   }
  ]
 }

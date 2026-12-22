@@ -260,6 +260,119 @@
    ]
   },
   {
+   "id": "contrari-preposizioni-avverbi",
+   "titolo": "Preposizioni e avverbi: coppie di contrari",
+   "livello": "B1",
+   "sommario": "près / loin, devant / derrière, en haut / en bas, sur / sous, tôt / tard… Con un nome si aggiunge de (près de la gare); avant de + infinito.",
+   "blocchi": [
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "",
+      "Contrario",
+      "Italiano"
+     ],
+     "righe": [
+      [
+       "près (de)",
+       "loin (de)",
+       "vicino (a) / lontano (da)"
+      ],
+      [
+       "ici",
+       "là",
+       "qui / lì"
+      ],
+      [
+       "en haut (de)",
+       "en bas (de)",
+       "in alto (in cima a) / in basso (in fondo a)"
+      ],
+      [
+       "devant",
+       "derrière",
+       "davanti (a) / dietro (a)"
+      ],
+      [
+       "à droite (de)",
+       "à gauche (de)",
+       "a destra (di) / a sinistra (di)"
+      ],
+      [
+       "sur · au-dessus (de)",
+       "sous · en dessous (de)",
+       "su, sopra / sotto"
+      ],
+      [
+       "dedans · à l'intérieur (de)",
+       "dehors · à l'extérieur (de)",
+       "dentro / fuori"
+      ],
+      [
+       "avant (de)",
+       "après",
+       "prima (di) / dopo"
+      ],
+      [
+       "tôt",
+       "tard",
+       "presto / tardi"
+      ],
+      [
+       "plus (de)",
+       "moins (de)",
+       "più (di) / meno (di)"
+      ],
+      [
+       "bien",
+       "mal",
+       "bene / male"
+      ],
+      [
+       "vite, rapidement",
+       "lentement",
+       "velocemente / lentamente"
+      ],
+      [
+       "facilement",
+       "difficilement",
+       "facilmente / difficilmente"
+      ]
+     ]
+    },
+    {
+     "t": "testo",
+     "md": "**Da soli o con un nome**: molte espressioni si usano da sole oppure con un nome; con il nome si aggiunge **de** (che si unisce all'articolo: *du, des*):\n- *Je vais en bas.* · *Je vais en bas **des** escaliers.*\n- *À droite, il y a le texte.* · *À droite **de** l'image, il y a le texte.*\n\n***sur*** e ***sous*** invece sono **preposizioni**: vogliono sempre un nome (*sur la table, sous le lit*). Da soli si usano *dessus / dessous* o *au-dessus / en dessous*.\n\n***avant de*** + **infinito**: *avant **de** manger* (prima di mangiare). *après* + nome: *après le repas*."
+    },
+    {
+     "t": "italiano",
+     "md": "- In italiano la preposizione cambia (vicino **a**, lontano **da**, davanti **a**); in francese è quasi sempre **de**: *près **de**, loin **de**, en haut **de**, à droite **de***. *devant* e *derrière* invece vogliono il nome direttamente: *devant la maison* = davanti **alla** casa.\n- *avant de partir* = prima **di** partire: qui la preposizione coincide.\n- Ortografia: *au-dessus* ha il trattino, *en dessous* no."
+    },
+    {
+     "t": "esempi",
+     "voci": [
+      {
+       "fr": "Le chat dort sous la table.",
+       "it": "Il gatto dorme sotto il tavolo."
+      },
+      {
+       "fr": "La lampe est au-dessus de la table.",
+       "it": "La lampada è sopra il tavolo."
+      },
+      {
+       "fr": "Je me lave les mains avant de manger.",
+       "it": "Mi lavo le mani prima di mangiare."
+      }
+     ]
+    }
+   ],
+   "vedi": [
+    "avverbi-luogo",
+    "avverbi-maniera",
+    "avverbi-tempo"
+   ]
+  },
+  {
    "id": "quantita",
    "titolo": "Avverbi di quantità",
    "sommario": "beaucoup de / peu de / trop de / assez de + nome senza articolo; très + aggettivo.",
@@ -991,6 +1104,313 @@
     "Usa per esempio: lentement, soudain, ailleurs, partout, heureusement"
    ],
    "lezione": "L10"
+  },
+  {
+   "tipo": "abbina",
+   "tag": [
+    "contrari-preposizioni-avverbi"
+   ],
+   "consegna": "Abbina ogni parola alla traduzione.",
+   "coppie": [
+    [
+     "en haut",
+     "in alto"
+    ],
+    [
+     "derrière",
+     "dietro"
+    ],
+    [
+     "à gauche",
+     "a sinistra"
+    ],
+    [
+     "tôt",
+     "presto"
+    ],
+    [
+     "lentement",
+     "lentamente"
+    ],
+    [
+     "dehors",
+     "fuori"
+    ]
+   ],
+   "id": "B1L3-12",
+   "lezione": "B1L3"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "contrari-preposizioni-avverbi"
+   ],
+   "testo": "Le chat dort ___ la table. (sotto)",
+   "risposte": [
+    "sous"
+   ],
+   "it": "Il gatto dorme sotto il tavolo.",
+   "id": "B1L3-13",
+   "lezione": "B1L3"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "contrari-preposizioni-avverbi"
+   ],
+   "testo": "Le texte est à droite ___ l'image.",
+   "risposte": [
+    "de"
+   ],
+   "spiegazione": "Con un nome serve **de**: *à droite de l'image* = a destra dell'immagine.",
+   "it": "Il testo è a destra dell'immagine.",
+   "id": "B1L3-14",
+   "lezione": "B1L3"
+  },
+  {
+   "tipo": "errore",
+   "tag": [
+    "contrari-preposizioni-avverbi"
+   ],
+   "testo": "Quale frase è corretta?",
+   "opzioni": [
+    "Je me lave les mains avant de manger.",
+    "Je me lave les mains avant manger.",
+    "Je me lave les mains avant à manger."
+   ],
+   "risposte": [
+    "Je me lave les mains avant de manger."
+   ],
+   "spiegazione": "*avant **de*** + infinito = prima **di**.",
+   "it": "Mi lavo le mani prima di mangiare.",
+   "id": "B1L3-15",
+   "lezione": "B1L3"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "contrari-preposizioni-avverbi"
+   ],
+   "testo": "Je me lève tôt, mais mon frère se lève ___.",
+   "risposte": [
+    "tard"
+   ],
+   "it": "Io mi alzo presto, ma mio fratello si alza tardi.",
+   "id": "B1L3-16",
+   "lezione": "B1L3"
+  },
+  {
+   "tipo": "trasforma",
+   "tag": [
+    "contrari-preposizioni-avverbi"
+   ],
+   "consegna": "Scrivi il contrario usando l'avverbio opposto.",
+   "testo": "Il parle lentement.",
+   "risposte": [
+    "Il parle vite.",
+    "Il parle rapidement."
+   ],
+   "it": "Parla velocemente.",
+   "id": "B1L3-17",
+   "lezione": "B1L3"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "contrari-preposizioni-avverbi"
+   ],
+   "testo": "La lampe est accrochée ___ la table. (sopra, senza toccarla)",
+   "opzioni": [
+    "au-dessus de",
+    "sur",
+    "dessus"
+   ],
+   "risposte": [
+    "au-dessus de"
+   ],
+   "spiegazione": "*sur* = sopra **appoggiato**; *au-dessus de* = sopra, più in alto. *dessus* si usa senza nome.",
+   "it": "La lampada è appesa sopra il tavolo.",
+   "id": "B1L3-18",
+   "lezione": "B1L3"
+  },
+  {
+   "tipo": "traduci",
+   "tag": [
+    "contrari-preposizioni-avverbi"
+   ],
+   "testo": "Ti aspetto fuori.",
+   "risposte": [
+    "Je t'attends dehors.",
+    "Je t'attends à l'extérieur."
+   ],
+   "id": "B1L3-19",
+   "lezione": "B1L3"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "contrari-preposizioni-avverbi"
+   ],
+   "testo": "J'habite ___ de la gare : dix minutes à pied. (vicino)",
+   "risposte": [
+    "près"
+   ],
+   "it": "Abito vicino alla stazione: dieci minuti a piedi.",
+   "id": "B1L3-20",
+   "lezione": "B1L3"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "contrari-preposizioni-avverbi"
+   ],
+   "testo": "Il pleut : les enfants jouent ___. (dentro)",
+   "risposte": [
+    "à l'intérieur",
+    "dedans"
+   ],
+   "it": "Piove: i bambini giocano dentro.",
+   "id": "B1L3-21",
+   "lezione": "B1L3"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "contrari-preposizioni-avverbi"
+   ],
+   "testo": "On se retrouve en bas ___ escaliers.",
+   "risposte": [
+    "des"
+   ],
+   "spiegazione": "*en bas de* + *les escaliers* → *en bas **des** escaliers*.",
+   "it": "Ci vediamo in fondo alle scale.",
+   "id": "B1L3-22",
+   "lezione": "B1L3"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "avverbi-tempo"
+   ],
+   "testo": "J'apprends le français ___ deux ans.",
+   "opzioni": [
+    "depuis",
+    "pendant",
+    "il y a"
+   ],
+   "risposte": [
+    "depuis"
+   ],
+   "spiegazione": "Azione iniziata nel passato e ancora in corso: ***depuis*** = «da».",
+   "it": "Studio francese da due anni.",
+   "id": "B1L3-26",
+   "lezione": "B1L3"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "comparativi"
+   ],
+   "testo": "Avec les cours, je parle ___ qu'avant.",
+   "opzioni": [
+    "mieux",
+    "meilleur",
+    "bon"
+   ],
+   "risposte": [
+    "mieux"
+   ],
+   "spiegazione": "*parler* è un verbo: serve l'avverbio ***mieux*** (meglio), non l'aggettivo *meilleur* (migliore).",
+   "it": "Con le lezioni parlo meglio di prima.",
+   "id": "B1L3-27",
+   "lezione": "B1L3"
+  },
+  {
+   "tipo": "ascolta",
+   "tag": [
+    "contrari-preposizioni-avverbi"
+   ],
+   "testo": "Le bureau de la directrice est en haut, à gauche de l'escalier.",
+   "risposte": [
+    "Le bureau de la directrice est en haut, à gauche de l'escalier."
+   ],
+   "it": "L'ufficio della direttrice è di sopra, a sinistra della scala.",
+   "id": "B1L3-30",
+   "lezione": "B1L3"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "quantita"
+   ],
+   "testo": "Il y a ___ adverbes dans ce texte. (parecchi)",
+   "risposte": [
+    "pas mal d'",
+    "beaucoup d'"
+   ],
+   "spiegazione": "*pas mal de* = parecchio, molti. Non è una negazione: non vuole *ne*.",
+   "it": "Ci sono parecchi avverbi in questo testo.",
+   "id": "SP-12",
+   "lezione": "SP"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "quantita"
+   ],
+   "testo": "J'ai acheté une ___ d'œufs. (dozzina)",
+   "risposte": [
+    "douzaine"
+   ],
+   "it": "Ho comprato una dozzina di uova.",
+   "id": "SP-13",
+   "lezione": "SP"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "comparativi"
+   ],
+   "testo": "La tradition est une valeur ___ importante que le progrès. (altrettanto)",
+   "risposte": [
+    "aussi"
+   ],
+   "it": "La tradizione è un valore importante quanto il progresso.",
+   "id": "SP-14",
+   "lezione": "SP"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "comparativi"
+   ],
+   "testo": "*Ce n'est pas si grave que ça.*",
+   "opzioni": [
+    "Non è poi così grave.",
+    "Non è grave come quello.",
+    "Non è mai grave."
+   ],
+   "risposte": [
+    "Non è poi così grave."
+   ],
+   "spiegazione": "Nelle frasi negative *si… que* = «così… come»: *pas si grave que ça* = non così grave.",
+   "id": "SP-15",
+   "lezione": "SP"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "contrari-preposizioni-avverbi"
+   ],
+   "testo": "Tout le monde est venu, ___ Marc. (tranne)",
+   "risposte": [
+    "sauf",
+    "excepté",
+    "à part"
+   ],
+   "it": "Sono venuti tutti tranne Marc.",
+   "id": "SP-23",
+   "lezione": "SP"
   }
  ]
 }

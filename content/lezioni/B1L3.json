@@ -1,0 +1,51 @@
+{
+ "id": "B1L3",
+ "titolo": "Ripasso B1: aggettivi, preposizioni e contrari",
+ "livello": "B1",
+ "fonte": "B1L3 Paolo.pptx",
+ "data": "2026-12-18",
+ "temi": [
+  "presentarsi",
+  "due verità e una bugia",
+  "posizione dell'aggettivo",
+  "preposizioni e avverbi contrari",
+  "cibo"
+ ],
+ "descrizione": "Lezione di ripasso: presentazioni, il gioco «due verità e una bugia», un quiz di grammatica, gli aggettivi con i loro contrari e la loro posizione, le preposizioni e gli avverbi di luogo, tempo e modo a coppie.",
+ "grammatica": {
+  "spiegata": [
+   "posizione-aggettivi",
+   "contrari-preposizioni-avverbi"
+  ],
+  "usata": [
+   {
+    "id": "domande",
+    "esempio": "Où habites-tu ? · Quand arrivez-vous cet après-midi ?"
+   },
+   {
+    "id": "preposizioni-luoghi",
+    "esempio": "Elles vivent à Londres."
+   },
+   {
+    "id": "coi",
+    "esempio": "je leur ai téléphoné hier soir"
+   },
+   {
+    "id": "futur-simple",
+    "esempio": "Je vous ferai des photocopies du rapport demain."
+   },
+   {
+    "id": "avverbi-tempo",
+    "esempio": "Je suis ici depuis sept mois."
+   },
+   {
+    "id": "comparativi",
+    "esempio": "je comprends mieux les gens"
+   },
+   {
+    "id": "falsi-amici",
+    "esempio": "rendre ces livres à la bibliothèque"
+   }
+  ]
+ }
+}

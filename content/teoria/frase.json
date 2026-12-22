@@ -556,6 +556,35 @@
     "Parce que"
    ],
    "it": "Perché ridi? – Perché sei buffo."
+  },
+  {
+   "tipo": "trasforma",
+   "tag": [
+    "domande"
+   ],
+   "consegna": "Fai la domanda con l'inversione.",
+   "testo": "Où tu travailles ?",
+   "risposte": [
+    "Où travailles-tu ?"
+   ],
+   "it": "Dove lavori?",
+   "id": "B1L3-24",
+   "lezione": "B1L3"
+  },
+  {
+   "tipo": "trasforma",
+   "tag": [
+    "negazione"
+   ],
+   "consegna": "Riscrivi la frase con *forcément*, senza la doppia negazione.",
+   "testo": "Une valeur ne peut pas ne pas avoir d'importance.",
+   "risposte": [
+    "Une valeur a forcément de l'importance.",
+    "Une valeur a forcément une importance."
+   ],
+   "spiegazione": "Due negazioni si annullano, come in italiano: «non può non avere importanza» = ha **per forza** importanza.",
+   "id": "SP-17",
+   "lezione": "SP"
   }
  ]
 }

@@ -719,6 +719,165 @@
    "vedi": [
     "regole-obbligo"
    ]
+  },
+  {
+   "id": "registri",
+   "titolo": "I registri: familiare, standard, formale",
+   "livello": "B1",
+   "sommario": "Lo stesso messaggio cambia secondo la situazione: les gars, un truc, c'est quoi, je sais pas (familiare) → mes amis, une chose, qu'est-ce que c'est, je ne sais pas.",
+   "blocchi": [
+    {
+     "t": "testo",
+     "md": "Il **registro** è il livello di lingua scelto secondo la situazione: con gli amici (**familiare**), in classe o al lavoro (**standard**), in una lettera ufficiale (**formale**).\n\n**Indizi del registro familiare**:\n- **ne** eliminato nella negazione: *je connais **pas*** invece di *je **ne** connais pas*;\n- parole familiari: *les gars* (ragazzi), *un truc* (una cosa), *bosser* (lavorare);\n- domande con l'intonazione o con *quoi* alla fine: *c'est **quoi** ?*;\n- *ça* invece di *cela*, *on* invece di *nous*;\n- formule esagerate: *c'est la crise !*, *tellement*."
+    },
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "Familiare",
+      "Standard",
+      "Formale"
+     ],
+     "righe": [
+      [
+       "C'est quoi ?",
+       "Qu'est-ce que c'est ?",
+       "Qu'est-ce que cela ?"
+      ],
+      [
+       "Je sais pas.",
+       "Je ne sais pas.",
+       "Je l'ignore."
+      ],
+      [
+       "un truc",
+       "une chose",
+       "un objet"
+      ],
+      [
+       "Les gars !",
+       "Mes amis !",
+       "Mesdames et Messieurs !"
+      ],
+      [
+       "On y va ?",
+       "On y va ?",
+       "Nous partons ?"
+      ]
+     ]
+    },
+    {
+     "t": "italiano",
+     "md": "Anche l'italiano ha i registri («roba» / «cosa» / «oggetto»), ma la differenza più grande riguarda la **negazione**: in italiano il *non* non sparisce mai, mentre nel francese parlato è normale togliere il ***ne***: *j'ai pas le temps*. Per scrivere (e-mail, compiti) bisogna rimetterlo.\n\nIl francese distingue anche *tu* e *vous* come il nostro «tu» e «Lei»: anche questo è un indizio di registro."
+    },
+    {
+     "t": "esempi",
+     "voci": [
+      {
+       "fr": "Je connais pas ce label. → Je ne connais pas ce label.",
+       "it": "Non conosco questa etichetta."
+      },
+      {
+       "fr": "C'est quoi, un produit de saison ? → Qu'est-ce qu'un produit de saison ?",
+       "it": "Che cos'è un prodotto di stagione?"
+      }
+     ]
+    }
+   ],
+   "vedi": [
+    "negazione",
+    "domande"
+   ]
+  },
+  {
+   "id": "ambiente",
+   "titolo": "Ambiente e consumo responsabile",
+   "livello": "B1",
+   "sommario": "Rifiuti, spreco, prodotti sfusi, riciclo, seconda mano: le parole per parlare di ecologia e di zero déchet.",
+   "blocchi": [
+    {
+     "t": "tabella",
+     "intestazioni": [
+      "Francese",
+      "Italiano"
+     ],
+     "righe": [
+      [
+       "les déchets",
+       "i rifiuti"
+      ],
+      [
+       "le gaspillage",
+       "lo spreco"
+      ],
+      [
+       "la consommation",
+       "il consumo"
+      ],
+      [
+       "le développement durable",
+       "lo sviluppo sostenibile"
+      ],
+      [
+       "la sensibilisation",
+       "la sensibilizzazione"
+      ],
+      [
+       "les pouvoirs publics",
+       "le autorità pubbliche"
+      ],
+      [
+       "jetable / réutilisable",
+       "usa e getta / riutilizzabile"
+      ],
+      [
+       "à usage unique / lavable",
+       "monouso / lavabile"
+      ],
+      [
+       "acheter en vrac",
+       "comprare sfuso"
+      ],
+      [
+       "la consigne",
+       "il vuoto a rendere"
+      ],
+      [
+       "de seconde main",
+       "di seconda mano"
+      ],
+      [
+       "consommer de saison",
+       "consumare prodotti di stagione"
+      ]
+     ]
+    },
+    {
+     "t": "testo",
+     "md": "Per dare consigli si usano l'**imperativo** (*vends-le, donne-le, lance-toi*), le costruzioni impersonali (*il faut, mieux vaut*) e ***ne plus*** + infinito per le abitudini da abbandonare: *ne plus acheter de bouteilles en plastique*."
+    },
+    {
+     "t": "italiano",
+     "md": "- *les déchets* è quasi sempre **plurale**, come «i rifiuti».\n- *jetable* viene da *jeter* (buttare): alla lettera «buttabile», cioè **usa e getta**.\n- *la consigne* qui è il **vuoto a rendere** (si riporta il contenitore); in altri contesti vuol dire «istruzione» o «deposito bagagli».\n- *un label* è un **marchio di qualità** o una certificazione (bio, pesca sostenibile), non un'etichetta qualsiasi (*une étiquette*)."
+    },
+    {
+     "t": "esempi",
+     "voci": [
+      {
+       "fr": "Je n'achète plus de bouteilles en plastique.",
+       "it": "Non compro più bottiglie di plastica."
+      },
+      {
+       "fr": "Ce pull, vends-le ou donne-le !",
+       "it": "Quel maglione, vendilo o regalalo!"
+      }
+     ]
+    }
+   ],
+   "vedi": [
+    "imperativo",
+    "negazione",
+    "regole-obbligo"
+   ]
   }
  ],
  "esercizi": [
@@ -2174,6 +2333,406 @@
     "Usa almeno due verbi con preposizione: dépendre de, nuire à, s'intéresser à, abuser de…"
    ],
    "lezione": "L11"
+  },
+  {
+   "tipo": "abbina",
+   "tag": [
+    "registri"
+   ],
+   "consegna": "Abbina la forma familiare a quella standard.",
+   "coppie": [
+    [
+     "un truc",
+     "une chose"
+    ],
+    [
+     "les gars",
+     "mes amis"
+    ],
+    [
+     "c'est quoi ?",
+     "qu'est-ce que c'est ?"
+    ],
+    [
+     "je connais pas",
+     "je ne connais pas"
+    ],
+    [
+     "j'ai pas le temps",
+     "je n'ai pas le temps"
+    ]
+   ],
+   "id": "B1L4-01",
+   "lezione": "B1L4"
+  },
+  {
+   "tipo": "trasforma",
+   "tag": [
+    "registri",
+    "negazione"
+   ],
+   "consegna": "Riscrivi la frase in registro standard.",
+   "testo": "Je connais pas ce label.",
+   "risposte": [
+    "Je ne connais pas ce label."
+   ],
+   "it": "Non conosco questo marchio.",
+   "id": "B1L4-02",
+   "lezione": "B1L4"
+  },
+  {
+   "tipo": "trasforma",
+   "tag": [
+    "registri",
+    "domande"
+   ],
+   "consegna": "Riscrivi la domanda in registro standard.",
+   "testo": "C'est quoi, un produit de saison ?",
+   "risposte": [
+    "Qu'est-ce qu'un produit de saison ?",
+    "Qu'est-ce que c'est, un produit de saison ?"
+   ],
+   "it": "Che cos'è un prodotto di stagione?",
+   "id": "B1L4-03",
+   "lezione": "B1L4"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "registri"
+   ],
+   "testo": "Qual è la versione standard di «Les gars, c'est la crise !»?",
+   "opzioni": [
+    "Mes amis, la situation est grave !",
+    "Les mecs, c'est chaud !"
+   ],
+   "risposte": [
+    "Mes amis, la situation est grave !"
+   ],
+   "id": "B1L4-04",
+   "lezione": "B1L4"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "registri"
+   ],
+   "testo": "«J'ai pas le temps, c'est un truc de fou.» Quali indizi mostrano il registro familiare?",
+   "opzioni": [
+    "la negazione senza ne e la parola truc",
+    "il verbo avoir e il presente",
+    "la virgola e il punto finale"
+   ],
+   "risposte": [
+    "la negazione senza ne e la parola truc"
+   ],
+   "id": "B1L4-05",
+   "lezione": "B1L4"
+  },
+  {
+   "tipo": "traduci",
+   "tag": [
+    "registri",
+    "domande"
+   ],
+   "testo": "Che cos'è il compost?",
+   "risposte": [
+    "Qu'est-ce que le compost ?",
+    "Qu'est-ce que c'est, le compost ?",
+    "C'est quoi, le compost ?"
+   ],
+   "spiegazione": "La prima è standard; *c'est quoi, le compost ?* è familiare.",
+   "id": "B1L4-06",
+   "lezione": "B1L4"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "registri",
+    "negazione"
+   ],
+   "testo": "Dans un e-mail à la prof, on écrit : « Je ___ sais pas quand je pourrai venir. »",
+   "risposte": [
+    "ne"
+   ],
+   "spiegazione": "Nello scritto il *ne* della negazione non si toglie.",
+   "it": "Non so quando potrò venire.",
+   "id": "B1L4-07",
+   "lezione": "B1L4"
+  },
+  {
+   "tipo": "abbina",
+   "tag": [
+    "ambiente"
+   ],
+   "consegna": "Abbina ogni parola alla traduzione.",
+   "coppie": [
+    [
+     "le gaspillage",
+     "lo spreco"
+    ],
+    [
+     "les déchets",
+     "i rifiuti"
+    ],
+    [
+     "jetable",
+     "usa e getta"
+    ],
+    [
+     "réutilisable",
+     "riutilizzabile"
+    ],
+    [
+     "le développement durable",
+     "lo sviluppo sostenibile"
+    ],
+    [
+     "les pouvoirs publics",
+     "le autorità pubbliche"
+    ]
+   ],
+   "id": "B1L4-08",
+   "lezione": "B1L4"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "ambiente"
+   ],
+   "testo": "Pour éviter les déchets, j'apporte un sac ___ au supermarché.",
+   "opzioni": [
+    "réutilisable",
+    "jetable",
+    "gaspillé"
+   ],
+   "risposte": [
+    "réutilisable"
+   ],
+   "it": "Per evitare i rifiuti porto una borsa riutilizzabile al supermercato.",
+   "id": "B1L4-09",
+   "lezione": "B1L4"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "ambiente"
+   ],
+   "testo": "Au magasin ___, on remplit ses bocaux et on achète juste la quantité nécessaire.",
+   "risposte": [
+    "vrac",
+    "en vrac"
+   ],
+   "it": "Nel negozio di sfuso si riempiono i barattoli e si compra solo la quantità necessaria.",
+   "id": "B1L4-10",
+   "lezione": "B1L4"
+  },
+  {
+   "tipo": "traduci",
+   "tag": [
+    "ambiente",
+    "negazione"
+   ],
+   "testo": "Non compro più bottiglie di plastica.",
+   "risposte": [
+    "Je n'achète plus de bouteilles en plastique.",
+    "Je n'achète plus de bouteilles de plastique.",
+    "Je n'achète plus de bouteilles plastiques."
+   ],
+   "spiegazione": "*ne… plus* = non… più. Dopo la negazione *des* diventa *de*.",
+   "id": "B1L4-11",
+   "lezione": "B1L4"
+  },
+  {
+   "tipo": "trasforma",
+   "tag": [
+    "ambiente",
+    "imperativo"
+   ],
+   "consegna": "Sostituisci il complemento con un pronome e volgi all'imperativo (tu).",
+   "testo": "Tu vends ce vélo.",
+   "risposte": [
+    "Vends-le.",
+    "Vends-le !"
+   ],
+   "spiegazione": "All'imperativo affermativo il pronome va **dopo** il verbo, con il trattino: ***vends-le*** (vendilo).",
+   "it": "Vendilo!",
+   "id": "B1L4-12",
+   "lezione": "B1L4"
+  },
+  {
+   "tipo": "trasforma",
+   "tag": [
+    "ambiente",
+    "imperativo"
+   ],
+   "consegna": "Volgi l'ordine al negativo.",
+   "testo": "Jette-le !",
+   "risposte": [
+    "Ne le jette pas !"
+   ],
+   "spiegazione": "Al negativo il pronome torna **prima** del verbo: *ne **le** jette pas* (non buttarlo).",
+   "it": "Non buttarlo!",
+   "id": "B1L4-13",
+   "lezione": "B1L4"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "ambiente"
+   ],
+   "testo": "*le gaspillage alimentaire* significa…",
+   "opzioni": [
+    "lo spreco alimentare",
+    "la raccolta differenziata",
+    "l'imballaggio del cibo"
+   ],
+   "risposte": [
+    "lo spreco alimentare"
+   ],
+   "id": "B1L4-14",
+   "lezione": "B1L4"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "ambiente"
+   ],
+   "testo": "Les coton-tiges à usage ___ polluent beaucoup.",
+   "risposte": [
+    "unique"
+   ],
+   "it": "I cotton fioc monouso inquinano molto.",
+   "id": "B1L4-15",
+   "lezione": "B1L4"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "ambiente",
+    "y-en"
+   ],
+   "testo": "Des cotons lavables ? Il ___ existe de plusieurs couleurs.",
+   "risposte": [
+    "en"
+   ],
+   "spiegazione": "***en*** sostituisce *des cotons lavables* (= ne esistono).",
+   "it": "Dei dischetti lavabili? Ne esistono di diversi colori.",
+   "id": "B1L4-16",
+   "lezione": "B1L4"
+  },
+  {
+   "tipo": "abbina",
+   "tag": [
+    "ambiente"
+   ],
+   "consegna": "Abbina le stanze e le attività di casa.",
+   "coppie": [
+    [
+     "la salle de bain",
+     "il bagno"
+    ],
+    [
+     "la chambre",
+     "la camera da letto"
+    ],
+    [
+     "la cuisine",
+     "la cucina"
+    ],
+    [
+     "le ménage",
+     "le pulizie di casa"
+    ]
+   ],
+   "id": "B1L4-17",
+   "lezione": "B1L4"
+  },
+  {
+   "tipo": "ordina",
+   "tag": [
+    "ambiente"
+   ],
+   "risposte": [
+    "Chaque petit geste est un pas en avant."
+   ],
+   "it": "Ogni piccolo gesto è un passo avanti.",
+   "id": "B1L4-18",
+   "lezione": "B1L4"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "ambiente",
+    "gerondif"
+   ],
+   "testo": "On réduit ses déchets ___ (acheter) en vrac.",
+   "risposte": [
+    "en achetant"
+   ],
+   "spiegazione": "Gérondif = *en* + participio presente: «comprando».",
+   "it": "Si riducono i rifiuti comprando sfuso.",
+   "id": "B1L4-19",
+   "lezione": "B1L4"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "ambiente",
+    "regole-obbligo"
+   ],
+   "testo": "Pour commencer, ___ vaut raisonner pièce par pièce. (meglio)",
+   "risposte": [
+    "mieux"
+   ],
+   "spiegazione": "*Mieux vaut* = *il vaut mieux*: è meglio.",
+   "it": "Per cominciare, è meglio ragionare stanza per stanza.",
+   "id": "B1L4-20",
+   "lezione": "B1L4"
+  },
+  {
+   "tipo": "ascolta",
+   "tag": [
+    "ambiente"
+   ],
+   "testo": "Je n'achète plus de bouteilles en plastique : je fais mes courses en vrac.",
+   "risposte": [
+    "Je n'achète plus de bouteilles en plastique : je fais mes courses en vrac."
+   ],
+   "it": "Non compro più bottiglie di plastica: faccio la spesa sfusa.",
+   "id": "B1L4-25",
+   "lezione": "B1L4"
+  },
+  {
+   "tipo": "scrivi",
+   "tag": [
+    "ambiente",
+    "imperativo"
+   ],
+   "consegna": "Compiti della lezione: rispondi alle domande sul testo «Les premiers pas pour se lancer dans le zéro déchet».",
+   "spunti": [
+    "Que signifie « ne plus » ? Quels autres adverbes négatifs connais-tu ?",
+    "À quel mode sont les verbes soulignés (dis-toi, lance-toi, vends-le, donne-le) ? Indicatif, impératif ou conditionnel ?",
+    "À quelle pièce de la maison correspond chaque conseil ? Quelles autres solutions connais-tu pour remplacer les objets mentionnés ?"
+   ],
+   "id": "B1L4-26",
+   "lezione": "B1L4"
+  },
+  {
+   "tipo": "scrivi",
+   "tag": [
+    "ambiente",
+    "registri"
+   ],
+   "consegna": "L'ambiente e tu: rispondi alle domande di conversazione della lezione.",
+   "spunti": [
+    "Quel geste adoptes-tu pour protéger l'environnement ?",
+    "Quel geste écologique est trop difficile à adopter selon toi ?",
+    "Quel est le plus gros problème pour l'environnement ces jours-ci ?",
+    "Scrivi in registro standard (con il *ne* nelle negazioni)."
+   ],
+   "id": "B1L4-27",
+   "lezione": "B1L4"
   }
  ]
 }

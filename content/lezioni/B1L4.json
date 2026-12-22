@@ -1,0 +1,52 @@
+{
+ "id": "B1L4",
+ "titolo": "Consumare meglio: ambiente, registri e zero rifiuti",
+ "livello": "B1",
+ "fonte": "B1L4 Paolo.pptx",
+ "data": "2026-12-18",
+ "temi": [
+  "scioglilingua",
+  "ambiente",
+  "registri di lingua",
+  "consumo responsabile",
+  "zero déchet"
+ ],
+ "descrizione": "Due scioglilingua, il lessico dell'ambiente, il riconoscimento del registro familiare, l'ascolto di un video TV5Monde sul consumo responsabile e un testo di consigli per cominciare lo zero déchet.",
+ "grammatica": {
+  "spiegata": [
+   "registri",
+   "ambiente",
+   "pronuncia"
+  ],
+  "usata": [
+   {
+    "id": "negazione",
+    "esempio": "Ne plus acheter de tube de dentifrice"
+   },
+   {
+    "id": "imperativo",
+    "esempio": "vends-le ou donne-le · lance-toi !"
+   },
+   {
+    "id": "y-en",
+    "esempio": "il en existe de plusieurs types"
+   },
+   {
+    "id": "regole-obbligo",
+    "esempio": "Mieux vaut raisonner par pièce de la maison"
+   },
+   {
+    "id": "futur-simple",
+    "esempio": "ce ne sera jamais possible d'être à 100 % zéro déchet"
+   },
+   {
+    "id": "gerondif",
+    "esempio": "en listant tout ce qui peut être réduit"
+   },
+   {
+    "id": "domande",
+    "esempio": "mais c'est quoi un produit de saison ?"
+   }
+  ]
+ }
+}

@@ -143,6 +143,24 @@
        "il capo, il titolare",
        "patrono (santo)",
        "le saint patron"
+      ],
+      [
+       "la librairie",
+       "la libreria (negozio)",
+       "biblioteca",
+       "la bibliothèque"
+      ],
+      [
+       "la chambre",
+       "la camera da letto",
+       "camera (stanza)",
+       "la pièce"
+      ],
+      [
+       "faire les courses",
+       "fare la spesa",
+       "fare le corse",
+       "courir, faire la course"
       ]
      ]
     },
@@ -299,6 +317,23 @@
     "Le magasin ferme à 19 heures."
    ],
    "id": "INT-falsi-08"
+  },
+  {
+   "tipo": "scelta",
+   "tag": [
+    "falsi-amici"
+   ],
+   "testo": "Devo restituire i libri presi in prestito. Dove vado?",
+   "opzioni": [
+    "à la bibliothèque",
+    "à la librairie"
+   ],
+   "risposte": [
+    "à la bibliothèque"
+   ],
+   "spiegazione": "*la bibliothèque* = la biblioteca (si prende in prestito); *la librairie* = la **libreria** (si compra).",
+   "id": "B1L3-28",
+   "lezione": "B1L3"
   }
  ]
 }

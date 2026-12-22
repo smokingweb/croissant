@@ -1,6 +1,6 @@
 // Service worker: l'app funziona offline. Il guscio si serve dalla cache; i contenuti dalla rete quando possibile
 // (così le lezioni nuove arrivano subito) e dalla cache quando si è offline.
-const VERSION = "v15-2026-12-08";
+const VERSION = "v16-2026-12-22";
 const SHELL = `shell-${VERSION}`;
 const CONTENT = "content";
 const SHELL_FILES = [

@@ -1214,6 +1214,39 @@
    "aiuto": "*parler de* quelque chose",
    "lezione": "L11",
    "it": "La libertà di espressione? Non se ne parla abbastanza."
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "coi"
+   ],
+   "testo": "J'ai écrit à mes cousins : je ___ ai envoyé une carte.",
+   "opzioni": [
+    "leur",
+    "les",
+    "lui"
+   ],
+   "risposte": [
+    "leur"
+   ],
+   "spiegazione": "*écrire / envoyer **à** quelqu'un*: complemento di termine plurale = ***leur*** (= «a loro, gli»).",
+   "it": "Ho scritto ai miei cugini: gli ho mandato una cartolina.",
+   "id": "B1L3-25",
+   "lezione": "B1L3"
+  },
+  {
+   "tipo": "completa",
+   "tag": [
+    "pronomi-tonici"
+   ],
+   "testo": "On doit d'abord être honnête avec ___-même. (se stessi)",
+   "risposte": [
+    "soi"
+   ],
+   "spiegazione": "Con *on*, *chacun*, *tout le monde* il pronome tonico è ***soi***: *soi-même* = se stessi.",
+   "it": "Bisogna prima di tutto essere onesti con se stessi.",
+   "id": "SP-20",
+   "lezione": "SP"
   }
  ]
 }

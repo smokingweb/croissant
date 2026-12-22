@@ -61,6 +61,10 @@
    "titolo": "Strada e regole"
   },
   {
+   "id": "ambiente",
+   "titolo": "Ambiente e consumi"
+  },
+  {
    "id": "racconto",
    "titolo": "Raccontare e descrivere"
   },
@@ -4454,6 +4458,1526 @@
    "genere": "f",
    "tema": "famiglia",
    "lezione": "L11"
+  },
+  {
+   "id": "v-mince",
+   "fr": "mince",
+   "it": "magro, snello",
+   "cat": "parola",
+   "livello": "A2",
+   "tema": "carattere",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-maigre",
+   "fr": "maigre",
+   "it": "magro (troppo)",
+   "cat": "parola",
+   "livello": "A2",
+   "nota": "Più negativo di *mince*: magro, scarno.",
+   "tema": "carattere",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-gros-grosse",
+   "fr": "gros / grosse",
+   "it": "grosso, grasso",
+   "cat": "parola",
+   "livello": "A2",
+   "tema": "carattere",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-premier-premiere",
+   "fr": "premier / première",
+   "it": "primo",
+   "cat": "parola",
+   "livello": "A1",
+   "tema": "grammatica",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-dernier-derniere",
+   "fr": "dernier / dernière",
+   "it": "ultimo",
+   "cat": "parola",
+   "livello": "A1",
+   "nota": "*la semaine dernière* = la settimana scorsa (dopo il nome).",
+   "tema": "grammatica",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-prochain-prochaine",
+   "fr": "prochain / prochaine",
+   "it": "prossimo",
+   "cat": "parola",
+   "livello": "A1",
+   "nota": "*la semaine prochaine* (dopo il nome), *le prochain train* (prima).",
+   "tema": "grammatica",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-vieux-vieille",
+   "fr": "vieux / vieille",
+   "it": "vecchio",
+   "cat": "parola",
+   "livello": "A1",
+   "nota": "Davanti a vocale: *un vieil ami*.",
+   "tema": "carattere",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-jeune",
+   "fr": "jeune",
+   "it": "giovane",
+   "cat": "parola",
+   "livello": "A1",
+   "tema": "carattere",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-propre",
+   "fr": "propre",
+   "it": "pulito",
+   "cat": "parola",
+   "livello": "A2",
+   "nota": "Prima del nome vuol dire «proprio»: *ma propre voiture*.",
+   "tema": "casa",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-faux-fausse",
+   "fr": "faux / fausse",
+   "it": "falso",
+   "cat": "parola",
+   "livello": "A2",
+   "nota": "*un faux ami* = un falso amico.",
+   "tema": "grammatica",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-vrai-vraie",
+   "fr": "vrai / vraie",
+   "it": "vero",
+   "cat": "parola",
+   "livello": "A1",
+   "tema": "grammatica",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-mauvais-mauvaise",
+   "fr": "mauvais / mauvaise",
+   "it": "cattivo, brutto (sbagliato)",
+   "cat": "parola",
+   "livello": "A1",
+   "nota": "*une mauvaise réponse* = una risposta sbagliata.",
+   "tema": "carattere",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-bon-bonne",
+   "fr": "bon / bonne",
+   "it": "buono",
+   "cat": "parola",
+   "livello": "A1",
+   "tema": "carattere",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-lointain-lointaine",
+   "fr": "lointain / lointaine",
+   "it": "lontano, remoto",
+   "cat": "parola",
+   "livello": "B1",
+   "nota": "Aggettivo: *un pays lointain*. L'avverbio è *loin*.",
+   "tema": "grammatica",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-proche",
+   "fr": "proche",
+   "it": "vicino",
+   "cat": "parola",
+   "livello": "A2",
+   "nota": "*une amie proche* = un'amica stretta.",
+   "tema": "grammatica",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-mechant-mechante",
+   "fr": "méchant / méchante",
+   "it": "cattivo",
+   "cat": "parola",
+   "livello": "A2",
+   "tema": "carattere",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-gentil-gentille",
+   "fr": "gentil / gentille",
+   "it": "gentile",
+   "cat": "parola",
+   "livello": "A1",
+   "tema": "carattere",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-faible",
+   "fr": "faible",
+   "it": "debole",
+   "cat": "parola",
+   "livello": "A2",
+   "tema": "carattere",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-fort-forte",
+   "fr": "fort / forte",
+   "it": "forte",
+   "cat": "parola",
+   "livello": "A1",
+   "tema": "carattere",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-froid-froide",
+   "fr": "froid / froide",
+   "it": "freddo",
+   "cat": "parola",
+   "livello": "A1",
+   "tema": "meteo",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-chaud-chaude",
+   "fr": "chaud / chaude",
+   "it": "caldo",
+   "cat": "parola",
+   "livello": "A1",
+   "tema": "meteo",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-ici",
+   "fr": "ici",
+   "it": "qui",
+   "cat": "parola",
+   "livello": "A1",
+   "tema": "grammatica",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-la",
+   "fr": "là",
+   "it": "lì, là (nel parlato anche: qui)",
+   "cat": "parola",
+   "livello": "A1",
+   "nota": "*Je suis là* = ci sono, sono qui.",
+   "tema": "grammatica",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-en-haut-de",
+   "fr": "en haut (de)",
+   "it": "in alto, di sopra (in cima a)",
+   "cat": "espressione",
+   "livello": "A2",
+   "tema": "grammatica",
+   "lezione": "B1L3",
+   "cerca": "haut"
+  },
+  {
+   "id": "v-en-bas-de",
+   "fr": "en bas (de)",
+   "it": "in basso, di sotto (in fondo a)",
+   "cat": "espressione",
+   "livello": "A2",
+   "tema": "grammatica",
+   "lezione": "B1L3",
+   "cerca": "bas"
+  },
+  {
+   "id": "v-devant",
+   "fr": "devant",
+   "it": "davanti (a)",
+   "cat": "parola",
+   "livello": "A1",
+   "nota": "Senza preposizione: *devant la maison* = davanti alla casa.",
+   "tema": "grammatica",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-derriere",
+   "fr": "derrière",
+   "it": "dietro (a)",
+   "cat": "parola",
+   "livello": "A1",
+   "tema": "grammatica",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-a-droite-de",
+   "fr": "à droite (de)",
+   "it": "a destra (di)",
+   "cat": "espressione",
+   "livello": "A1",
+   "tema": "grammatica",
+   "lezione": "B1L3",
+   "cerca": "droite"
+  },
+  {
+   "id": "v-a-gauche-de",
+   "fr": "à gauche (de)",
+   "it": "a sinistra (di)",
+   "cat": "espressione",
+   "livello": "A1",
+   "tema": "grammatica",
+   "lezione": "B1L3",
+   "cerca": "gauche"
+  },
+  {
+   "id": "v-sur",
+   "fr": "sur",
+   "it": "su, sopra",
+   "cat": "parola",
+   "livello": "A1",
+   "nota": "Preposizione: vuole sempre un nome. ⚠️ *sûr* con l'accento = sicuro.",
+   "tema": "grammatica",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-sous",
+   "fr": "sous",
+   "it": "sotto",
+   "cat": "parola",
+   "livello": "A1",
+   "nota": "Preposizione: vuole sempre un nome.",
+   "tema": "grammatica",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-au-dessus-de",
+   "fr": "au-dessus (de)",
+   "it": "sopra, al di sopra (di)",
+   "cat": "espressione",
+   "livello": "A2",
+   "tema": "grammatica",
+   "lezione": "B1L3",
+   "cerca": "dessus"
+  },
+  {
+   "id": "v-en-dessous-de",
+   "fr": "en dessous (de)",
+   "it": "sotto, al di sotto (di)",
+   "cat": "espressione",
+   "livello": "A2",
+   "nota": "Senza trattino (*au-dessus* invece lo vuole).",
+   "tema": "grammatica",
+   "lezione": "B1L3",
+   "cerca": "dessous"
+  },
+  {
+   "id": "v-a-l-interieur-de",
+   "fr": "à l'intérieur (de)",
+   "it": "all'interno (di), dentro",
+   "cat": "espressione",
+   "livello": "A2",
+   "tema": "grammatica",
+   "lezione": "B1L3",
+   "cerca": "intérieur"
+  },
+  {
+   "id": "v-a-l-exterieur-de",
+   "fr": "à l'extérieur (de)",
+   "it": "all'esterno (di), fuori",
+   "cat": "espressione",
+   "livello": "A2",
+   "tema": "grammatica",
+   "lezione": "B1L3",
+   "cerca": "extérieur"
+  },
+  {
+   "id": "v-tot",
+   "fr": "tôt",
+   "it": "presto",
+   "cat": "parola",
+   "livello": "A1",
+   "tema": "tempo",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-tard",
+   "fr": "tard",
+   "it": "tardi",
+   "cat": "parola",
+   "livello": "A1",
+   "tema": "tempo",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-rapidement",
+   "fr": "rapidement",
+   "it": "rapidamente",
+   "cat": "parola",
+   "livello": "A2",
+   "tema": "grammatica",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-facilement",
+   "fr": "facilement",
+   "it": "facilmente",
+   "cat": "parola",
+   "livello": "A2",
+   "tema": "grammatica",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-difficilement",
+   "fr": "difficilement",
+   "it": "difficilmente, a fatica",
+   "cat": "parola",
+   "livello": "B1",
+   "tema": "grammatica",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-plus-de",
+   "fr": "plus (de)",
+   "it": "più (di)",
+   "cat": "espressione",
+   "livello": "A1",
+   "nota": "Davanti a un nome: *plus de temps*.",
+   "tema": "grammatica",
+   "lezione": "B1L3",
+   "cerca": "plus"
+  },
+  {
+   "id": "v-moins-de",
+   "fr": "moins (de)",
+   "it": "meno (di)",
+   "cat": "espressione",
+   "livello": "A1",
+   "tema": "grammatica",
+   "lezione": "B1L3",
+   "cerca": "moins"
+  },
+  {
+   "id": "v-un-mensonge",
+   "fr": "un mensonge",
+   "it": "una bugia",
+   "cat": "nome",
+   "livello": "A2",
+   "genere": "m",
+   "tema": "racconto",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-une-verite",
+   "fr": "une vérité",
+   "it": "una verità",
+   "cat": "nome",
+   "livello": "A2",
+   "genere": "f",
+   "tema": "racconto",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-deviner",
+   "fr": "deviner",
+   "it": "indovinare",
+   "cat": "verbo",
+   "livello": "A2",
+   "tema": "quotidiano",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-un-evenement",
+   "fr": "un événement",
+   "it": "un evento, un avvenimento",
+   "cat": "nome",
+   "livello": "A2",
+   "genere": "m",
+   "tema": "racconto",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-surprenant-surprenante",
+   "fr": "surprenant / surprenante",
+   "it": "sorprendente",
+   "cat": "parola",
+   "livello": "B1",
+   "tema": "racconto",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-une-habitude",
+   "fr": "une habitude",
+   "it": "un'abitudine",
+   "cat": "nome",
+   "livello": "A2",
+   "genere": "f",
+   "tema": "quotidiano",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-un-objectif",
+   "fr": "un objectif",
+   "it": "un obiettivo",
+   "cat": "nome",
+   "livello": "A2",
+   "genere": "m",
+   "tema": "lavoro",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-un-reve",
+   "fr": "un rêve",
+   "it": "un sogno",
+   "cat": "nome",
+   "livello": "A2",
+   "genere": "m",
+   "tema": "racconto",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-une-amende",
+   "fr": "une amende",
+   "it": "una multa",
+   "cat": "nome",
+   "livello": "B1",
+   "genere": "f",
+   "nota": "⚠️ Non è la mandorla (*l'amande*), che si pronuncia uguale.",
+   "tema": "strada",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-la-bibliotheque",
+   "fr": "la bibliothèque",
+   "it": "la biblioteca",
+   "cat": "nome",
+   "livello": "A1",
+   "genere": "f",
+   "nota": "⚠️ Falso amico: la «libreria» (negozio) è *la librairie*.",
+   "tema": "svago",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-la-librairie",
+   "fr": "la librairie",
+   "it": "la libreria (negozio di libri)",
+   "cat": "nome",
+   "livello": "A2",
+   "genere": "f",
+   "nota": "⚠️ Falso amico: la biblioteca è *la bibliothèque*. Il mobile è *une bibliothèque* o *une étagère*.",
+   "tema": "svago",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-le-libraire",
+   "fr": "le libraire",
+   "it": "il libraio",
+   "cat": "nome",
+   "livello": "B1",
+   "genere": "m",
+   "tema": "lavoro",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-la-bouquinerie",
+   "fr": "la bouquinerie",
+   "it": "la libreria dell'usato",
+   "cat": "nome",
+   "livello": "B1",
+   "genere": "f",
+   "tema": "svago",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-rendre",
+   "fr": "rendre",
+   "it": "restituire, rendere",
+   "cat": "verbo",
+   "livello": "A2",
+   "nota": "*rendre des livres* = restituire dei libri.",
+   "tema": "quotidiano",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-le-bureau",
+   "fr": "le bureau",
+   "it": "l'ufficio; la scrivania",
+   "cat": "nome",
+   "livello": "A1",
+   "genere": "m",
+   "tema": "lavoro",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-un-rapport",
+   "fr": "un rapport",
+   "it": "un rapporto, una relazione (documento)",
+   "cat": "nome",
+   "livello": "B1",
+   "genere": "m",
+   "tema": "lavoro",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-une-photocopie",
+   "fr": "une photocopie",
+   "it": "una fotocopia",
+   "cat": "nome",
+   "livello": "A2",
+   "genere": "f",
+   "tema": "lavoro",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-la-randonnee",
+   "fr": "la randonnée",
+   "it": "l'escursione, il trekking",
+   "cat": "nome",
+   "livello": "A2",
+   "genere": "f",
+   "tema": "svago",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-la-natation",
+   "fr": "la natation",
+   "it": "il nuoto",
+   "cat": "nome",
+   "livello": "A2",
+   "genere": "f",
+   "tema": "svago",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-l-escalade-f",
+   "fr": "l'escalade (f.)",
+   "it": "l'arrampicata",
+   "cat": "nome",
+   "livello": "B1",
+   "genere": "f",
+   "tema": "svago",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-la-plongee",
+   "fr": "la plongée",
+   "it": "l'immersione, le immersioni subacquee",
+   "cat": "nome",
+   "livello": "B1",
+   "genere": "f",
+   "tema": "svago",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-sain-saine",
+   "fr": "sain / saine",
+   "it": "sano",
+   "cat": "parola",
+   "livello": "A2",
+   "nota": "*c'est sain* = fa bene alla salute. ⚠️ Non confondere con *saint* (santo), che si pronuncia uguale.",
+   "tema": "cibo",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-la-sante",
+   "fr": "la santé",
+   "it": "la salute",
+   "cat": "nome",
+   "livello": "A2",
+   "genere": "f",
+   "nota": "*C'est bon pour la santé* = fa bene alla salute.",
+   "tema": "cibo",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-un-plat",
+   "fr": "un plat",
+   "it": "un piatto (la pietanza)",
+   "cat": "nome",
+   "livello": "A2",
+   "genere": "m",
+   "nota": "Il piatto come stoviglia è *une assiette*.",
+   "tema": "cibo",
+   "lezione": "B1L3"
+  },
+  {
+   "id": "v-le-developpement-durable",
+   "fr": "le développement durable",
+   "it": "lo sviluppo sostenibile",
+   "cat": "espressione",
+   "livello": "B1",
+   "genere": "m",
+   "tema": "ambiente",
+   "lezione": "B1L4",
+   "cerca": "durable"
+  },
+  {
+   "id": "v-la-sensibilisation",
+   "fr": "la sensibilisation",
+   "it": "la sensibilizzazione",
+   "cat": "nome",
+   "livello": "B1",
+   "genere": "f",
+   "tema": "ambiente",
+   "lezione": "B1L4"
+  },
+  {
+   "id": "v-les-pouvoirs-publics-m",
+   "fr": "les pouvoirs publics (m.)",
+   "it": "le autorità pubbliche",
+   "cat": "nome",
+   "livello": "B1",
+   "genere": "m",
+   "tema": "ambiente",
+   "lezione": "B1L4",
+   "cerca": "pouvoir"
+  },
+  {
+   "id": "v-reutilisable",
+   "fr": "réutilisable",
+   "it": "riutilizzabile",
+   "cat": "parola",
+   "livello": "B1",
+   "tema": "ambiente",
+   "lezione": "B1L4"
+  },
+  {
+   "id": "v-jetable",
+   "fr": "jetable",
+   "it": "usa e getta",
+   "cat": "parola",
+   "livello": "B1",
+   "nota": "Da *jeter* (buttare).",
+   "tema": "ambiente",
+   "lezione": "B1L4"
+  },
+  {
+   "id": "v-les-dechets-m",
+   "fr": "les déchets (m.)",
+   "it": "i rifiuti",
+   "cat": "nome",
+   "livello": "B1",
+   "genere": "m",
+   "tema": "ambiente",
+   "lezione": "B1L4"
+  },
+  {
+   "id": "v-la-consommation",
+   "fr": "la consommation",
+   "it": "il consumo",
+   "cat": "nome",
+   "livello": "B1",
+   "genere": "f",
+   "tema": "ambiente",
+   "lezione": "B1L4"
+  },
+  {
+   "id": "v-consommer",
+   "fr": "consommer",
+   "it": "consumare",
+   "cat": "verbo",
+   "livello": "B1",
+   "nota": "*consommer de saison* = mangiare prodotti di stagione.",
+   "tema": "ambiente",
+   "lezione": "B1L4"
+  },
+  {
+   "id": "v-le-gaspillage",
+   "fr": "le gaspillage",
+   "it": "lo spreco",
+   "cat": "nome",
+   "livello": "B1",
+   "genere": "m",
+   "tema": "ambiente",
+   "lezione": "B1L4"
+  },
+  {
+   "id": "v-gaspiller",
+   "fr": "gaspiller",
+   "it": "sprecare",
+   "cat": "verbo",
+   "livello": "B1",
+   "tema": "ambiente",
+   "lezione": "B1L4"
+  },
+  {
+   "id": "v-un-geste",
+   "fr": "un geste",
+   "it": "un gesto",
+   "cat": "nome",
+   "livello": "A2",
+   "genere": "m",
+   "nota": "*un geste écologique* = un gesto per l'ambiente.",
+   "tema": "ambiente",
+   "lezione": "B1L4"
+  },
+  {
+   "id": "v-de-saison",
+   "fr": "de saison",
+   "it": "di stagione",
+   "cat": "espressione",
+   "livello": "B1",
+   "tema": "ambiente",
+   "lezione": "B1L4",
+   "cerca": "saison"
+  },
+  {
+   "id": "v-se-vider",
+   "fr": "se vider",
+   "it": "svuotarsi",
+   "cat": "verbo",
+   "livello": "B1",
+   "tema": "ambiente",
+   "lezione": "B1L4",
+   "cerca": "vider"
+  },
+  {
+   "id": "v-un-label",
+   "fr": "un label",
+   "it": "un marchio di qualità, una certificazione",
+   "cat": "nome",
+   "livello": "B1",
+   "genere": "m",
+   "nota": "Non è un'etichetta qualsiasi (*une étiquette*).",
+   "tema": "ambiente",
+   "lezione": "B1L4"
+  },
+  {
+   "id": "v-le-zero-dechet",
+   "fr": "le zéro déchet",
+   "it": "il «rifiuti zero»",
+   "cat": "espressione",
+   "livello": "B1",
+   "genere": "m",
+   "tema": "ambiente",
+   "lezione": "B1L4",
+   "cerca": "déchet"
+  },
+  {
+   "id": "v-l-eco-anxiete-f",
+   "fr": "l'éco-anxiété (f.)",
+   "it": "l'eco-ansia",
+   "cat": "nome",
+   "livello": "B1",
+   "genere": "f",
+   "tema": "ambiente",
+   "lezione": "B1L4",
+   "cerca": "anxiété"
+  },
+  {
+   "id": "v-se-lancer",
+   "fr": "se lancer",
+   "it": "lanciarsi, buttarsi",
+   "cat": "verbo",
+   "livello": "B1",
+   "nota": "*Lance-toi !* = Buttati!",
+   "tema": "ambiente",
+   "lezione": "B1L4",
+   "cerca": "lancer"
+  },
+  {
+   "id": "v-sereinement",
+   "fr": "sereinement",
+   "it": "serenamente",
+   "cat": "parola",
+   "livello": "B1",
+   "tema": "ambiente",
+   "lezione": "B1L4"
+  },
+  {
+   "id": "v-partir-dans-tous-les-sens",
+   "fr": "partir dans tous les sens",
+   "it": "fare troppe cose insieme, disperdersi",
+   "cat": "espressione",
+   "livello": "B1",
+   "tema": "ambiente",
+   "lezione": "B1L4",
+   "cerca": "sens"
+  },
+  {
+   "id": "v-un-pas-en-avant",
+   "fr": "un pas en avant",
+   "it": "un passo avanti",
+   "cat": "espressione",
+   "livello": "B1",
+   "genere": "m",
+   "tema": "ambiente",
+   "lezione": "B1L4",
+   "cerca": "pas"
+  },
+  {
+   "id": "v-une-piece",
+   "fr": "une pièce",
+   "it": "una stanza",
+   "cat": "nome",
+   "livello": "A1",
+   "genere": "f",
+   "nota": "⚠️ Non «pezzo» in questo senso: *la pièce* = la stanza della casa.",
+   "tema": "casa",
+   "lezione": "B1L4"
+  },
+  {
+   "id": "v-la-salle-de-bain",
+   "fr": "la salle de bain",
+   "it": "il bagno (la stanza)",
+   "cat": "nome",
+   "livello": "A1",
+   "genere": "f",
+   "tema": "casa",
+   "lezione": "B1L4",
+   "cerca": "salle"
+  },
+  {
+   "id": "v-la-chambre",
+   "fr": "la chambre",
+   "it": "la camera da letto",
+   "cat": "nome",
+   "livello": "A1",
+   "genere": "f",
+   "nota": "⚠️ Falso amico parziale: la «camera» in generale è *la pièce*.",
+   "tema": "casa",
+   "lezione": "B1L4"
+  },
+  {
+   "id": "v-le-menage",
+   "fr": "le ménage",
+   "it": "le pulizie di casa",
+   "cat": "nome",
+   "livello": "A2",
+   "genere": "m",
+   "nota": "*faire le ménage* = fare le pulizie.",
+   "tema": "casa",
+   "lezione": "B1L4"
+  },
+  {
+   "id": "v-reduire",
+   "fr": "réduire",
+   "it": "ridurre",
+   "cat": "verbo",
+   "livello": "B1",
+   "tema": "ambiente",
+   "lezione": "B1L4"
+  },
+  {
+   "id": "v-se-fixer-un-objectif",
+   "fr": "se fixer un objectif",
+   "it": "porsi un obiettivo",
+   "cat": "espressione",
+   "livello": "B1",
+   "tema": "lavoro",
+   "lezione": "B1L4",
+   "cerca": "fixer"
+  },
+  {
+   "id": "v-le-gel-douche",
+   "fr": "le gel douche",
+   "it": "il bagnoschiuma",
+   "cat": "nome",
+   "livello": "A2",
+   "genere": "m",
+   "tema": "casa",
+   "lezione": "B1L4",
+   "cerca": "douche"
+  },
+  {
+   "id": "v-le-shampooing",
+   "fr": "le shampooing",
+   "it": "lo shampoo",
+   "cat": "nome",
+   "livello": "A2",
+   "genere": "m",
+   "tema": "casa",
+   "lezione": "B1L4"
+  },
+  {
+   "id": "v-de-seconde-main",
+   "fr": "de seconde main",
+   "it": "di seconda mano, usato",
+   "cat": "espressione",
+   "livello": "B1",
+   "tema": "ambiente",
+   "lezione": "B1L4",
+   "cerca": "main"
+  },
+  {
+   "id": "v-se-servir-de",
+   "fr": "se servir de",
+   "it": "servirsi di, usare",
+   "cat": "verbo",
+   "livello": "B1",
+   "tema": "quotidiano",
+   "lezione": "B1L4",
+   "cerca": "servir"
+  },
+  {
+   "id": "v-la-dechetterie",
+   "fr": "la déchetterie",
+   "it": "l'isola ecologica, la discarica comunale",
+   "cat": "nome",
+   "livello": "B1",
+   "genere": "f",
+   "tema": "ambiente",
+   "lezione": "B1L4"
+  },
+  {
+   "id": "v-une-ressourcerie",
+   "fr": "une ressourcerie",
+   "it": "un centro del riuso",
+   "cat": "nome",
+   "livello": "B1",
+   "genere": "f",
+   "nota": "Raccoglie oggetti usati, li ripara e li rivende.",
+   "tema": "ambiente",
+   "lezione": "B1L4"
+  },
+  {
+   "id": "v-le-compost",
+   "fr": "le compost",
+   "it": "il compost",
+   "cat": "nome",
+   "livello": "B1",
+   "genere": "m",
+   "tema": "ambiente",
+   "lezione": "B1L4"
+  },
+  {
+   "id": "v-un-coton-demaquillant",
+   "fr": "un coton démaquillant",
+   "it": "un dischetto struccante",
+   "cat": "nome",
+   "livello": "B1",
+   "genere": "m",
+   "tema": "casa",
+   "lezione": "B1L4",
+   "cerca": "démaquillant"
+  },
+  {
+   "id": "v-un-coton-tige",
+   "fr": "un coton-tige",
+   "it": "un cotton fioc",
+   "cat": "nome",
+   "livello": "B1",
+   "genere": "m",
+   "nota": "Plurale: *des cotons-tiges* o *des coton-tiges*.",
+   "tema": "casa",
+   "lezione": "B1L4"
+  },
+  {
+   "id": "v-a-usage-unique",
+   "fr": "à usage unique",
+   "it": "monouso",
+   "cat": "espressione",
+   "livello": "B1",
+   "tema": "ambiente",
+   "lezione": "B1L4",
+   "cerca": "usage"
+  },
+  {
+   "id": "v-lavable",
+   "fr": "lavable",
+   "it": "lavabile",
+   "cat": "parola",
+   "livello": "B1",
+   "tema": "ambiente",
+   "lezione": "B1L4"
+  },
+  {
+   "id": "v-le-film-plastique",
+   "fr": "le film plastique",
+   "it": "la pellicola trasparente",
+   "cat": "nome",
+   "livello": "B1",
+   "genere": "m",
+   "tema": "cibo",
+   "lezione": "B1L4",
+   "cerca": "film"
+  },
+  {
+   "id": "v-le-papier-aluminium",
+   "fr": "le papier aluminium",
+   "it": "la carta stagnola",
+   "cat": "nome",
+   "livello": "B1",
+   "genere": "m",
+   "tema": "cibo",
+   "lezione": "B1L4",
+   "cerca": "aluminium"
+  },
+  {
+   "id": "v-le-papier-cuisson",
+   "fr": "le papier cuisson",
+   "it": "la carta da forno",
+   "cat": "nome",
+   "livello": "B1",
+   "genere": "m",
+   "tema": "cibo",
+   "lezione": "B1L4",
+   "cerca": "cuisson"
+  },
+  {
+   "id": "v-en-vrac",
+   "fr": "en vrac",
+   "it": "sfuso",
+   "cat": "espressione",
+   "livello": "B1",
+   "nota": "*faire ses courses en vrac* = fare la spesa sfusa.",
+   "tema": "ambiente",
+   "lezione": "B1L4",
+   "cerca": "vrac"
+  },
+  {
+   "id": "v-un-bocal",
+   "fr": "un bocal",
+   "it": "un barattolo (di vetro)",
+   "cat": "nome",
+   "livello": "B1",
+   "genere": "m",
+   "nota": "Plurale irregolare: *des bocaux*.",
+   "tema": "cibo",
+   "lezione": "B1L4"
+  },
+  {
+   "id": "v-un-contenant",
+   "fr": "un contenant",
+   "it": "un contenitore",
+   "cat": "nome",
+   "livello": "B1",
+   "genere": "m",
+   "tema": "ambiente",
+   "lezione": "B1L4"
+  },
+  {
+   "id": "v-la-consigne",
+   "fr": "la consigne",
+   "it": "il vuoto a rendere",
+   "cat": "nome",
+   "livello": "B1",
+   "genere": "f",
+   "nota": "In altri contesti: istruzione; deposito bagagli.",
+   "tema": "ambiente",
+   "lezione": "B1L4"
+  },
+  {
+   "id": "v-le-boucher-la-bouchere",
+   "fr": "le boucher / la bouchère",
+   "it": "il macellaio / la macellaia",
+   "cat": "nome",
+   "livello": "A2",
+   "tema": "lavoro",
+   "lezione": "B1L4",
+   "cerca": "boucher"
+  },
+  {
+   "id": "v-le-fromager-la-fromagere",
+   "fr": "le fromager / la fromagère",
+   "it": "il formaggiaio",
+   "cat": "nome",
+   "livello": "B1",
+   "tema": "lavoro",
+   "lezione": "B1L4",
+   "cerca": "fromager"
+  },
+  {
+   "id": "v-le-dentifrice",
+   "fr": "le dentifrice",
+   "it": "il dentifricio",
+   "cat": "nome",
+   "livello": "A2",
+   "genere": "m",
+   "tema": "casa",
+   "lezione": "B1L4"
+  },
+  {
+   "id": "v-la-brosse-a-dents",
+   "fr": "la brosse à dents",
+   "it": "lo spazzolino da denti",
+   "cat": "nome",
+   "livello": "A2",
+   "genere": "f",
+   "tema": "casa",
+   "lezione": "B1L4",
+   "cerca": "brosse"
+  },
+  {
+   "id": "v-faire-les-courses",
+   "fr": "faire les courses",
+   "it": "fare la spesa",
+   "cat": "espressione",
+   "livello": "A1",
+   "nota": "⚠️ Non «fare le corse»: *les courses* = la spesa.",
+   "tema": "quotidiano",
+   "lezione": "B1L4",
+   "cerca": "course"
+  },
+  {
+   "id": "v-un-truc",
+   "fr": "un truc",
+   "it": "una cosa, un coso",
+   "cat": "nome",
+   "livello": "A2",
+   "genere": "m",
+   "nota": "Familiare: nello scritto *une chose*.",
+   "tema": "grammatica",
+   "lezione": "B1L4"
+  },
+  {
+   "id": "v-les-gars-m",
+   "fr": "les gars (m.)",
+   "it": "ragazzi (rivolgendosi a un gruppo)",
+   "cat": "nome",
+   "livello": "B1",
+   "genere": "m",
+   "nota": "Familiare. Si pronuncia [ga].",
+   "tema": "grammatica",
+   "lezione": "B1L4",
+   "cerca": "gars"
+  },
+  {
+   "id": "v-n-importe-quoi",
+   "fr": "n'importe quoi",
+   "it": "qualsiasi cosa; sciocchezze",
+   "cat": "espressione",
+   "livello": "A2",
+   "nota": "*Tu dis n'importe quoi !* = Dici sciocchezze!",
+   "tema": "grammatica",
+   "lezione": "B1L4",
+   "cerca": "importer"
+  },
+  {
+   "id": "v-s-y-retrouver",
+   "fr": "s'y retrouver",
+   "it": "raccapezzarsi, orientarsi",
+   "cat": "espressione",
+   "livello": "B1",
+   "tema": "grammatica",
+   "lezione": "B1L4",
+   "cerca": "retrouver"
+  },
+  {
+   "id": "v-au-bout-du-monde",
+   "fr": "au bout du monde",
+   "it": "in capo al mondo",
+   "cat": "espressione",
+   "livello": "B1",
+   "tema": "racconto",
+   "lezione": "B1L4",
+   "cerca": "bout"
+  },
+  {
+   "id": "v-un-chasseur",
+   "fr": "un chasseur",
+   "it": "un cacciatore",
+   "cat": "nome",
+   "livello": "B1",
+   "genere": "m",
+   "tema": "svago",
+   "lezione": "B1L4"
+  },
+  {
+   "id": "v-la-pieuvre",
+   "fr": "la pieuvre",
+   "it": "la piovra, il polpo",
+   "cat": "nome",
+   "livello": "B1",
+   "genere": "f",
+   "tema": "cibo",
+   "lezione": "B1L4"
+  },
+  {
+   "id": "v-le-poivre",
+   "fr": "le poivre",
+   "it": "il pepe",
+   "cat": "nome",
+   "livello": "A2",
+   "genere": "m",
+   "tema": "cibo",
+   "lezione": "B1L4"
+  },
+  {
+   "id": "v-la-fievre",
+   "fr": "la fièvre",
+   "it": "la febbre",
+   "cat": "nome",
+   "livello": "A2",
+   "genere": "f",
+   "tema": "emozioni",
+   "lezione": "B1L4"
+  },
+  {
+   "id": "v-pauvre",
+   "fr": "pauvre",
+   "it": "povero",
+   "cat": "parola",
+   "livello": "A2",
+   "nota": "Prima del nome = «poveretto»: *la pauvre pieuvre*.",
+   "tema": "carattere",
+   "lezione": "B1L4"
+  },
+  {
+   "id": "v-sauf",
+   "fr": "sauf",
+   "it": "tranne, eccetto",
+   "cat": "parola",
+   "livello": "A2",
+   "nota": "Sinonimi: *excepté*, *à part*.",
+   "tema": "grammatica",
+   "lezione": "SP"
+  },
+  {
+   "id": "v-excepte",
+   "fr": "excepté",
+   "it": "eccetto",
+   "cat": "parola",
+   "livello": "B1",
+   "tema": "grammatica",
+   "lezione": "SP"
+  },
+  {
+   "id": "v-a-part",
+   "fr": "à part",
+   "it": "a parte, tranne",
+   "cat": "espressione",
+   "livello": "A2",
+   "tema": "grammatica",
+   "lezione": "SP",
+   "cerca": "part"
+  },
+  {
+   "id": "v-pas-mal-de",
+   "fr": "pas mal (de)",
+   "it": "parecchio, molto; (da solo) niente male",
+   "cat": "espressione",
+   "livello": "A2",
+   "nota": "*Il y a pas mal d'adverbes* = ci sono parecchi avverbi. Non è una negazione: niente *ne*.",
+   "tema": "grammatica",
+   "lezione": "SP",
+   "cerca": "mal"
+  },
+  {
+   "id": "v-timide",
+   "fr": "timide",
+   "it": "timido",
+   "cat": "parola",
+   "livello": "A2",
+   "nota": "*Elle est toute timide* = è tutta timida.",
+   "tema": "carattere",
+   "lezione": "SP"
+  },
+  {
+   "id": "v-un-neveu-une-niece",
+   "fr": "un neveu / une nièce",
+   "it": "un nipote / una nipote (di zii)",
+   "cat": "nome",
+   "livello": "A2",
+   "nota": "Il nipote dei nonni è *le petit-fils / la petite-fille*.",
+   "tema": "famiglia",
+   "lezione": "SP",
+   "cerca": "neveu"
+  },
+  {
+   "id": "v-tout-seul-toute-seule",
+   "fr": "tout seul / toute seule",
+   "it": "da solo / da sola",
+   "cat": "espressione",
+   "livello": "A2",
+   "tema": "grammatica",
+   "lezione": "SP",
+   "cerca": "seul"
+  },
+  {
+   "id": "v-amusant-amusante",
+   "fr": "amusant / amusante",
+   "it": "divertente",
+   "cat": "parola",
+   "livello": "A2",
+   "tema": "carattere",
+   "lezione": "SP"
+  },
+  {
+   "id": "v-l-honnetete-f",
+   "fr": "l'honnêteté (f.)",
+   "it": "l'onestà",
+   "cat": "nome",
+   "livello": "B1",
+   "genere": "f",
+   "tema": "societa",
+   "lezione": "SP"
+  },
+  {
+   "id": "v-envers",
+   "fr": "envers",
+   "it": "verso, nei confronti di",
+   "cat": "parola",
+   "livello": "B1",
+   "nota": "Per i sentimenti e il comportamento: *être honnête envers les autres*. Per la direzione si usa *vers*.",
+   "tema": "societa",
+   "lezione": "SP"
+  },
+  {
+   "id": "v-soi-meme",
+   "fr": "soi-même",
+   "it": "se stesso, sé stessi",
+   "cat": "parola",
+   "livello": "B1",
+   "nota": "Con *on*, *chacun*, *tout le monde*.",
+   "tema": "grammatica",
+   "lezione": "SP"
+  },
+  {
+   "id": "v-forcement",
+   "fr": "forcément",
+   "it": "per forza, necessariamente",
+   "cat": "parola",
+   "livello": "B1",
+   "tema": "grammatica",
+   "lezione": "SP"
+  },
+  {
+   "id": "v-un-palier",
+   "fr": "un palier",
+   "it": "un pianerottolo; un livello, una tappa",
+   "cat": "nome",
+   "livello": "B1",
+   "genere": "m",
+   "nota": "*par paliers* = per gradi.",
+   "tema": "casa",
+   "lezione": "SP"
+  },
+  {
+   "id": "v-un-seuil",
+   "fr": "un seuil",
+   "it": "una soglia",
+   "cat": "nome",
+   "livello": "B1",
+   "genere": "m",
+   "tema": "casa",
+   "lezione": "SP"
+  },
+  {
+   "id": "v-prendre-soin-de",
+   "fr": "prendre soin de",
+   "it": "prendersi cura di",
+   "cat": "espressione",
+   "livello": "B1",
+   "nota": "*de* + articolo: *prendre soin **du** jardin*.",
+   "tema": "famiglia",
+   "lezione": "SP",
+   "cerca": "soin"
+  },
+  {
+   "id": "v-une-douzaine",
+   "fr": "une douzaine",
+   "it": "una dozzina",
+   "cat": "nome",
+   "livello": "A2",
+   "genere": "f",
+   "tema": "grammatica",
+   "lezione": "SP"
+  },
+  {
+   "id": "v-s-empoisonner",
+   "fr": "s'empoisonner",
+   "it": "avvelenarsi",
+   "cat": "verbo",
+   "livello": "B1",
+   "tema": "cibo",
+   "lezione": "SP",
+   "cerca": "empoisonner"
+  },
+  {
+   "id": "v-le-poison",
+   "fr": "le poison",
+   "it": "il veleno",
+   "cat": "nome",
+   "livello": "B1",
+   "genere": "m",
+   "nota": "⚠️ Con una sola *s* [z]: *le poisson* (pesce) ha due *s* [s].",
+   "tema": "cibo",
+   "lezione": "SP"
+  },
+  {
+   "id": "v-ce-n-est-pas-si-grave-que-ca",
+   "fr": "ce n'est pas si grave que ça",
+   "it": "non è poi così grave",
+   "cat": "espressione",
+   "livello": "B1",
+   "tema": "emozioni",
+   "lezione": "SP",
+   "cerca": "grave"
+  },
+  {
+   "id": "v-recouper",
+   "fr": "recouper",
+   "it": "incrociare (informazioni); coincidere",
+   "cat": "verbo",
+   "livello": "B1",
+   "nota": "*Les témoignages se recoupent* = le testimonianze coincidono.",
+   "tema": "cronaca",
+   "lezione": "SP"
+  },
+  {
+   "id": "v-nourrir",
+   "fr": "nourrir",
+   "it": "nutrire, dare da mangiare",
+   "cat": "verbo",
+   "livello": "A2",
+   "tema": "cibo",
+   "lezione": "SP"
+  },
+  {
+   "id": "v-entre-autres",
+   "fr": "entre autres",
+   "it": "tra l'altro, tra le altre cose",
+   "cat": "espressione",
+   "livello": "B1",
+   "tema": "grammatica",
+   "lezione": "SP",
+   "cerca": "autre"
+  },
+  {
+   "id": "v-faillir",
+   "fr": "faillir",
+   "it": "per poco non… (faillir + infinito)",
+   "cat": "verbo",
+   "livello": "B1",
+   "nota": "*J'ai failli tomber* = per poco non cadevo.",
+   "tema": "grammatica",
+   "lezione": "SP"
+  },
+  {
+   "id": "v-sur-sure",
+   "fr": "sûr / sûre",
+   "it": "sicuro, certo",
+   "cat": "parola",
+   "livello": "A2",
+   "nota": "= *certain*. ⚠️ *sur* senza accento = su, sopra.",
+   "tema": "grammatica",
+   "lezione": "SP"
+  },
+  {
+   "id": "v-certain-certaine",
+   "fr": "certain / certaine",
+   "it": "certo, sicuro",
+   "cat": "parola",
+   "livello": "A2",
+   "nota": "Prima del nome = «alcuni»: *certaines personnes*.",
+   "tema": "grammatica",
+   "lezione": "SP"
+  },
+  {
+   "id": "v-sale-sporco",
+   "fr": "sale",
+   "it": "sporco",
+   "cat": "parola",
+   "livello": "A2",
+   "nota": "⚠️ Non c'entra con il sale (*le sel*) né con *salé* (salato).",
+   "tema": "casa",
+   "lezione": "B1L3"
   }
  ]
 }
