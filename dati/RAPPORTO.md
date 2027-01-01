@@ -1,9 +1,9 @@
 # Banca lessicale — rapporto di costruzione
 
-Generato il 2026-12-08.
+Generato il 2027-01-01.
 
-- voci (lemmi): **16623**; espressioni con traduzione: **14644**
-- con traduzione italiana: 12006; con IPA: 16146; con sinonimi: 2994
+- voci (lemmi): **16623**; espressioni con traduzione: **14831**
+- con traduzione italiana: 12020; con IPA: 16148; con sinonimi: 3002
 - livelli FLELex: {'A1': 1196, 'A2': 647, 'B1': 1642, 'B2': 4789, 'C1': 2985, 'C2': 2122}
 
 ## Esempi
@@ -29,7 +29,7 @@ Generato il 2026-12-08.
 - Lexique, colonne: ortho, phon, lemme, cgram, genre, nombre, freqlemfilms2, freqlemlivres, freqfilms2, freqlivres, infover, nbhomogr, nbhomoph, islem, nblettres, nbphons, cvcv, p_cvcv, voisorth, voisphon, puorth, puphon, syll, nbsyll, cv-cv, orthrenv, phonrenv, orthosyll, cgramortho, deflem, defobs, old20, pld20, morphoder, nbmorph
 - FLELex, file disponibili: FLELex_CRF Tagger.txt, FLELex_TreeTagger.txt, FLELex_TreeTagger_Beacco.txt
 - FLELex usato: FLELex_TreeTagger_Beacco.txt; intestazioni: ['word', 'tag', 'freq_A1', 'freq_A2', 'freq_B1', 'freq_B2', 'freq_C1', 'freq_C2', 'freq_total', 'level']; prime righe: [['-ci', 'ADV', '0.8346', '198.0576', '210.1782', '223.4478', '297.6957', '154.624', '186.2201', 'B1'], ['abaisser', 'VER', '0.8346', '0', '0.4317', '0', '0', '12.833', '1.249', 'B2'], ['abandon', 'NOM', '0', '0.4157', '12.2898', '3.8116', '40.1357', '0', '9.4206', 'B2']]
-- Wiktionnaire: 148733 voci francesi lette
+- Wiktionnaire: 149794 voci francesi lette
 - Wiktionnaire, sinonimi grezzi: {"word": "voler", "synonyms": [], "senses0": {"glosses": ["Se maintenir dans les airs en battant des ailes."]}}
 - Wiktionnaire, sinonimi grezzi: {"word": "voler", "synonyms": [{"word": "barber"}, {"word": "barboter"}, {"word": "chouraver"}, {"word": "chourrer"}, {"word": "dérober"}, {"word": "détrousser"}], "senses0": {"glosses": ["S’approprier le bien d’autrui ; prendre quelque chose à quelqu’un sans son accord ; dérober."]}}
 - Wiktionnaire, sinonimi grezzi: {"word": "maison", "synonyms": [{"word": "appartement", "sense": "Bâtiment d’habitation", "sense_index": 1}, {"word": "appart", "sense": "Bâtiment d’habitation", "sense_index": 1}, {"word": "baraque", "tags": ["familiar"], "sense": "Bâtiment d’habitation", "sense_index": 1}, {"word": "bercail", "sense": "Bâtiment d’habitation", "sense_index": 1}, {"word": "bicoque", "tags": ["familiar"], "sense": "Bâtiment d’habitation", "sense_index": 1}, {"word": "demeure", "sense": "Bâtiment d’habitation", "sense_index": 1}], "senses0": {"glosses": ["Bâtiment servant de logis, d’habitation, de demeure."]}}
